@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wynd — Privacy Policy, Terms & Support</title>
+  <style>
+    :root {
+      --bg: #0c0c0f;
+      --surface: #17171c;
+      --border: rgba(244, 241, 234, 0.12);
+      --text: #f4f1ea;
+      --muted: #9a9fa8;
+      --accent: #ff5a1f;
+      --success: #30d158;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 18px 80px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #ff5a1f;
+      box-shadow: 0 0 18px rgba(255, 90, 31, 0.55);
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: -0.4px;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(48, 209, 88, 0.12);
+      border: 1px solid rgba(48, 209, 88, 0.3);
+      color: #5ee380;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      letter-spacing: -0.3px;
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    p, li {
+      color: #d6d8df;
+      font-size: 14.5px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="dot"></div>
+        <div>
+          <h1>Wynd</h1>
+          <p class="subtitle">Offline AI Voice Recorder & Meeting Notes</p>
+        </div>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-it" class="lang-btn active" onclick="setLang('it')">Italiano</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ITALIANO -->
+    <main id="content-it">
+      <div class="pill-row">
+        <span class="pill">100% Audio & Trascrizioni On-Device</span>
+        <span class="pill">Zero Cloud Storage</span>
+        <span class="pill">Zero Tracciamento Pubblicitario</span>
+      </div>
+
+      <section id="privacy-it">
+        <h2>Informativa sulla Privacy (Privacy Policy)</h2>
+        <p><strong>Ultimo aggiornamento:</strong> Novembre 2026</p>
+        <p>
+          <strong>Wynd</strong> è progettata fin dall'inizio secondo il principio <em>Privacy-First &amp; Offline-First</em>.
+          Le tue registrazioni vocali, le trascrizioni, i riassunti AI, le mappe mentali, i nomi dei parlanti, le note e le cartelle
+          rimangono <strong>esclusivamente memorizzati sul tuo dispositivo</strong>.
+        </p>
+
+        <h3>1. Dati che NON raccogliamo mai</h3>
+        <ul>
+          <li>Non carichiamo, trasmettiamo né conserviamo su alcun server i tuoi file audio, le trascrizioni, i riassunti, i titoli delle riunioni, le note o le impronte vocali.</li>
+          <li>Non richiediamo la creazione di un account, email o login per utilizzare l'app.</li>
+          <li>Non utilizziamo SDK pubblicitari, IDFA/ADID o profilazione cross-app.</li>
+        </ul>
+
+        <h3>2. Connessioni di rete esplicite e opzionali</h3>
+        <ul>
+          <li><strong>Download dei modelli AI locali:</strong> solo quando scegli esplicitamente di scaricare un modello vocale o linguistico (es. Wynd Swift, Wynd Studio, Wynd Mind), l'app scarica i file del modello dai repository pubblici (Hugging Face). Nessun dato personale viene inviato.</li>
+          <li><strong>Acquisti In-App (RevenueCat / Apple / Google):</strong> gli acquisti e gli abbonamenti Pro sono gestiti nativamente da Apple App Store o Google Play tramite RevenueCat per verificare in modo sicuro lo stato del piano attivo.</li>
+          <li><strong>Segnalazione crash anonima (Sentry — disattivabile):</strong> se attiva in <em>Impostazioni → Permessi &amp; Privacy</em>, l'app può inviare report tecnici di crash privi di dati personali (<code>sendDefaultPii: false</code>, con filtro automatico che rimuove qualsiasi contenuto o testo utente).</li>
+          <li><strong>Statistiche d'uso anonime in UE (PostHog EU — disattivabile):</strong> se attive in <em>Impostazioni → Permessi &amp; Privacy</em>, vengono inviati solo conteggi tecnici aggregati e anonimi (es. avvio app, modello utilizzato) su server europei, senza IP né identificativi personali.</li>
+        </ul>
+
+        <h3>3. Sicurezza e controllo dei tuoi dati</h3>
+        <p>
+          Puoi proteggere l'accesso all'app con Face ID / Touch ID / Impronta digitale, esportare i tuoi backup in locale
+          ed eliminare definitivamente singole registrazioni o l'intero archivio in qualsiasi momento direttamente dal dispositivo.
+        </p>
+
+        <h3>4. Diritti dell'utente (GDPR)</h3>
+        <p>
+          Poiché tutti i contenuti risiedono esclusivamente sul tuo dispositivo, hai pieno e immediato controllo di accesso, rettifica,
+          esportazione e cancellazione. Per qualsiasi richiesta relativa alla privacy puoi contattarci all'indirizzo indicato nella sezione Supporto.
+        </p>
+      </section>
+
+      <section id="terms-it">
+        <h2>Termini di Servizio (Terms of Service)</h2>
+        <h3>1. Utilizzo dell'app e consenso alla registrazione</h3>
+        <p>
+          Sei l'unico responsabile del rispetto delle leggi locali applicabili in materia di registrazione di conversazioni e riunioni
+          (incluso l'eventuale obbligo di informare o ottenere il consenso dei partecipanti prima di registrare).
+        </p>
+
+        <h3>2. Accuratezza dell'IA locale</h3>
+        <p>
+          Le trascrizioni, i riassunti, le decisioni e le azioni generate dai modelli AI locali sono strumenti di supporto alla produttività
+          e possono contenere imprecisioni. Verifica sempre le informazioni critiche prima di condividerle o basarvi decisioni legali, mediche o finanziarie.
+        </p>
+
+        <h3>3. Abbonamenti Pro e Pro Core Lifetime</h3>
+        <ul>
+          <li><strong>Abbonamenti (Mensile / Annuale):</strong> il pagamento viene addebitato sul tuo account Apple ID o Google Play alla conferma. L'abbonamento si rinnova automaticamente salvo disdetta almeno 24 ore prima della scadenza dalle impostazioni del tuo account Store.</li>
+          <li><strong>Pro Core Lifetime:</strong> acquisto una tantum senza rinnovo ricorrente che sblocca per sempre tutte le funzionalità Pro offline incluse nel piano Core. Eventuali pacchetti verticali futuri o servizi opzionali di sincronizzazione cloud sono separati e facoltativi.</li>
+          <li><strong>Ripristino acquisti:</strong> puoi ripristinare i tuoi acquisti in qualsiasi momento dalla schermata Pro tramite il pulsante <em>Ripristina acquisti</em>.</li>
+        </ul>
+      </section>
+
+      <section id="support-it">
+        <h2>Supporto &amp; Contatti</h2>
+        <p>
+          Hai bisogno di aiuto, vuoi segnalare un bug o chiedere informazioni sulla privacy?<br />
+          Scrivici a: <a href="mailto:kharonte.appdev@gmail.com">kharonte.appdev@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" class="hidden">
+      <div class="pill-row">
+        <span class="pill">100% On-Device Audio & Transcripts</span>
+        <span class="pill">Zero Cloud Storage</span>
+        <span class="pill">Zero Ad Tracking</span>
+      </div>
+
+      <section id="privacy-en">
+        <h2>Privacy Policy</h2>
+        <p><strong>Last updated:</strong> November 2026</p>
+        <p>
+          <strong>Wynd</strong> is built from the ground up as a <em>Privacy-First &amp; Offline-First</em> application.
+          Your voice recordings, transcripts, AI summaries, mind maps, speaker names, notes, and folders remain
+          <strong>stored exclusively on your device</strong>.
+        </p>
+
+        <h3>1. Data We Never Collect</h3>
+        <ul>
+          <li>We never upload, transmit, or store your audio files, transcripts, summaries, meeting titles, notes, or voiceprints on any server.</li>
+          <li>No account creation, email address, or login is required to use the app.</li>
+          <li>We do not use advertising SDKs, IDFA/ADID, or cross-app tracking.</li>
+        </ul>
+
+        <h3>2. Explicit &amp; Optional Network Requests</h3>
+        <ul>
+          <li><strong>On-device AI model downloads:</strong> only when you explicitly choose to download a speech or language model (e.g., Wynd Swift, Wynd Studio, Wynd Mind), the app downloads the model weights from public repositories (Hugging Face). No personal data is transmitted.</li>
+          <li><strong>In-App Purchases (RevenueCat / Apple / Google):</strong> Pro subscriptions and lifetime purchases are processed natively by Apple App Store or Google Play via RevenueCat to securely validate your active entitlement.</li>
+          <li><strong>Anonymous Crash Reports (Sentry — opt-out anytime):</strong> if enabled in <em>Settings → Permissions &amp; Privacy</em>, technical crash reports stripped of all personal data (<code>sendDefaultPii: false</code> and automated content scrubbing) may be sent to help fix bugs.</li>
+          <li><strong>Anonymous EU Usage Stats (PostHog EU — opt-out anytime):</strong> if enabled in <em>Settings → Permissions &amp; Privacy</em>, only anonymous aggregated feature counters are sent to EU servers, with no IP address and no personal identifiers.</li>
+        </ul>
+
+        <h3>3. Security &amp; Data Control</h3>
+        <p>
+          You can lock access to the app with Face ID / Touch ID / Biometrics, export local backups, and permanently delete
+          individual recordings or your entire archive at any time directly on your device.
+        </p>
+      </section>
+
+      <section id="terms-en">
+        <h2>Terms of Service</h2>
+        <h3>1. Recording Consent &amp; Lawful Use</h3>
+        <p>
+          You are solely responsible for complying with all applicable local laws regarding recording conversations and meetings,
+          including notifying or obtaining consent from participants where required.
+        </p>
+
+        <h3>2. On-Device AI Accuracy</h3>
+        <p>
+          Transcripts, summaries, decisions, and action items generated by local AI models are productivity aids and may contain inaccuracies.
+          Always verify critical details before relying on them for legal, medical, or financial decisions.
+        </p>
+
+        <h3>3. Pro Subscriptions &amp; Pro Core Lifetime</h3>
+        <ul>
+          <li><strong>Subscriptions (Monthly / Yearly):</strong> payment is charged to your Apple ID or Google Play account at confirmation. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in your Store account settings.</li>
+          <li><strong>Pro Core Lifetime:</strong> a one-time purchase with no recurring charges unlocking all current offline Pro Core features forever. Optional future B2B packs or cloud sync services are sold separately.</li>
+          <li><strong>Restore Purchases:</strong> you can restore your purchases anytime via <em>Restore Purchases</em> on the Pro screen.</li>
+        </ul>
+      </section>
+
+      <section id="support-en">
+        <h2>Support &amp; Contact</h2>
+        <p>
+          Need help, want to report a bug, or have a privacy question?<br />
+          Contact us at: <a href="mailto:kharonte.appdev@gmail.com">kharonte.appdev@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Kharonte Studio · Wynd — All audio and AI processing stays on your device.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-it').classList.toggle('hidden', lang !== 'it');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-it').classList.toggle('active', lang === 'it');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

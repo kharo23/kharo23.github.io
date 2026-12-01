@@ -7,15 +7,15 @@ UPDATED_TXT = {'it': '4 ottobre 2026', 'en': 'October 4, 2026', 'es': '4 de octu
 LAB = {
  'it': dict(updated='Aggiornato il', guides='Guide', all='Tutte le guide', related='Per approfondire', try_app='Prova nell\'app', home='Home', writing='Scritti',
             by='di Kharonte Studio', hub_label='Guide pratiche', hub_h1a='Guide pratiche,', hub_h1b='con formule ed esempi.',
-            hub_sub='Risposte brevi e verificabili alle domande che ricevo più spesso su preventivi, food cost, tornei di padel e rivendita.',
+            hub_sub='Risposte brevi e verificabili alle domande che ricevo più spesso su preventivi, rapportini, scadenze degli impianti, dichiarazione di conformità, parcelle, food cost, tornei di padel e rivendita.',
             read='Leggi la guida', demo='Prova il calcolo nella home', demo_breath='Prova il respiro guidato nella home'),
  'en': dict(updated='Updated', guides='Guides', all='All guides', related='Learn more', try_app='Try it in the app', home='Home', writing='Writing',
             by='by Kharonte Studio', hub_label='Practical guides', hub_h1a='Practical guides,', hub_h1b='with formulas and examples.',
-            hub_sub='Short, checkable answers to the questions I get asked most about quotes, food cost, padel tournaments and reselling.',
+            hub_sub='Short, checkable answers to the questions I get asked most about quotes, job reports, equipment service dates, declarations of conformity, fee statements, food cost, padel tournaments and reselling.',
             read='Read the guide', demo='Try the calculation on the home page', demo_breath='Try guided breathing on the home page'),
  'es': dict(updated='Actualizado el', guides='Guías', all='Todas las guías', related='Más información', try_app='Pruébalo en la app', home='Inicio', writing='Escritos',
             by='de Kharonte Studio', hub_label='Guías prácticas', hub_h1a='Guías prácticas,', hub_h1b='con fórmulas y ejemplos.',
-            hub_sub='Respuestas breves y comprobables a las preguntas que más me hacen sobre presupuestos, food cost, torneos de pádel y reventa.',
+            hub_sub='Respuestas breves y comprobables a las preguntas que más me hacen sobre presupuestos, partes de trabajo, revisiones de instalaciones, declaración de conformidad, minutas, food cost, torneos de pádel y reventa.',
             read='Leer la guía', demo='Prueba el cálculo en la página de inicio', demo_breath='Prueba la respiración guiada en la página de inicio'),
 }
 
@@ -193,6 +193,9 @@ GUIDES = {
 }
 
 # ---------------------------------------------------------------- SCRITTI
+from guides_family import FAMILY
+GUIDES.update(FAMILY)
+
 MEDIUM_PROFILE = 'https://medium.com/@davide.mib'
 WRITING = {
  'it': dict(file='scritti.html', title="Scritti tecnici su backend, mobile e IA", desc="Articoli tecnici di Kharonte su backend (Spring Boot, API), sviluppo mobile (Flutter, React Native) e flussi di lavoro con l'IA, pubblicati su Medium.",

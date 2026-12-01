@@ -1,0 +1,18 @@
+@font-face{font-family:J;src:url(../../assets/fonts/jakarta.woff2);font-weight:400 800}
+@font-face{font-family:F;src:url(../../assets/fonts/fraunces.woff2);font-weight:300 700}
+@page{size:A4;margin:14mm 14mm 16mm}
+*{box-sizing:border-box;margin:0}
+body{font:400 10pt/1.4 J,Arial,sans-serif;color:#111827}
+h1{font:600 22pt/1.1 F,Georgia,serif;letter-spacing:-.01em}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--ac);padding-bottom:8px;margin-bottom:12px}
+.top small{color:#64748b;font-size:8.5pt;text-align:right}
+h2{font:700 8.5pt J;text-transform:uppercase;letter-spacing:.1em;color:var(--ac);margin:12px 0 5px}
+.row{display:grid;gap:8px;margin-bottom:6px}.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:1fr 1fr 1fr}.c4{grid-template-columns:repeat(4,1fr)}
+.f{border-bottom:1px solid #94a3b8;min-height:20px;padding-top:2px}.f label{display:block;font-size:7.5pt;color:#64748b;text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse}th{font-size:7.5pt;text-transform:uppercase;letter-spacing:.06em;color:#475569;text-align:left;border-bottom:1.5px solid #334155;padding:4px 6px}
+td{border-bottom:1px solid #cbd5e1;height:23px;padding:2px 6px}
+.box{border:1px solid #94a3b8;border-radius:4px;min-height:66px;padding:5px 8px;font-size:7.5pt;color:#64748b;text-transform:uppercase;letter-spacing:.05em}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:10px}.sign .box{min-height:60px}
+.chk{list-style:none;padding:0}.chk li{display:flex;gap:8px;align-items:flex-start;padding:4px 0;border-bottom:1px dotted #cbd5e1}.chk li:before{content:"";flex:none;width:11px;height:11px;border:1.4px solid #334155;border-radius:2px;margin-top:2px}
+footer{position:fixed;bottom:0;left:0;right:0;font-size:7.5pt;color:#94a3b8;display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;padding-top:4px}
+footer b{color:#475569}

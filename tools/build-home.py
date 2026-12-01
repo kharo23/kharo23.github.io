@@ -160,6 +160,9 @@ TR = [
  ('La dichiarazione di conformità D.M. 37/08 in PDF, compilata in cantiere.', 'The Italian D.M. 37/08 declaration of conformity in PDF, filled in on site.', 'La declaración de conformidad italiana D.M. 37/08 en PDF, rellenada en la obra.'),
  ('4 · Dopo il lavoro', '4 · After the job', '4 · Después del trabajo'),
  ('Scadenze degli impianti e promemoria WhatsApp per richiamare i clienti.', 'Equipment service dates and WhatsApp reminders to call clients back.', 'Revisiones de las instalaciones y avisos por WhatsApp para volver a llamar a los clientes.'),
+ ('Guide e modelli gratuiti per il tuo lavoro: <a href="./guide/rapportino-di-cantiere/">rapportino di cantiere</a>, <a href="./guide/scadenze-manutenzione-impianti/">scadenzario manutenzioni</a>, <a href="./guide/dichiarazione-conformita-dm-37-08/">dichiarazione di conformità D.M. 37/08</a> →',
+  'Free guides and templates for your work: <a href="./guide/rapportino-di-cantiere/">job report</a>, <a href="./guide/scadenze-manutenzione-impianti/">service scheduler</a>, <a href="./guide/dichiarazione-conformita-dm-37-08/">D.M. 37/08 declaration of conformity</a> →',
+  'Guías y plantillas gratuitas para tu trabajo: <a href="./guide/rapportino-di-cantiere/">parte de trabajo</a>, <a href="./guide/scadenze-manutenzione-impianti/">calendario de revisiones</a>, <a href="./guide/dichiarazione-conformita-dm-37-08/">declaración de conformidad D.M. 37/08</a> →'),
  # ---- tre mestieri ----
  ('aria-label="Tre mestieri, una persona"', 'aria-label="Three jobs, one person"', 'aria-label="Tres oficios, una persona"'),
  ('Tre mestieri, <em>una persona.</em>', 'Three jobs, <em>one person.</em>', 'Tres oficios, <em>una persona.</em>'),
@@ -314,6 +317,7 @@ def build(lang, cfg):
         s = s.replace(f'href="./{p}"', f'href="@@KEEP@@{p}"')
     s = s.replace('href="./servizi.html"', 'href="@@KEEP@@' + ('services.html' if lang == 'en' else 'servicios.html') + '"')
     s = s.replace('href="./guide/"', f'href="/guide/{lang}/"')
+    s = re.sub(r'href="\./guide/([a-z0-9-]+)/"', lambda m: f'href="/guide/{m.group(1)}/{lang}/"', s)
     s = s.replace('href="./scritti.html"', 'href="@@KEEP@@' + ('writing.html' if lang == 'en' else 'escritos.html') + '"')
     s = s.replace('href="./"', 'href="@@KEEP@@"')          # logo/brand -> home della lingua
     # pagine prodotto localizzate (link e dati strutturati)

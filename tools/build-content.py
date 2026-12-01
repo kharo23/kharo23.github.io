@@ -7,6 +7,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 spec = importlib.util.spec_from_file_location('bl', HERE / 'build-landing.py'); bl = importlib.util.module_from_spec(spec); spec.loader.exec_module(bl)
 from guides_data import GUIDES, LAB, UPDATED, UPDATED_TXT, WRITING, MEDIUM_PROFILE
+from guides_family import FAMILY
 e = bl.e; R = bl.R; AUTH = R + '/#author'; ORG = R + '/#org'
 ARTICLES = json.loads((HERE / 'medium-articles.json').read_text())
 APPPATH = {'preventivi-facili': 'preventivi-facili', 'foodlio': 'foodlio', 'padel-match-manager': 'padel-match-manager', 'flipeven': 'flipeven', 'aegis': 'aegis'}
@@ -20,6 +21,8 @@ def blocks(bs):
         elif k == 'table':
             hd, rows, note = b[1], b[2], b[3]
             out += '          <div class="landing-table-wrap" tabindex="0" role="region" aria-label="' + e(note) + '"><table class="landing-table"><thead><tr>' + ''.join(f'<th>{e(c)}</th>' for c in hd) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + f'</tbody></table></div>\n          <p class="minor guide-note">{e(note)}</p>\n'
+        elif k == 'dl':
+            out += f'          <a class="guide-dl" href="{e(b[1])}" download><span class="guide-dl-ic" aria-hidden="true">PDF</span><span class="guide-dl-tx"><strong>{e(b[2])}</strong><span>{e(b[3])}</span></span><span class="guide-dl-go">{e(b[4])} ↓</span></a>\n'
         elif k == 'foodcalc':
             c = b[1]
             out += f'''          <div class="food-cost-calculator" data-locale="{e(c['locale'])}">
@@ -59,7 +62,8 @@ for lang in ('it', 'en', 'es'):
         related = [(f'{appname}', appurl)]
         if g['niche']: related.append((bl.NICHES[g['niche'][1]][lang]['title'].split(' — ')[0], f'/{g["niche"][0]}/{g["niche"][1]}/{sub}'))
         related.append((LB['demo_breath'] if slug == 'respirazione-box-4-7-8' else LB['demo'], {'it': '/', 'en': '/en/', 'es': '/es/'}[lang] + '#banco'))
-        related += [(GUIDES[s][lang]['slug_title'], f'/guide/{s}/{sub}') for s in GUIDES if s != slug][:2]
+        _others = sorted((s for s in GUIDES if s != slug), key=lambda s: (s in FAMILY) != (slug in FAMILY))
+        related += [(GUIDES[s][lang]['slug_title'], f'/guide/{s}/{sub}') for s in _others][:2]
         ld = [
          {"@context": "https://schema.org", "@type": "Article", "@id": can + "#article", "headline": d['slug_title'], "description": d['desc'], "inLanguage": lang, "datePublished": UPDATED, "dateModified": updated, "mainEntityOfPage": can,
           "author": {"@id": AUTH}, "publisher": {"@id": ORG}, "image": f"{R}/assets/og-card-{lang}.jpg", "about": {"@type": "SoftwareApplication", "name": appname, "url": f"{R}/{appslug}/{sub}"}},
@@ -78,7 +82,7 @@ for lang in ('it', 'en', 'es'):
           bl.crumbs(lang, LB['guides'], can)]
     cards = ''.join(f'          <article class="bento-card col-6"><h2 class="bento-title">{e(GUIDES[s][lang]["slug_title"])}</h2><p class="bento-text">{e(GUIDES[s][lang]["desc"])}</p><a class="cta-btn-secondary" style="margin-top:14px;display:inline-flex;padding:10px 18px;" href="/guide/{s}/{sub}">{LB["read"]} →</a></article>\n' for s in GUIDES)
     main = hero(LB['hub_label'], f'{e(LB["hub_h1a"])}<br><span class="hero-gradient-text">{e(LB["hub_h1b"])}</span>', f'<p class="hero-subtext">{e(LB["hub_sub"])}</p>') + f'    <section class="section-wrapper"><div class="container"><div class="bento-grid">\n{cards}        </div></div></section>\n'
-    hubtitle = {'it': 'Guide pratiche: food cost, preventivi, padel, rivendita', 'en': 'Practical Guides: Food Cost, Quotes, Padel, Reselling', 'es': 'Guías prácticas: food cost, presupuestos, pádel, reventa'}[lang]
+    hubtitle = {'it': 'Guide pratiche: preventivi, rapportini, impianti, food cost', 'en': 'Practical Guides: Quotes, Job Reports, Equipment, Food Cost', 'es': 'Guías prácticas: presupuestos, partes, instalaciones, food cost'}[lang]
     hubdesc = LB['hub_sub']
     made.append(page('guides', lang, None, hubtitle, hubdesc, f'assets/og-card-{lang}.jpg', ld, main, up))
     # ---- scritti

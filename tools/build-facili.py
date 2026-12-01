@@ -438,7 +438,7 @@ def page(slug, lang):
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#06080e">
   <link rel="stylesheet" href="{root}style.css?v=20260924e">
-  <link rel="stylesheet" href="{root}products.css?v=20261201c">
+  <link rel="stylesheet" href="{root}products.css?v=20261201e">
   <link rel="stylesheet" href="{root}site.css?v=1">
   <script src="{root}products.js?v=20260924e" defer></script>
   <script type="application/ld+json">

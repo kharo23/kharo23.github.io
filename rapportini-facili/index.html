@@ -32,7 +32,7 @@
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#06080e">
   <link rel="stylesheet" href="../style.css?v=20260924e">
-  <link rel="stylesheet" href="../products.css?v=20261201c">
+  <link rel="stylesheet" href="../products.css?v=20261201e">
   <link rel="stylesheet" href="../site.css?v=1">
   <script src="../products.js?v=20260924e" defer></script>
   <script type="application/ld+json">
@@ -220,8 +220,28 @@
       </div>
     </section>
 
+    
 
-        <!-- v2:gallery -->
+
+    
+    <!-- v2:demo -->
+    <section class="container v2-demo-wrap" id="prova">
+      <div class="product-demo v2-demo" data-demo="hours">
+        <div>
+          <span class="section-label">PROVALO QUI</span>
+          <h2>Calcola ore e manodopera</h2>
+          <p>Imposta orari, pausa e tariffa: il totale si aggiorna da solo, come in un rapportino dell&#x27;app.</p>
+          <label>Inizio<input type="time" data-in="start" value="08:30"></label><label>Fine<input type="time" data-in="end" value="11:30"></label><label>Pausa (minuti)<input type="text" inputmode="decimal" autocomplete="off" data-in="pause" value="0"></label><label>Tariffa oraria (€)<input type="text" inputmode="decimal" autocomplete="off" data-in="rate" value="45"></label>
+        </div>
+        <div class="demo-result v2-results" aria-live="polite">
+          <p class="v2-out"><span>Ore nette</span><strong data-out="net">—</strong></p><p class="v2-out big"><span>Manodopera</span><strong data-out="labour">—</strong></p>
+          <small>Calcolo dimostrativo: i dati restano nella pagina e non vengono inviati.</small>
+        </div>
+      </div>
+    </section>
+    <script src="../app-demos.js?v=20261201" defer></script>
+    <!-- /v2:demo -->
+    <!-- v2:gallery -->
     <section class="section-wrapper v2-gallery" id="schermate" aria-label="Dentro l’app, schermata per schermata.">
       <div class="container">
         <div class="section-title-area">
@@ -368,6 +388,14 @@
       </div>
     </section>
       <!-- v2:related -->
+    <section class="container v2-guide-wrap" id="guida">
+      <a class="v2-guide" href="../guide/rapportino-di-cantiere/">
+        <span class="section-label">GUIDA PRATICA</span>
+        <strong>Rapportino di cantiere: cosa scrivere, con fac-simile</strong>
+        <span>Come compilare un rapportino di cantiere: dati, ore, materiali, foto e firma del cliente. Con esempio di calcolo e fac-simile PDF da stampare.</span>
+        <span class="v2-guide-go">Leggi la guida →</span>
+      </a>
+    </section>
     <section class="section-wrapper v2-related" id="altre-app">
       <div class="container">
         <div class="section-title-area">

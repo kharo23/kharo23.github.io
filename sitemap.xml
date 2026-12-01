@@ -594,7 +594,7 @@
   </url>
   <url>
     <loc>https://kharonte.dev/guide/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/es/" />
@@ -604,7 +604,7 @@
   </url>
   <url>
     <loc>https://kharonte.dev/guide/en/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/es/" />
@@ -614,7 +614,7 @@
   </url>
   <url>
     <loc>https://kharonte.dev/guide/es/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/es/" />
@@ -801,5 +801,126 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/scritti.html" />
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <!-- Guide famiglia artigiani -->
+  <url>
+    <loc>https://kharonte.dev/guide/rapportino-di-cantiere/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/rapportino-di-cantiere/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/rapportino-di-cantiere/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/rapportino-di-cantiere/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/rapportino-di-cantiere/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/rapportino-di-cantiere/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/rapportino-di-cantiere/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/rapportino-di-cantiere/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/rapportino-di-cantiere/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/rapportino-di-cantiere/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/rapportino-di-cantiere/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/rapportino-di-cantiere/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/rapportino-di-cantiere/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/rapportino-di-cantiere/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/rapportino-di-cantiere/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/scadenze-manutenzione-impianti/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/scadenze-manutenzione-impianti/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/scadenze-manutenzione-impianti/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/scadenze-manutenzione-impianti/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

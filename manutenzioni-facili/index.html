@@ -32,7 +32,7 @@
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#06080e">
   <link rel="stylesheet" href="../style.css?v=20260924e">
-  <link rel="stylesheet" href="../products.css?v=20261201c">
+  <link rel="stylesheet" href="../products.css?v=20261201e">
   <link rel="stylesheet" href="../site.css?v=1">
   <script src="../products.js?v=20260924e" defer></script>
   <script type="application/ld+json">
@@ -219,8 +219,28 @@
       </div>
     </section>
 
+    
 
-        <!-- v2:gallery -->
+
+    
+    <!-- v2:demo -->
+    <section class="container v2-demo-wrap" id="prova">
+      <div class="product-demo v2-demo" data-demo="service">
+        <div>
+          <span class="section-label">PROVALO QUI</span>
+          <h2>Calcola la prossima scadenza</h2>
+          <p>Indica l&#x27;ultimo intervento e l&#x27;intervallo: ottieni la scadenza e le date dei promemoria.</p>
+          <label>Ultimo intervento<input type="date" data-in="last" value="2026-03-15"></label><label>Intervallo<select data-in="interval"><option value="6">6 mesi</option><option value="12" selected>12 mesi</option><option value="24">24 mesi</option></select></label>
+        </div>
+        <div class="demo-result v2-results" aria-live="polite">
+          <p class="v2-out big"><span>Prossima scadenza</span><strong data-out="due">—</strong></p><p class="v2-out"><span>Primo promemoria (30 giorni prima)</span><strong data-out="r30">—</strong></p><p class="v2-out"><span>Secondo promemoria (7 giorni prima)</span><strong data-out="r7">—</strong></p>
+          <small>Calcolo dimostrativo: i dati restano nella pagina e non vengono inviati.</small>
+        </div>
+      </div>
+    </section>
+    <script src="../app-demos.js?v=20261201" defer></script>
+    <!-- /v2:demo -->
+    <!-- v2:gallery -->
     <section class="section-wrapper v2-gallery" id="schermate" aria-label="Dentro l’app, schermata per schermata.">
       <div class="container">
         <div class="section-title-area">
@@ -366,6 +386,14 @@
       </div>
     </section>
       <!-- v2:related -->
+    <section class="container v2-guide-wrap" id="guida">
+      <a class="v2-guide" href="../guide/scadenze-manutenzione-impianti/">
+        <span class="section-label">GUIDA PRATICA</span>
+        <strong>Scadenzario manutenzioni: come richiamare i clienti</strong>
+        <span>Come tenere le scadenze di caldaie e climatizzatori, calcolare la prossima revisione e richiamare i clienti con un messaggio WhatsApp. Con scheda PDF.</span>
+        <span class="v2-guide-go">Leggi la guida →</span>
+      </a>
+    </section>
     <section class="section-wrapper v2-related" id="altre-app">
       <div class="container">
         <div class="section-title-area">

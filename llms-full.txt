@@ -115,3 +115,11 @@ Besides its own apps, the studio takes on custom projects: native mobile apps fo
 Guides (IT/EN/ES, updated 2026-10-09): https://kharonte.dev/guide/en/ — food cost formula, browser-based calculator and worked pizza example; padel Americano rules with an 8-player, 7-round schedule; minimum resale price (break-even) with ROI and margin; what a professional quote should contain. The plumber page includes an illustrative downloadable quote PDF. Amounts in examples are illustrative; the guides are not tax or legal advice.
 
 Technical writing by the developer (English, on Medium: https://medium.com/@davide.mib), listed at https://kharonte.dev/en/writing.html — topics: Spring Boot and backend API design (idempotency keys, JWT vs session tokens, security misconfigurations), Java 21 virtual threads vs Node.js, REST vs GraphQL vs gRPC, microservices contracts, Flutter state management, Flutter vs React Native, and an AI coding agent workflow.
+
+## Guides for tradespeople and freelancers (new)
+
+- Job report: https://kharonte.dev/guide/rapportino-di-cantiere/en/ — what a job report contains, how to work out net hours and labour, with a free printable PDF template (in Italian). Related app: Rapportini Facili.
+- Equipment service scheduler: https://kharonte.dev/guide/scadenze-manutenzione-impianti/en/ — what to record per piece of equipment, how to compute the next service and reminder dates, a WhatsApp message example and a free PDF equipment sheet. Related app: Manutenzioni Facili.
+- Italian D.M. 37/08 declaration of conformity: https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/en/ — letters A–G, contents of the file, data to gather, tests to record, with a free PDF checklist. Descriptive only, not regulatory advice. Related app: Giustafirma.
+- Pro-forma fee statement: https://kharonte.dev/guide/parcella-proforma-cassa-iva-ritenuta/en/ — fee, contribution, VAT and withholding down to net payable, with a worked example (illustrative rates). Related app: Parcella Facile.
+- Each of the nine app pages also has an interactive demo or calculator where relevant (job hours, next service date, D.M. 37/08 letter finder, fee calculator).

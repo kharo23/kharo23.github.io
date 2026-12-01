@@ -74,7 +74,7 @@ def head(kind, lang, key, title, desc, og, ld):
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#0a0b0d">
   <link rel="stylesheet" href="{up}style.css?v=20260924e">
-  <link rel="stylesheet" href="{up}products.css?v=20260924e">
+  <link rel="stylesheet" href="{up}products.css?v=20261201e">
   <link rel="stylesheet" href="{up}site.css?v=1">
   <script src="{up}hub-interactions.js?v=20260924e" defer></script>
   <script src="{up}site.js?v=1" defer></script>

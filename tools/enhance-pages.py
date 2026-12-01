@@ -4,7 +4,8 @@
 Uso dalla radice del repo, dopo build-shots.py e build-facili.py:  python3 tools/enhance-pages.py"""
 import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from v2_sections import ROOT, SHOTS, STORES, balanced, facts, gallery, related_cta, steps_who_privacy, strip
+from demos_v2 import DEMOS, demo_block
+from v2_sections import ROOT, SHOTS, STORES, balanced, facts, wrap, gallery, related_cta, steps_who_privacy, strip
 
 FEAT = re.compile(r'<section class="section-wrapper" id="(?:funzionalita|features|funciones|bento-features)">')
 PLANS = re.compile(r'<section class="(?:container|section-wrapper)" id="(?:piani|plans|planes|prezzi)">')
@@ -39,6 +40,9 @@ def enhance(slug, lang):
     mf, mp = FEAT.search(s), PLANS.search(s)
     assert mf and mp and "</main>" in s, (slug, lang)
     s = s[:mp.start()] + steps_who_privacy(slug, lang).lstrip("\n") + "\n    " + s[mp.start():]
+    if slug in DEMOS:
+        s = s[:mf.start()] + wrap('demo', demo_block(slug, lang, '../' if lang == 'it' else '../../')) + s[mf.start():]
+        mf = FEAT.search(s)
     s = s[:mf.start()] + gallery(slug, lang).lstrip("\n") + "\n    " + s[mf.start():]
     s = s.replace("</main>", related_cta(slug, lang).lstrip("\n") + "  </main>", 1)
     s = set_screenshots(s, slug, lang)

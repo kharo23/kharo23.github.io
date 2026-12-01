@@ -465,3 +465,8 @@ footer{border-top:1px solid var(--line);padding:50px 0 40px;color:var(--mute);fo
 @media(max-width:620px){.fam-grid,.app-catalog{grid-template-columns:1fr}.fam-shot{height:220px}}
 
 .ring a.sat{display:block}
+
+/* card famiglia: schermata intera, mai ritagliata */
+.fam-shot{display:flex;align-items:flex-end;justify-content:center;box-sizing:border-box;height:430px;overflow:hidden;padding:18px 18px 0;background:radial-gradient(120% 90% at 50% 0%,rgba(255,179,71,.10),transparent 60%),#0c0d10}
+.fam-shot img{height:100%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 14px 28px rgba(0,0,0,.55))}
+@media(max-width:620px){.fam-shot{height:400px}}

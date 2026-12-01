@@ -119,7 +119,7 @@ TR = [
  ('aria-label="Scorri le schermate"', 'aria-label="Scroll the screenshots"', 'aria-label="Desplazar las capturas"'),
  ('aria-label="Precedente"', 'aria-label="Previous"', 'aria-label="Anterior"'),
  ('aria-label="Successiva"', 'aria-label="Next"', 'aria-label="Siguiente"'),
- ('alt="Preventivi Facili: fatturato accettato e preventivi recenti"', 'alt="Preventivi Facili: accepted revenue and recent quotes"', 'alt="Preventivi Facili: importe aceptado y presupuestos recientes"'),
+ ('alt="Preventivi Facili: dettaglio di un preventivo con voci e totali"', 'alt="Preventivi Facili: quote detail with items and totals"', 'alt="Preventivi Facili: importe aceptado y presupuestos recientes"'),
  ('alt="Foodlio: food cost e margini"', 'alt="Foodlio: food cost and margins"', 'alt="Foodlio: food cost y márgenes"'),
  ('alt="Padel Match Manager: torneo in corso"', 'alt="Padel Match Manager: tournament in progress"', 'alt="Padel Match Manager: torneo en curso"'),
  ('alt="Aegis: respirazione guidata"', 'alt="Aegis: guided breathing"', 'alt="Aegis: respiración guiada"'),

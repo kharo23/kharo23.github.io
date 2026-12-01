@@ -279,31 +279,31 @@
   "it": [
    {
     "file": "01.webp",
-    "token": "pdf_preview",
+    "token": "ambito",
     "w": 560,
     "h": 1214
    },
    {
     "file": "02.webp",
-    "token": "lettere",
+    "token": "pdf",
     "w": 560,
     "h": 1214
    },
    {
     "file": "03.webp",
-    "token": "materiali",
+    "token": "impresa",
     "w": 560,
     "h": 1214
    },
    {
     "file": "04.webp",
-    "token": "verifiche_firma",
+    "token": "norme",
     "w": 560,
     "h": 1214
    },
    {
     "file": "05.webp",
-    "token": "impresa",
+    "token": "collaudo",
     "w": 560,
     "h": 1214
    },
@@ -317,77 +317,77 @@
   "en": [
    {
     "file": "01.webp",
-    "token": "pdf_preview",
+    "token": "ambito",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "02.webp",
-    "token": "lettere",
+    "token": "pdf",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "03.webp",
-    "token": "materiali",
+    "token": "impresa",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "04.webp",
-    "token": "verifiche_firma",
+    "token": "norme",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "05.webp",
-    "token": "impresa",
+    "token": "collaudo",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "06.webp",
     "token": "archivio",
     "w": 560,
-    "h": 1217
+    "h": 1214
    }
   ],
   "es": [
    {
     "file": "01.webp",
-    "token": "pdf_preview",
+    "token": "ambito",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "02.webp",
-    "token": "lettere",
+    "token": "pdf",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "03.webp",
-    "token": "materiali",
+    "token": "impresa",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "04.webp",
-    "token": "verifiche_firma",
+    "token": "norme",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "05.webp",
-    "token": "impresa",
+    "token": "collaudo",
     "w": 560,
-    "h": 1217
+    "h": 1214
    },
    {
     "file": "06.webp",
     "token": "archivio",
     "w": 560,
-    "h": 1217
+    "h": 1214
    }
   ]
  },

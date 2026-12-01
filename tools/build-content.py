@@ -12,6 +12,23 @@ e = bl.e; R = bl.R; AUTH = R + '/#author'; ORG = R + '/#org'
 ARTICLES = json.loads((HERE / 'medium-articles.json').read_text())
 APPPATH = {'preventivi-facili': 'preventivi-facili', 'foodlio': 'foodlio', 'padel-match-manager': 'padel-match-manager', 'flipeven': 'flipeven', 'aegis': 'aegis'}
 
+
+from apps_v2 import STORES as _STORES
+
+
+def store_links(appslug, lang, slug):
+    s = _STORES.get(appslug)
+    if not s:
+        return ''
+    ios = f'https://apps.apple.com/{"it/" if lang == "it" else ""}app/id{s["ios"]}?ct=kharo23_guide'
+    out = f'<a class="cta-btn-secondary" href="{e(ios)}" target="_blank" rel="noopener noreferrer">{"Mac App Store" if "ms" in s else "App Store"}</a>'
+    if "play" in s:
+        pl = f'https://play.google.com/store/apps/details?id={s["play"]}&hl={lang}&referrer=utm_source%3Dkharo23_site%26utm_medium%3Dguide%26utm_campaign%3D{slug}'
+        out += f'<a class="cta-btn-secondary" href="{e(pl)}" target="_blank" rel="noopener noreferrer">Google Play</a>'
+    if "ms" in s:
+        out += f'<a class="cta-btn-secondary" href="{e(s["ms"])}" target="_blank" rel="noopener noreferrer">Microsoft Store</a>'
+    return f'<p class="guide-stores">{out}</p>'
+
 def blocks(bs):
     out = ''
     for b in bs:
@@ -75,7 +92,7 @@ for lang in ('it', 'en', 'es'):
         faq = bl.faq_html(d['faq'])
         main = hero(LB['hub_label'], e(d['h1']), f'<p class="hero-subtext">{d["lead"]}</p><p class="minor">{LB["updated"]} {updated_txt} · {LB["by"]}</p>') + \
           f'    <section class="section-wrapper">\n      <div class="container guide-body">\n{secs}        <section class="guide-sec">\n          <h2>{ {"it": "Domande frequenti", "en": "Frequently asked questions", "es": "Preguntas frecuentes"}[lang] }</h2>\n          <div class="product-faq-list">\n{faq}          </div>\n        </section>\n      </div>\n    </section>\n' + \
-          f'    <section class="section-wrapper"><div class="container"><article class="bento-card col-12 about-cta-banner" style="text-align:center;"><h2 class="about-cta-title">{e(LB["try_app"])}: {appname}</h2><p class="minor">{e(LB["related"])}:</p><ul class="landing-links">' + ''.join(f'<li><a href="{u}">{e(t)}</a></li>' for t, u in related) + '</ul></article></div></section>\n' + \
+          f'    <section class="section-wrapper"><div class="container"><article class="bento-card col-12 about-cta-banner" style="text-align:center;"><h2 class="about-cta-title">{e(LB["try_app"])}: {appname}</h2>{store_links(appslug, lang, slug)}<p class="minor">{e(LB["related"])}:</p><ul class="landing-links">' + ''.join(f'<li><a href="{u}">{e(t)}</a></li>' for t, u in related) + '</ul></article></div></section>\n' + \
           ('    <script src="/guide-calculator.js?v=20261009" defer></script>\n' if slug == 'food-cost' else '')
         made.append(page('guide', lang, slug, d['title'], d['desc'], f'assets/og-card-{lang}.jpg', ld, main, up))
     # ---- hub

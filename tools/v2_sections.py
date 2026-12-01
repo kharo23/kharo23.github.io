@@ -105,6 +105,7 @@ def privacy_points(slug, lang):
 
 def steps_who_privacy(slug, lang):
     u, i = UI2[lang], IDX[lang]
+    _up, _root, prefix = paths(lang)
     st = STEPS[slug][lang]
     cards = "".join(f'''          <article class="bento-card col-4 v2-step">
             <span class="feature-number">{n:02d}</span>
@@ -123,7 +124,12 @@ def steps_who_privacy(slug, lang):
       </div>
     </section>
 '''
-    chips = "".join(f"<li>{E(x)}</li>" for x in WHO[slug][lang])
+    PREV_VERTICALS = {0: "idraulici", 1: "elettricisti"}
+    def _chip(i, x):
+        if slug == "preventivi-facili" and i in PREV_VERTICALS:
+            return f'<li><a href="{_up}{PREV_VERTICALS[i]}/{prefix}">{E(x)}</a></li>'
+        return f"<li>{E(x)}</li>"
+    chips = "".join(_chip(i, x) for i, x in enumerate(WHO[slug][lang]))
     who = f'''    <section class="container v2-who" id="per-chi">
       <span class="section-label">{u["who_l"]}</span>
       <h2 class="v2-h2">{E(u["who_t"])}</h2>

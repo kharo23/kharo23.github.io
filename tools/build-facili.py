@@ -23,7 +23,7 @@ OTHERS = [  # (slug, nome) per il footer "Le nostre app"
 
 UI = {
     "it": dict(locale="it_IT", skip="Vai al contenuto", nav="Navigazione principale", feat="Funzionalità", faq="FAQ",
-               menu="Apri il menu", all="Tutte le app ↗", all_foot="Tutte le app", get="Scarica su", play="Scopri su",
+               menu="Apri il menu", all="Tutte le app ↗", all_foot="Tutte le app", get="Scarica su", play="Disponibile su",
                inside="DENTRO", before="PRIMA DI INIZIARE", faq_t="Domande frequenti", start="INIZIA DA QUI",
                plans="Piani e Prezzi", dl="Scarica l’app", explore="Esplora", ours="Le nostre app", support="Supporto",
                assist="Assistenza", priv="Privacy", contact="Contattami", by="Un’app di Kharonte Studio.",
@@ -58,13 +58,13 @@ APPS = {
       og_t="Rapportini Facili — Rapportini di Cantiere con Firma e Foto", tw_t="Rapportini Facili — Interventi, ore e firme in PDF",
       pill="RAPPORTINI DI CANTIERE • FUNZIONA ANCHE SENZA RETE",
       h1a="Il rapportino firmato,", h1b="prima di lasciare il cantiere.",
-      sub="Pensata per artigiani, impiantisti, manutentori e imprese edili: compili l’intervento in cantiere, il cliente firma sullo schermo e invii il PDF con WhatsApp, email o altre app.",
+      sub="Pensata per artigiani, impiantisti, manutentori e imprese edili: compili il rapportino di intervento in cantiere, il cliente firma sullo schermo e invii il PDF con WhatsApp, email o altre app.",
       note="Rapportini Facili è uno strumento organizzativo personale: non emette certificazioni legali né sostituisce registri o documenti ufficiali.",
       alt="Schermata di Rapportini Facili: ore lavorate, rapportini da firmare e interventi recenti",
       feat_t="Tutto il rapportino, dal telefono.",
       feats=[("Ore e manodopera", "Orari di inizio e fine, pausa, ore di viaggio e manodopera, con totali calcolati in automatico."),
              ("Firma sullo schermo", "Il cliente o il responsabile di cantiere firma direttamente sul tuo smartphone o tablet."),
-             ("Foto prima, durante e dopo", "Scatti e allegati le foto dei lavori: finiscono nel PDF."),
+             ("Foto prima, durante e dopo", "Scatti e alleghi le foto dei lavori: finiscono nel PDF."),
              ("Materiali e spese", "Ricambi, materiali, diritto di chiamata e spese con prezzi e IVA modificabili; un interruttore nasconde i prezzi nel PDF."),
              ("PDF con il tuo logo", "Intestazione aziendale, timbro, note e condizioni; lo condividi dal menu del telefono."),
              ("Clienti, cantieri e statistiche", "Rubrica con storico, rapportini firmati, ricavo per mese e per cliente.")],
@@ -130,7 +130,7 @@ APPS = {
       desc="Scadenzario per termoidraulici e manutentori: revisioni di caldaie e impianti, promemoria WhatsApp ai clienti con un tocco, schede PDF.",
       og_t="Manutenzioni Facili — Scadenzario impianti e promemoria WhatsApp", tw_t="Manutenzioni Facili — Scadenze, WhatsApp e schede PDF",
       pill="SCADENZARIO IMPIANTI • FUNZIONA ANCHE SENZA RETE",
-      h1a="Non perdere più", h1b="una revisione.",
+      h1a="Non perdere più", h1b="una revisione degli impianti.",
       sub="L’agenda tascabile per termoidraulici, installatori, elettricisti e manutentori: tiene le scadenze degli impianti e ti fa richiamare i clienti con un messaggio WhatsApp già pronto.",
       note="Manutenzioni Facili è uno strumento organizzativo personale: non sostituisce libretti, registri o obblighi di legge.",
       alt="Schermata di Manutenzioni Facili: cruscotto con scadenze degli impianti",
@@ -152,7 +152,7 @@ APPS = {
       desc="Service scheduler for heating engineers and installers: boiler and system inspections, one-tap WhatsApp reminders and PDF equipment sheets.",
       og_t="Maintenance: Equipments & Logs — Service reminders and WhatsApp", tw_t="Maintenance: Equipments & Logs — Reminders, WhatsApp and PDF sheets",
       pill="SERVICE SCHEDULER • WORKS WITHOUT A CONNECTION",
-      h1a="Never miss", h1b="a service again.",
+      h1a="Never miss", h1b="an equipment service.",
       sub="The pocket diary for heating engineers, installers, electricians and maintenance technicians: it tracks equipment service dates and lets you call clients back with a ready-made WhatsApp message.",
       note="Maintenance is a personal organisation tool: it does not replace logbooks, registers or legal obligations.",
       alt="Maintenance screenshot: dashboard with upcoming equipment services",
@@ -174,7 +174,7 @@ APPS = {
       desc="Calendario de revisiones para instaladores y técnicos: calderas e instalaciones, avisos por WhatsApp con un toque y fichas PDF.",
       og_t="Mantenimiento: Revisiones App — Revisiones y avisos por WhatsApp", tw_t="Mantenimiento: Revisiones App — Avisos, WhatsApp y fichas PDF",
       pill="CALENDARIO DE REVISIONES • FUNCIONA SIN CONEXIÓN",
-      h1a="No vuelvas a perder", h1b="una revisión.",
+      h1a="No vuelvas a perder", h1b="una revisión de tus instalaciones.",
       sub="La agenda de bolsillo para fontaneros, instaladores, electricistas y técnicos de mantenimiento: guarda las fechas de revisión de las instalaciones y te deja avisar a los clientes con un mensaje de WhatsApp ya preparado.",
       note="Mantenimiento es una herramienta de organización personal: no sustituye libros de mantenimiento, registros ni obligaciones legales.",
       alt="Captura de Mantenimiento: panel con las próximas revisiones de instalaciones",
@@ -200,11 +200,11 @@ APPS = {
     support="https://kharonte.dev/support.html",
     it=dict(
       title="Giustafirma — Dichiarazione di conformità D.M. 37/08",
-      desc="Compila la Dichiarazione di Conformità D.M. 37/08 in cantiere: Allegato I, materiali, schema, verifiche, firma sullo schermo e PDF A4.",
+      desc="Compila la DiCo (Dichiarazione di Conformità D.M. 37/08) in cantiere: Allegato I, materiali, schema, verifiche, firma sullo schermo e PDF A4.",
       og_t="Giustafirma — Dichiarazione di Conformità D.M. 37/08 dal telefono", tw_t="Giustafirma — Dichiarazione di conformità D.M. 37/08 in PDF",
       pill="D.M. 37/08 • FUNZIONA ANCHE SENZA CAMPO",
       h1a="La dichiarazione di conformità,", h1b="compilata in cantiere.",
-      sub="Per installatori, elettricisti, idraulici, termoidraulici e imprese impiantistiche: compili la Dichiarazione di Conformità (D.M. 22 gennaio 2008, n. 37) dal telefono o dal tablet, senza perdere la sera al computer.",
+      sub="Per installatori, elettricisti, idraulici, termoidraulici e imprese impiantistiche: compili la Dichiarazione di Conformità (DiCo, D.M. 22 gennaio 2008, n. 37) dal telefono o dal tablet, senza perdere la sera al computer.",
       note="Giustafirma è uno strumento di compilazione: i requisiti abilitativi, la correttezza dei dati e la responsabilità della dichiarazione restano all’impresa e al Responsabile Tecnico firmatario. Non è affiliata ad alcun ente pubblico o Camera di Commercio.",
       alt="Schermata di Giustafirma: anteprima del PDF della dichiarazione di conformità",
       feat_t="Il fascicolo completo, dal telefono.",
@@ -438,7 +438,7 @@ def page(slug, lang):
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#06080e">
   <link rel="stylesheet" href="{root}style.css?v=20260924e">
-  <link rel="stylesheet" href="{root}products.css?v=20261201e">
+  <link rel="stylesheet" href="{root}products.css?v=20261201f">
   <link rel="stylesheet" href="{root}site.css?v=1">
   <script src="{root}products.js?v=20260924e" defer></script>
   <script type="application/ld+json">

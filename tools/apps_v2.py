@@ -46,7 +46,7 @@ UI2 = {
                priv_l="DATI E PRIVACY", priv_t="Cosa resta sul tuo dispositivo, cosa no.", priv_link="Leggi l’informativa sulla privacy →",
                rel_l="DELLO STESSO STUDIO", rel_t="Altre app che potrebbero servirti.", rel_open="Scopri →",
                cta_l="PROVALA", cta_t="Scarica {name} e provala oggi.", cta_p="Gratis da scaricare, su {plat}.",
-               get="Scarica su", play="Scopri su", ms="Scarica da", plat_mobile="iOS e Android", plat_desktop="Mac e Windows"),
+               get="Scarica su", play="Disponibile su", ms="Scarica da", plat_mobile="iOS e Android", plat_desktop="Mac e Windows"),
     "en": dict(gal_l="REAL SCREENSHOTS", gal_t="Inside the app, screen by screen.", gal_aria="Screenshot gallery",
                steps_l="IN THREE STEPS", steps_t="How it works.", who_l="WHO IT’S FOR", who_t="Built for people who work like this.",
                priv_l="DATA & PRIVACY", priv_t="What stays on your device, and what doesn’t.", priv_link="Read the privacy policy →",

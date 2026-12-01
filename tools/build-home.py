@@ -38,7 +38,7 @@ TR = [
  ('Prova le app <span', 'Try the apps <span', 'Prueba las apps <span'),
  ('Il codice su GitHub ↗', 'Code on GitHub ↗', 'El código en GitHub ↗'),
  ('aria-label="Le nove app in orbita attorno a Caronte. Scegline una per provarla o aprirne la scheda."', 'aria-label="The nine apps orbiting Charon. Pick one to try it or open its page."', 'aria-label="Las nueve apps orbitando Caronte. Elige una para probarla o abrir su ficha."'),
- ('Caronte · tocca un\'app', 'Charon · tap an app', 'Caronte · toca una app'),
+ ("Tocca un'app per provarla", 'Tap an app to try it', 'Toca una app para probarla'),
  ('Non leggere. Prova.', "Don't read. Try.", 'No leer. Probar.'),
  # ---- banco di prova ----
  ('aria-label="Il banco di prova"', 'aria-label="The test bench"', 'aria-label="El banco de pruebas"'),

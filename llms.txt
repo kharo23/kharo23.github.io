@@ -10,6 +10,7 @@ For the complete, detailed description of every app (features, pricing model, av
 - [Rapportini Facili](https://kharonte.dev/rapportini-facili/): Field work reports in PDF for tradespeople and technicians: hours, materials, before/after photos and the client's on-screen signature. Works offline, no account. In English the app is listed as "Work Orders: Field Reports". Free to download; Pro features via in-app purchase.
 - [Manutenzioni Facili](https://kharonte.dev/manutenzioni-facili/): Service scheduler for heating engineers, installers and maintenance technicians: equipment service dates, one-tap WhatsApp reminders to clients and PDF equipment sheets. Works offline, no account. Listed in English as "Maintenance: Equipments & Logs".
 - [Giustafirma](https://kharonte.dev/giustafirma/): Italian D.M. 37/08 declaration of conformity (Annex I) filled in on site and exported as an A4 PDF, with on-screen signature. For Italian installers; works offline. A form-filling tool: legal responsibility stays with the company.
+- [Parcella Facile](https://kharonte.dev/parcella-facile-legal/): Quotes and pro-forma fee statements for geometri, architects, engineers and other professionals, with social-security contribution, VAT and withholding tax computed; PDF with logo. Desktop app for Mac (Mac App Store) and Windows (Microsoft Store), offline, no account.
 - [Foodlio](https://kharonte.dev/foodlio/): Food cost per recipe, margins, target-price suggestions and menu engineering for restaurants, pizzerias, bars and bakeries.
 - [Padel Match Manager](https://kharonte.dev/padel-match-manager/): Organizer for Americano, Mexicano, round-robin and elimination padel tournaments, with automatic court rotations and live leaderboards. Tournament management works offline.
 - [Aegis](https://kharonte.dev/aegis/): Guided breathing, meditations, a private encrypted journal and offline soundscapes. No ads. Premium is offered as monthly and annual subscriptions. Not a medical device.
@@ -32,7 +33,7 @@ Each app has localized pages: Italian at the app URL, English at `/en/` and Span
 
 ## Studio
 
-- [Home (Italian)](https://kharonte.dev/): Interactive demos of all five apps, FAQ and contacts.
+- [Home (Italian)](https://kharonte.dev/): Overview of all the apps, interactive demos of five of them, FAQ and contacts.
 - [Home (English)](https://kharonte.dev/en/) · [Home (Spanish)](https://kharonte.dev/es/)
 - [About](https://kharonte.dev/about.html): Who builds the apps and what custom work is offered ([EN](https://kharonte.dev/en/about.html), [ES](https://kharonte.dev/es/about.html)).
 - [Support](https://kharonte.dev/support.html): Support and FAQ for Preventivi Facili ([EN](https://kharonte.dev/en/support.html), [ES](https://kharonte.dev/es/support.html)).

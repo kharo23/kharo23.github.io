@@ -106,7 +106,7 @@ def footer(lang, up):
     serv = {'it': '/servizi.html', 'en': '/en/services.html', 'es': '/es/servicios.html'}[lang]
     sup = {'it': '/support.html', 'en': '/en/support.html', 'es': '/es/support.html'}[lang]
     pri = {'it': '/privacy.html', 'en': '/en/privacy.html', 'es': '/es/privacy.html'}[lang]
-    apps = ''.join(f'<li><a href="/{s}/{sub}">{n}</a></li>' for s, n, _, _ in APPS)
+    apps = ''.join(f'<li><a href="/{s}/{"" if s.startswith("parcella") else sub}">{n}</a></li>' for s, n, _, _ in APPS)
     return f'''  <footer class="global-footer" style="margin-top: 60px;">
     <div class="container">
       <div class="footer-columns-grid">
@@ -186,7 +186,7 @@ def build_services(lang):
      faq_ld(d['faq']), crumbs(lang, d['breadcrumb'], can)]
     h, up = head('services', lang, None, d['title'], d['desc'], f'assets/og-card-{lang}.jpg', ld)
     s3 = d['s3']
-    applist = ''.join(f'          <article class="bento-card col-4">\n            <h3 class="bento-title">{n}</h3>\n            <p class="bento-text">{e(desc[lang])}{"" if live else " (" + s3[3] + ")"}</p>\n            <a class="cta-btn-secondary" style="margin-top:14px;display:inline-flex;padding:10px 18px;" href="/{slug}/{sub}">{s3[4]} →</a>\n          </article>\n' for slug, n, desc, live in APPS)
+    applist = ''.join(f'          <article class="bento-card col-4">\n            <h3 class="bento-title">{n}</h3>\n            <p class="bento-text">{e(desc[lang])}{"" if live else " (" + s3[3] + ")"}</p>\n            <a class="cta-btn-secondary" style="margin-top:14px;display:inline-flex;padding:10px 18px;" href="/{slug}/{'' if slug.startswith('parcella') else sub}">{s3[4]} →</a>\n          </article>\n' for slug, n, desc, live in APPS)
     body = f'''<body class="product-page hub-page about-page">
   <a href="#main" class="skip-link">{L[lang]["skip"]}</a>
 {header('services', lang, None, up)}  <main id="main">

@@ -16,7 +16,7 @@ PLAY_SVG = re.search(r'(<svg viewBox="0 0 512 512".*?</svg>)', AEGIS, re.S).grou
 E = html.escape
 OTHERS = [  # (slug, nome) per il footer "Le nostre app"
     ("preventivi-facili", "Preventivi Facili"), ("rapportini-facili", "Rapportini Facili"),
-    ("manutenzioni-facili", "Manutenzioni Facili"), ("giustafirma", "Giustafirma"),
+    ("manutenzioni-facili", "Manutenzioni Facili"), ("giustafirma", "Giustafirma"), ("parcella-facile-legal", "Parcella Facile"),
     ("foodlio", "Foodlio"), ("padel-match-manager", "Padel Match Manager"),
     ("aegis", "Aegis"), ("flipeven", "FlipEven"),
 ]
@@ -322,7 +322,7 @@ def page(slug, lang):
           </details>
 ''' for q, r in t["faqs"])
     foot_links = "".join(
-        f'<li><a href="{"./" if s == slug else root + s + "/" + prefix}">{n}</a></li>\n            ' for s, n in OTHERS)
+        f'<li><a href="{"./" if s == slug else root + s + "/" + ("" if s.startswith("parcella") else prefix)}">{n}</a></li>\n            ' for s, n in OTHERS)
     home = root + prefix
 
     return f'''<!doctype html>

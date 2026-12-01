@@ -6,7 +6,7 @@ Last updated: 2026-12-01. Canonical site: https://kharonte.dev/ (Italian), https
 
 Kharonte Studio is an independent one-person software studio run by the developer known as @kharonteAppDev (GitHub: https://github.com/kharo23, TikTok: https://www.tiktok.com/@kharonteappdev, Instagram: https://www.instagram.com/kharonte.appdev/). The developer has 10+ years of experience in software development. One person designs, builds, tests and publishes every app, from the interface to the App Store and Google Play listings. The studio's approach: native apps, fast, on-device first, offline where possible, and without hidden subscriptions.
 
-The website itself is built to demonstrate this: it loads no third-party resources (fonts are self-hosted), sets no cookies and uses no analytics or trackers. The home page contains working miniature demos of the five apps (a PDF quote generator, a food-cost margin calculator, a padel Americano tournament generator, a guided breathing orb and a reseller profit calculator) that run entirely in the visitor's browser.
+The website itself is built to demonstrate this: it loads no third-party resources (fonts are self-hosted), sets no cookies and uses no analytics or trackers. The home page contains working miniature demos of five of the apps (a PDF quote generator, a food-cost margin calculator, a padel Americano tournament generator, a guided breathing orb and a reseller profit calculator) that run entirely in the visitor's browser.
 
 Contact: kharonte.appdev@gmail.com
 
@@ -44,6 +44,13 @@ Contact: kharonte.appdev@gmail.com
 - Pricing model: free to download with a draft preview; the full PDF without watermark needs a single-document unlock (one-off) or an annual Pro plan; prices and terms are shown in the app.
 - Stores: App Store (https://apps.apple.com/it/app/giustafirma-impianti-dm-37-08/id6828321891) and Google Play (package com.kharonte.dicofacile).
 - Disclaimer: a form-filling tool; the qualification requirements, the accuracy of the data and the legal responsibility remain with the company and the signing Technical Manager. Not affiliated with any public body or Chamber of Commerce.
+
+### Parcella Facile (quotes and pro-forma fees for professionals, Mac and Windows)
+- Page: https://kharonte.dev/parcella-facile-legal/ (Italian)
+- Purpose: prepare quotes and pro-forma fee statements for surveyors (geometri), architects, engineers, experts and other freelancers, with social-security contribution, VAT and withholding tax calculated and a PDF with the user's logo.
+- Platforms: desktop. Mac (Mac App Store, https://apps.apple.com/it/app/id6826645517) and Windows (Microsoft Store, https://apps.microsoft.com/detail/9nnxm0svls67). Not available on iOS or Android.
+- Data: works offline and without an account.
+- Pricing model: free to download; an unlock is offered as an in-app purchase (see the store listing).
 
 ### Foodlio (food cost and menu engineering)
 - Page: https://kharonte.dev/foodlio/ (EN: /foodlio/en/, ES: /foodlio/es/)
@@ -85,7 +92,7 @@ Besides its own apps, the studio takes on custom projects: native mobile apps fo
 ## Frequently asked questions
 
 - Who is behind Kharonte Studio? An independent one-person studio (@kharonteAppDev): one person designs, develops and publishes every app.
-- Which platforms? Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play.
+- Which platforms? Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play; Parcella Facile is a Mac and Windows app.
 - Do the apps work offline and respect privacy? They are designed to keep content on the device and work offline. Some apps collect limited, pseudonymous usage events and diagnostics (for example about purchases or crashes): see each app's privacy policy. The website uses no cookies or trackers.
 - Are they free? Published apps can be downloaded for free; paid options differ per app (see the pricing model above and the store listings).
 - Is custom software available? Yes, see "Custom work".

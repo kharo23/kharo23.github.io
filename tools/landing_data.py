@@ -22,7 +22,7 @@ SERVICES = {
      ("Design e prototipo", "Schermate pensate per il gesto reale dell'utente, validate su un prototipo prima dello sviluppo."),
      ("Sviluppo e test", "Sviluppo nativo, test su dispositivi reali, attenzione a prestazioni e accessibilità."),
      ("Pubblicazione e assistenza", "Build, revisione degli store, scheda, screenshot e supporto dopo il lancio.")]),
-  s3=("Lavori pubblicati", "Cinque prodotti, dall'interfaccia agli store.", "Le app dello studio mostrano come lavoro. Puoi provarne le demo direttamente nella home.",
+  s3=("Lavori pubblicati", "Nove prodotti, dall'interfaccia agli store.", "Le app dello studio mostrano come lavoro. Puoi provarne le demo direttamente nella home.",
      "Su App Store", "Vedi la scheda"),
   faq_label="Prima di scrivermi", faq_title="Domande frequenti",
   faq=[("Come si inizia?", "Scrivimi a %s con una breve descrizione del progetto, degli utenti a cui è destinato e delle scadenze: ti rispondo con i passi successivi." % MAIL),
@@ -45,7 +45,7 @@ SERVICES = {
      ("Design and prototype", "Screens designed around the user's real gesture, validated on a prototype before development."),
      ("Build and test", "Native development, testing on real devices, attention to performance and accessibility."),
      ("Release and support", "Build, store review, listing, screenshots and support after launch.")]),
-  s3=("Published work", "Five products, from interface to the stores.", "The studio's own apps show how I work. You can try their demos right on the home page.",
+  s3=("Published work", "Nine products, from interface to the stores.", "The studio's own apps show how I work. You can try their demos right on the home page.",
      "On the App Store", "See details"),
   faq_label="Before you write", faq_title="Frequently asked questions",
   faq=[("How do we start?", "Write to %s with a short description of the project, its users and your deadlines: I'll reply with the next steps." % MAIL),
@@ -68,7 +68,7 @@ SERVICES = {
      ("Diseño y prototipo", "Pantallas pensadas para el gesto real del usuario, validadas en un prototipo antes de desarrollar."),
      ("Desarrollo y pruebas", "Desarrollo nativo, pruebas en dispositivos reales y atención al rendimiento y la accesibilidad."),
      ("Publicación y soporte", "Compilación, revisión de las tiendas, ficha, capturas y soporte tras el lanzamiento.")]),
-  s3=("Trabajos publicados", "Cinco productos, de la interfaz a las tiendas.", "Las apps del estudio muestran cómo trabajo. Puedes probar sus demos directamente en la página de inicio.",
+  s3=("Trabajos publicados", "Nueve productos, de la interfaz a las tiendas.", "Las apps del estudio muestran cómo trabajo. Puedes probar sus demos directamente en la página de inicio.",
      "En App Store", "Ver la ficha"),
   faq_label="Antes de escribirme", faq_title="Preguntas frecuentes",
   faq=[("¿Cómo se empieza?", "Escríbeme a %s con una breve descripción del proyecto, de sus usuarios y de tus plazos: te respondo con los siguientes pasos." % MAIL),
@@ -81,10 +81,14 @@ SERVICES = {
 # apps (per elenco prove)
 APPS = [
  ('preventivi-facili', 'Preventivi Facili', {'it': "Preventivi PDF in 30 secondi per artigiani e professionisti.", 'en': "PDF quotes in 30 seconds for tradespeople and freelancers.", 'es': "Presupuestos PDF en 30 segundos para profesionales y autónomos."}, True),
+ ('rapportini-facili', 'Rapportini Facili', {'it': "Rapportini di cantiere con foto, ore e firma del cliente.", 'en': "Job reports with photos, hours and the client's signature.", 'es': "Partes de obra con fotos, horas y firma del cliente."}, True),
+ ('manutenzioni-facili', 'Manutenzioni Facili', {'it': "Scadenzario degli impianti e promemoria WhatsApp ai clienti.", 'en': "Equipment service dates and WhatsApp reminders to clients.", 'es': "Calendario de revisiones y avisos por WhatsApp a los clientes."}, True),
+ ('giustafirma', 'Giustafirma', {'it': "Dichiarazione di conformità D.M. 37/08 in PDF, in cantiere.", 'en': "Italian D.M. 37/08 declaration of conformity in PDF, on site.", 'es': "Declaración de conformidad italiana D.M. 37/08 en PDF, en la obra."}, True),
  ('foodlio', 'Foodlio', {'it': "Food cost, margini e menu engineering per ristoranti e bar.", 'en': "Food cost, margins and menu engineering for restaurants and bars.", 'es': "Food cost, márgenes e ingeniería de menú para restaurantes y bares."}, True),
  ('padel-match-manager', 'Padel Match Manager', {'it': "Tornei di padel Americano, Mexicano e gironi.", 'en': "Americano, Mexicano and round-robin padel tournaments.", 'es': "Torneos de pádel Americano, Mexicano y liguillas."}, True),
  ('aegis', 'Aegis', {'it': "Respirazione guidata, meditazioni e diario privato.", 'en': "Guided breathing, meditation and a private journal.", 'es': "Respiración guiada, meditaciones y diario privado."}, True),
- ('flipeven', 'FlipEven', {'it': "Punto di pareggio e guadagno netto per chi rivende.", 'en': "Break-even and net profit for resellers.", 'es': "Punto de equilibrio y ganancia neta para quien revende."}, False),
+ ('flipeven', 'FlipEven', {'it': "Punto di pareggio e guadagno netto per chi rivende.", 'en': "Break-even and net profit for resellers.", 'es': "Punto de equilibrio y ganancia neta para quien revende."}, True),
+ ('parcella-facile-legal', 'Parcella Facile', {'it': "Preventivi e parcelle proforma per professionisti, su Mac e Windows.", 'en': "Quotes and pro-forma fees for professionals, on Mac and Windows.", 'es': "Presupuestos y minutas proforma para profesionales, en Mac y Windows."}, True),
 ]
 
 # ---------------------------------------------------------------- PAGINE PER MESTIERE

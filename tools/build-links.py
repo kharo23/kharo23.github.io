@@ -6,6 +6,9 @@ import html, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 APPS = [  # slug, nome, riga, icona, App Store, pacchetto Play, pagina del sito
     ("preventivi", "Preventivi Facili", "Preventivi in PDF per artigiani, con firma del cliente", "assets/app-icons/preventivi-128.webp", "https://apps.apple.com/it/app/preventivi-facili-artigiani/id6775595665", "com.kharonte.preventivifacili", "/preventivi-facili/"),
+    ("rapportini", "Rapportini Facili", "Rapportini di cantiere con foto, ore e firma del cliente", "assets/app-icons/rapportini-128.webp", "https://apps.apple.com/it/app/rapportini-facili-interventi/id6823911391", "com.kharonte.rapportinifacili", "/rapportini-facili/"),
+    ("manutenzioni", "Manutenzioni Facili", "Scadenzario impianti e promemoria WhatsApp ai clienti", "assets/app-icons/manutenzioni-128.webp", "https://apps.apple.com/it/app/manutenzioni-facili-scadenze/id6826640893", "com.kharonte.manutenzionifacili", "/manutenzioni-facili/"),
+    ("giustafirma", "Giustafirma", "Dichiarazione di conformità D.M. 37/08 in PDF, in cantiere", "assets/app-icons/giustafirma-128.webp", "https://apps.apple.com/it/app/giustafirma-impianti-dm-37-08/id6828321891", "com.kharonte.dicofacile", "/giustafirma/"),
     ("flipeven", "FlipEven", "Guadagno netto e punto di pareggio per chi rivende", "assets/app-icons/flipeven-128.webp", "https://apps.apple.com/it/app/flipeven/id6795444732", "com.kharonte.flipeven", "/flipeven/"),
     ("foodlio", "Foodlio", "Food cost e margini di ogni ricetta", "assets/app-icons/foodlio-128.webp", "https://apps.apple.com/it/app/id6777711571", "com.kharonte.food_cost_pro", "/foodlio/"),
     ("padel", "Padel Match Manager", "Tornei di padel, punteggi e classifica", "assets/app-icons/padel-128.webp", "https://apps.apple.com/it/app/id6775152321", "it.kharonte.padel_tournament_organizer", "/padel-match-manager/"),

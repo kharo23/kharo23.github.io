@@ -8,7 +8,7 @@ from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 APPS = {'rapportini-facili': ('Rapportini Facili', '#14b8a6'), 'manutenzioni-facili': ('Manutenzioni Facili', '#f59e0b'),
-        'giustafirma': ('Giustafirma', '#60a5fa')}
+        'giustafirma': ('Giustafirma', '#60a5fa'), 'parcella-facile': ('Parcella Facile', '#fb923c')}
 os.chdir(ROOT)
 for slug, (name, ac) in APPS.items():
     for lang in ('it', 'en', 'es'):
@@ -17,6 +17,7 @@ for slug, (name, ac) in APPS.items():
         h1 = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S).group(1)
         h1 = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<br\s*/?>', ' ', h1))).split())
         q = dict(nm=name, ac=ac, ic=f'../{slug}/icon.png', sh=f'../{slug}/screenshot-{lang}.webp', h=h1)
+        if slug == 'parcella-facile': q.update(wide='1', plat='Mac · Windows')
         out = f'assets/og/{slug}-{lang}.jpg'
         png = tempfile.mktemp(suffix='.png')
         url = (ROOT / 'tools' / 'og-app.html').as_uri() + '?' + urllib.parse.urlencode(q)

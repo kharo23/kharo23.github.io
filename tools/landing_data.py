@@ -88,7 +88,7 @@ APPS = [
  ('padel-match-manager', 'Padel Match Manager', {'it': "Tornei di padel Americano, Mexicano e gironi.", 'en': "Americano, Mexicano and round-robin padel tournaments.", 'es': "Torneos de pádel Americano, Mexicano y liguillas."}, True),
  ('aegis', 'Aegis', {'it': "Respirazione guidata, meditazioni e diario privato.", 'en': "Guided breathing, meditation and a private journal.", 'es': "Respiración guiada, meditaciones y diario privado."}, True),
  ('flipeven', 'FlipEven', {'it': "Punto di pareggio e guadagno netto per chi rivende.", 'en': "Break-even and net profit for resellers.", 'es': "Punto de equilibrio y ganancia neta para quien revende."}, True),
- ('parcella-facile-legal', 'Parcella Facile', {'it': "Preventivi e parcelle proforma per professionisti, su Mac e Windows.", 'en': "Quotes and pro-forma fees for professionals, on Mac and Windows.", 'es': "Presupuestos y minutas proforma para profesionales, en Mac y Windows."}, True),
+ ('parcella-facile', 'Parcella Facile', {'it': "Preventivi e parcelle proforma per professionisti, su Mac e Windows.", 'en': "Quotes and pro-forma fees for professionals, on Mac and Windows.", 'es': "Presupuestos y minutas proforma para profesionales, en Mac y Windows."}, True),
 ]
 
 # ---------------------------------------------------------------- PAGINE PER MESTIERE

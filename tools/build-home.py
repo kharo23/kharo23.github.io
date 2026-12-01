@@ -261,7 +261,7 @@ LANGS = {
     'es': dict(idx=2, htmllang='es', locale='es_ES', canon='https://kharonte.dev/es/', screens='es', ct='kharo23_hub_es', hl='es'),
 }
 
-PRODUCTS = ['preventivi-facili', 'foodlio', 'padel-match-manager', 'aegis', 'flipeven']
+PRODUCTS = ['preventivi-facili', 'rapportini-facili', 'manutenzioni-facili', 'giustafirma', 'parcella-facile', 'foodlio', 'padel-match-manager', 'aegis', 'flipeven']
 
 
 def fix_webpage(s, lang, cfg):

@@ -46,7 +46,7 @@ Contact: kharonte.appdev@gmail.com
 - Disclaimer: a form-filling tool; the qualification requirements, the accuracy of the data and the legal responsibility remain with the company and the signing Technical Manager. Not affiliated with any public body or Chamber of Commerce.
 
 ### Parcella Facile (quotes and pro-forma fees for professionals, Mac and Windows)
-- Page: https://kharonte.dev/parcella-facile-legal/ (Italian)
+- Page: https://kharonte.dev/parcella-facile/ (EN: /parcella-facile/en/, ES: /parcella-facile/es/)
 - Purpose: prepare quotes and pro-forma fee statements for surveyors (geometri), architects, engineers, experts and other freelancers, with social-security contribution, VAT and withholding tax calculated and a PDF with the user's logo.
 - Platforms: desktop. Mac (Mac App Store, https://apps.apple.com/it/app/id6826645517) and Windows (Microsoft Store, https://apps.microsoft.com/detail/9nnxm0svls67). Not available on iOS or Android.
 - Data: works offline and without an account.

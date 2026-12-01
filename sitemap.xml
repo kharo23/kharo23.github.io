@@ -189,6 +189,37 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Parcella Facile -->
+  <url>
+    <loc>https://kharonte.dev/parcella-facile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/parcella-facile/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/parcella-facile/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/parcella-facile/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/parcella-facile/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/parcella-facile/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/parcella-facile/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/parcella-facile/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/parcella-facile/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/parcella-facile/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/parcella-facile/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/parcella-facile/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/parcella-facile/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/parcella-facile/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/parcella-facile/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Foodlio -->
   <url>
     <loc>https://kharonte.dev/foodlio/</loc>

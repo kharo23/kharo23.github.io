@@ -16,19 +16,21 @@ h1{position:absolute;left:72px;top:228px;width:640px;font:340 64px/1.08 F;letter
 .url b{color:var(--ac);font-weight:500}
 .phone{position:absolute;right:92px;top:44px;width:290px;border-radius:44px;padding:11px;background:linear-gradient(145deg,#2a2d33,#0e0f12);border:1.5px solid rgba(236,230,216,.25);box-shadow:0 40px 90px rgba(0,0,0,.65);transform:rotate(4deg)}
 .phone img{display:block;width:100%;border-radius:34px}
-.bar{position:absolute;left:72px;top:206px;width:64px;height:4px;border-radius:4px;background:var(--ac)}
+.phone.wide{width:600px;right:44px;top:150px;padding:0;border-radius:14px;transform:rotate(-2deg);background:#111}.phone.wide img{border-radius:14px}.bar{position:absolute;left:72px;top:206px;width:64px;height:4px;border-radius:4px;background:var(--ac)}
 </style></head><body>
 <div class="glow"></div>
 <div class="brand"><img id="ic"><div><b id="nm"></b><span>Kharonte Studio</span></div></div>
 <div class="bar"></div><h1 id="h"></h1>
 <div class="phone"><img id="sh"></div>
-<div class="url"><b>kharonte.dev</b> · iOS &amp; Android</div>
+<div class="url"><b>kharonte.dev</b> · <span id="pl">iOS &amp; Android</span></div>
 <script>
 const q=new URLSearchParams(location.search);
 document.body.style.setProperty('--ac',q.get('ac'));
 document.getElementById('ic').src=q.get('ic');document.getElementById('sh').src=q.get('sh');
 document.getElementById('nm').textContent=q.get('nm');
+if(q.get('plat'))document.getElementById('pl').textContent=q.get('plat');
+if(q.get('wide')){document.querySelector('.phone').classList.add('wide');document.getElementById('h').style.width='440px'}
 const h=document.getElementById('h');h.textContent=q.get('h');
-const n=q.get('h').length;h.style.fontSize=(n>70?52:n>52?58:64)+'px';
+const n=q.get('h').length;h.style.fontSize=(q.get('wide')?(n>40?46:52):(n>70?52:n>52?58:64))+'px';
 Promise.all([document.fonts.ready,...[...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r}))]).then(()=>document.title='ready');
 </script></body></html>

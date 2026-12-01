@@ -16,7 +16,7 @@ PLAY_SVG = re.search(r'(<svg viewBox="0 0 512 512".*?</svg>)', AEGIS, re.S).grou
 E = html.escape
 OTHERS = [  # (slug, nome) per il footer "Le nostre app"
     ("preventivi-facili", "Preventivi Facili"), ("rapportini-facili", "Rapportini Facili"),
-    ("manutenzioni-facili", "Manutenzioni Facili"), ("giustafirma", "Giustafirma"), ("parcella-facile-legal", "Parcella Facile"),
+    ("manutenzioni-facili", "Manutenzioni Facili"), ("giustafirma", "Giustafirma"), ("parcella-facile", "Parcella Facile"),
     ("foodlio", "Foodlio"), ("padel-match-manager", "Padel Match Manager"),
     ("aegis", "Aegis"), ("flipeven", "FlipEven"),
 ]
@@ -28,21 +28,21 @@ UI = {
                plans="Piani e Prezzi", dl="Scarica l’app", explore="Esplora", ours="Le nostre app", support="Supporto",
                assist="Assistenza", priv="Privacy", contact="Contattami", by="Un’app di Kharonte Studio.",
                custom='Cerchi sviluppo software su misura o un progetto custom? <a href="mailto:kharonte.appdev@gmail.com?subject=Progetto%20Custom">Scrivimi</a>.',
-               stores="Scopri l’app sugli store →", lang="Lingua / Language / Idioma", more="Vuoi fare di più?"),
+               stores="Scopri l’app sugli store →", lang="Lingua / Language / Idioma", more="Vuoi fare di più?", ms_get="Scarica da"),
     "en": dict(locale="en_US", skip="Skip to content", nav="Main navigation", feat="Features", faq="FAQ",
                menu="Open menu", all="All apps ↗", all_foot="All apps", get="Download on the", play="Get it on",
                inside="INSIDE", before="BEFORE YOU START", faq_t="Frequently asked questions", start="START HERE",
                plans="Plans & pricing", dl="Get the app", explore="Explore", ours="Our apps", support="Support",
                assist="Support", priv="Privacy", contact="Contact me", by="An app by Kharonte Studio.",
                custom='Looking for custom software development? <a href="mailto:kharonte.appdev@gmail.com?subject=Custom%20Project">Write to me</a>.',
-               stores="See the app on the stores →", lang="Lingua / Language / Idioma", more="Want more?"),
+               stores="See the app on the stores →", lang="Lingua / Language / Idioma", more="Want more?", ms_get="Get it from"),
     "es": dict(locale="es_ES", skip="Ir al contenido", nav="Navegación principal", feat="Funciones", faq="FAQ",
                menu="Abrir el menú", all="Todas las apps ↗", all_foot="Todas las apps", get="Descarga en", play="Disponible en",
                inside="DENTRO DE", before="ANTES DE EMPEZAR", faq_t="Preguntas frecuentes", start="EMPIEZA AQUÍ",
                plans="Planes y precios", dl="Descarga la app", explore="Explorar", ours="Nuestras apps", support="Soporte",
                assist="Soporte", priv="Privacidad", contact="Contáctame", by="Una app de Kharonte Studio.",
                custom='¿Buscas desarrollo de software a medida? <a href="mailto:kharonte.appdev@gmail.com?subject=Proyecto%20a%20medida">Escríbeme</a>.',
-               stores="Descubre la app en las tiendas →", lang="Lingua / Language / Idioma", more="¿Quieres más?"),
+               stores="Descubre la app en las tiendas →", lang="Lingua / Language / Idioma", more="¿Quieres más?", ms_get="Consíguela en"),
 }
 
 APPS = {
@@ -269,6 +269,82 @@ APPS = {
  ),
 }
 
+APPS["parcella-facile"] = dict(
+    name="Parcella Facile", cls="parcella", accent="#fb923c", category="BusinessApplication", desktop=True,
+    ios="https://apps.apple.com/it/app/parcella-facile-preventivi/id6826645517", appid="6826645517",
+    ms="https://apps.microsoft.com/detail/9nnxm0svls67", play=None,
+    privacy="https://kharonte.dev/parcella-facile-legal/privacy.html",
+    support="https://kharonte.dev/parcella-facile-legal/support.html",
+    it=dict(
+      title="Parcella Facile — Preventivi e proforma, Mac e Windows",
+      desc="Preventivi e parcelle proforma per geometri, architetti, ingegneri e freelance: cassa, IVA e ritenuta calcolate, PDF con logo. Mac e Windows.",
+      og_t="Parcella Facile — Preventivi e parcelle proforma per professionisti", tw_t="Parcella Facile — Cassa, IVA e ritenuta calcolate per te",
+      pill="PER MAC E WINDOWS • SENZA ACCOUNT",
+      h1a="Cassa, IVA e ritenuta", h1b="calcolate per te.",
+      sub="Per geometri, architetti, ingegneri, periti, consulenti e liberi professionisti: prepari preventivi e parcelle proforma e li esporti in un PDF con il tuo logo e i tuoi dati. Tutto resta sul tuo computer.",
+      note="Parcella Facile non emette fatture elettroniche e non si collega al Sistema di Interscambio: i documenti sono preventivi o proforma, privi di valore fiscale. La fattura si emette con il tuo programma abituale.",
+      alt="Schermata di Parcella Facile: editor di una parcella proforma con cassa, IVA e ritenuta calcolate",
+      feat_t="Dal preventivo alla parcella, sul tuo computer.",
+      feats=[("Preventivi e parcelle proforma", "Cliente, voci, quantità e prezzi: l'app calcola i totali per te."),
+             ("Cassa, IVA e ritenuta", "Cassa previdenziale o rivalsa, IVA ordinaria, forfettaria o esente, ritenuta d'acconto e bollo facoltativo, fino al netto da pagare."),
+             ("PDF con il tuo logo", "Un PDF ordinato con i tuoi dati e le tue condizioni, pronto da inviare."),
+             ("Stato di ogni documento", "Bozza, inviato, accettato, pagato; duplichi un documento o trasformi un preventivo in parcella."),
+             ("Un file sul tuo computer", "Nessun account e nessun server: i documenti restano sul tuo Mac o PC, con copie di sicurezza."),
+             ("Una vera app desktop", "Menu e scorciatoie da tastiera, tema chiaro e scuro.")],
+      plans_h="Scopri Parcella Facile", plans_p="Prepara il primo documento e guarda il PDF prima di inviarlo.",
+      plans_more="Gratis con 3 documenti, poi un solo acquisto nell'app per sbloccare i documenti illimitati, senza abbonamento. Uguale sul Mac App Store e sul Microsoft Store.",
+      faqs=[("Su quali computer funziona?", "Su Mac (dal Mac App Store, macOS 12 o successivo) e su Windows (dal Microsoft Store). Non è disponibile su iPhone, iPad o Android."),
+            ("Serve un account o una connessione?", "No: non serve un account e i documenti restano in un file sul tuo computer."),
+            ("Emette fatture elettroniche?", "No. Non si collega al Sistema di Interscambio: i documenti sono preventivi o proforma, privi di valore fiscale. La fattura si emette con il tuo programma abituale."),
+            ("Quanto costa?", "È gratuita con 3 documenti; per averne di illimitati c'è un unico acquisto nell'app, senza abbonamento. Il prezzo è indicato nello store.")]),
+    en=dict(
+      title="Parcella Facile — Quotes and pro-forma, Mac and Windows",
+      desc="Quotes and pro-forma fees for Italian surveyors, architects, engineers and freelancers: contribution, VAT, withholding calculated. Mac, Windows.",
+      og_t="Parcella Facile — Quotes and pro-forma fees for professionals", tw_t="Parcella Facile — Contribution, VAT and withholding calculated for you",
+      pill="FOR MAC AND WINDOWS • NO ACCOUNT",
+      h1a="Contribution, VAT and withholding", h1b="calculated for you.",
+      sub="For Italian surveyors, architects, engineers, experts, consultants and freelancers: prepare quotes and pro-forma fee statements and export them as a PDF with your logo and details. Everything stays on your computer.",
+      note="Parcella Facile does not issue electronic invoices and does not connect to the Italian Exchange System (SDI): documents are quotes or pro-forma statements with no tax value. Issue the invoice with your usual software.",
+      alt="Parcella Facile screenshot: pro-forma fee editor with contribution, VAT and withholding calculated",
+      feat_t="From quote to fee statement, on your computer.",
+      feats=[("Quotes and pro-forma statements", "Client, items, quantities and prices: the app calculates the totals for you."),
+             ("Contribution, VAT and withholding", "Social-security contribution or surcharge, standard, flat-rate or exempt VAT, withholding tax and optional stamp duty, down to the net amount payable."),
+             ("PDF with your logo", "A tidy PDF with your details and terms, ready to send."),
+             ("Status of every document", "Draft, sent, accepted, paid; duplicate a document or turn a quote into a fee statement."),
+             ("One file on your computer", "No account and no server: documents stay on your Mac or PC, with backups."),
+             ("A real desktop app", "Menus and keyboard shortcuts, light and dark theme.")],
+      plans_h="Discover Parcella Facile", plans_p="Prepare a first document and preview the PDF before you send it.",
+      plans_more="Free with 3 documents, then a single in-app purchase unlocks unlimited documents, with no subscription. The same on the Mac App Store and the Microsoft Store.",
+      faqs=[("Which computers does it run on?", "On Mac (from the Mac App Store, macOS 12 or later) and on Windows (from the Microsoft Store). It is not available on iPhone, iPad or Android."),
+            ("Do I need an account or a connection?", "No account is needed and documents stay in a file on your computer."),
+            ("Does it issue electronic invoices?", "No. It does not connect to the Italian Exchange System (SDI): documents are quotes or pro-forma statements with no tax value. Issue the invoice with your usual software."),
+            ("How much does it cost?", "It is free with 3 documents; unlimited documents need a single in-app purchase, with no subscription. The price is shown in the store."),
+            ("Is it only for Italy?", "It is designed for Italian professionals (social-security contribution, VAT, withholding tax) and its documents are in Italian.")]),
+    es=dict(
+      title="Parcella Facile — Presupuestos y proforma, Mac y Windows",
+      desc="Presupuestos y minutas proforma para profesionales italianos: cotización, IVA y retención calculados, PDF con tu logo. Para Mac y Windows, sin conexión.",
+      og_t="Parcella Facile — Presupuestos y minutas proforma para profesionales", tw_t="Parcella Facile — Cotización, IVA y retención calculados por ti",
+      pill="PARA MAC Y WINDOWS • SIN CUENTA",
+      h1a="Cotización, IVA y retención", h1b="calculados por ti.",
+      sub="Para agrimensores, arquitectos, ingenieros, peritos, consultores y autónomos italianos: preparas presupuestos y minutas proforma y los exportas en un PDF con tu logo y tus datos. Todo se queda en tu ordenador.",
+      note="Parcella Facile no emite facturas electrónicas ni se conecta al Sistema de Intercambio italiano (SDI): los documentos son presupuestos o proformas sin valor fiscal. La factura se emite con tu programa habitual.",
+      alt="Captura de Parcella Facile: editor de una minuta proforma con cotización, IVA y retención calculados",
+      feat_t="Del presupuesto a la minuta, en tu ordenador.",
+      feats=[("Presupuestos y minutas proforma", "Cliente, conceptos, cantidades y precios: la app calcula los totales por ti."),
+             ("Cotización, IVA y retención", "Cotización a la caja de previsión o recargo, IVA ordinario, a tanto alzado o exento, retención y timbre opcional, hasta el neto a pagar."),
+             ("PDF con tu logo", "Un PDF ordenado con tus datos y condiciones, listo para enviar."),
+             ("Estado de cada documento", "Borrador, enviado, aceptado, pagado; duplicas un documento o conviertes un presupuesto en minuta."),
+             ("Un archivo en tu ordenador", "Sin cuenta y sin servidor: los documentos se quedan en tu Mac o PC, con copias de seguridad."),
+             ("Una app de escritorio de verdad", "Menús y atajos de teclado, tema claro y oscuro.")],
+      plans_h="Descubre Parcella Facile", plans_p="Prepara un primer documento y mira el PDF antes de enviarlo.",
+      plans_more="Gratis con 3 documentos; después, una única compra en la app desbloquea documentos ilimitados, sin suscripción. Igual en Mac App Store y Microsoft Store.",
+      faqs=[("¿En qué ordenadores funciona?", "En Mac (desde la Mac App Store, macOS 12 o posterior) y en Windows (desde la Microsoft Store). No está disponible en iPhone, iPad ni Android."),
+            ("¿Necesito una cuenta o conexión?", "No hace falta cuenta y los documentos se quedan en un archivo en tu ordenador."),
+            ("¿Emite facturas electrónicas?", "No. No se conecta al Sistema de Intercambio italiano (SDI): los documentos son presupuestos o proformas sin valor fiscal. La factura se emite con tu programa habitual."),
+            ("¿Cuánto cuesta?", "Es gratuita con 3 documentos; para tenerlos ilimitados hay una única compra en la app, sin suscripción. El precio se indica en la tienda."),
+            ("¿Es solo para Italia?", "Está pensada para profesionales italianos (cotización, IVA, retención) y sus documentos están en italiano.")]),
+)
+
 
 def j(o):
     return json.dumps(o, ensure_ascii=False, indent=2)
@@ -278,7 +354,7 @@ def page(slug, lang):
     a, t, u = APPS[slug], APPS[slug][lang], UI[lang]
     name = a["name"] if lang == "it" else {"rapportini-facili": {"en": "Work Orders: Field Reports", "es": "Partes de Trabajo"},
                                            "manutenzioni-facili": {"en": "Maintenance: Equipments & Logs", "es": "Mantenimiento: Revisiones"},
-                                           "giustafirma": {"en": "Giustafirma", "es": "Giustafirma"}}[slug][lang]
+                                           "giustafirma": {"en": "Giustafirma", "es": "Giustafirma"}}.get(slug, {}).get(lang, a["name"])
     up = "" if lang == "it" else "../"           # dalla cartella della pagina alla cartella app
     root = "../" if lang == "it" else "../../"   # alla radice del sito
     prefix = {"it": "", "en": "en/", "es": "es/"}[lang]
@@ -287,7 +363,10 @@ def page(slug, lang):
     h1 = f'{t["h1a"]}<br><span class="hero-gradient-text">{t["h1b"]}</span>'
     h1_plain = f'{t["h1a"]} {t["h1b"]}'
     store_it = f'https://apps.apple.com/{"it/" if lang == "it" else ""}app/id{a["appid"]}?ct=kharo23_site'
-    play = f'https://play.google.com/store/apps/details?id={a["play"]}&hl={lang}&referrer=utm_source%3Dkharo23_site%26utm_medium%3Dlanding%26utm_campaign%3Ddirect'
+    desktop = a.get("desktop", False)
+    play = None if desktop else f'https://play.google.com/store/apps/details?id={a["play"]}&hl={lang}&referrer=utm_source%3Dkharo23_site%26utm_medium%3Dlanding%26utm_campaign%3Ddirect'
+    ms = a.get("ms", "") + {"it": "?hl=it-IT&gl=IT", "en": "?hl=en-US&gl=US", "es": "?hl=es-ES&gl=ES"}[lang]
+    WIN_SVG = '<svg viewBox="0 0 88 88" aria-hidden="true"><path fill="#00a4ef" d="M0 12.4 35.7 7.6V42H0zM40 6.9 88 0v41.8H40zM0 46h35.7v34.4L0 75.6zM40 46h48v42L40 81.3z"/></svg>'
 
     def sw(sel):  # selettore lingua
         links = {"it": f"{root}{slug}/", "en": f"{root}{slug}/en/", "es": f"{root}{slug}/es/"}
@@ -297,9 +376,9 @@ def page(slug, lang):
 
     feat_list = [x[0] for x in t["feats"]]
     app_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": f"{url}#app", "name": name, "url": url,
-              "description": t["desc"], "operatingSystem": "iOS, Android", "applicationCategory": a["category"], "inLanguage": lang,
+              "description": t["desc"], "operatingSystem": "macOS, Windows" if desktop else "iOS, Android", "applicationCategory": a["category"], "inLanguage": lang,
               "image": f"https://kharonte.dev/{slug}/icon.png", "screenshot": f"https://kharonte.dev/{slug}/screenshot-{lang}.webp",
-              "featureList": feat_list, "downloadUrl": a["ios"], "installUrl": f'https://play.google.com/store/apps/details?id={a["play"]}',
+              "featureList": feat_list, "downloadUrl": a["ios"], "installUrl": a["ms"] if desktop else f'https://play.google.com/store/apps/details?id={a["play"]}',
               "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
               "author": {"@type": "Organization", "@id": "https://kharonte.dev/#org", "name": "Kharonte Studio", "url": "https://kharonte.dev/",
                          "sameAs": ["https://www.tiktok.com/@kharonteappdev", "https://www.instagram.com/kharonte.appdev/", "https://github.com/kharo23"]},
@@ -322,7 +401,7 @@ def page(slug, lang):
           </details>
 ''' for q, r in t["faqs"])
     foot_links = "".join(
-        f'<li><a href="{"./" if s == slug else root + s + "/" + ("" if s.startswith("parcella") else prefix)}">{n}</a></li>\n            ' for s, n in OTHERS)
+        f'<li><a href="{"./" if s == slug else root + s + "/" + prefix}">{n}</a></li>\n            ' for s, n in OTHERS)
     home = root + prefix
 
     return f'''<!doctype html>
@@ -359,13 +438,13 @@ def page(slug, lang):
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#06080e">
   <link rel="stylesheet" href="{root}style.css?v=20260924e">
-  <link rel="stylesheet" href="{root}products.css?v=20261201a">
+  <link rel="stylesheet" href="{root}products.css?v=20261201b">
   <link rel="stylesheet" href="{root}site.css?v=1">
   <script src="{root}products.js?v=20260924e" defer></script>
   <script type="application/ld+json">
 {j(app_ld)}
   </script>
-  <meta name="apple-itunes-app" content="app-id={a["appid"]}">
+  {"" if desktop else '<meta name="apple-itunes-app" content="app-id=' + a["appid"] + '">'}
   <script type="application/ld+json">
 {j(faq_ld)}
   </script>
@@ -428,21 +507,15 @@ def page(slug, lang):
           {APPLE_SVG}
             <div class="btn-typography">
               <span class="store-tagline">{u["get"]}</span>
-              <span class="store-name">App Store</span>
+              <span class="store-name">{"Mac App Store" if desktop else "App Store"}</span>
             </div>
           </a>
-          <a class="google-play-btn" href="{E(play, quote=True)}" target="_blank" rel="noopener noreferrer">
-          {PLAY_SVG}
-            <div class="btn-typography">
-              <span class="store-tagline">{u["play"]}</span>
-              <span class="store-name">Google Play</span>
-            </div>
-          </a>
+          {('<a class="google-play-btn" href="' + E(ms, quote=True) + '" target="_blank" rel="noopener noreferrer">' + WIN_SVG + '<div class="btn-typography"><span class="store-tagline">' + u["ms_get"] + '</span><span class="store-name">Microsoft Store</span></div></a>') if desktop else ('<a class="google-play-btn" href="' + E(play, quote=True) + '" target="_blank" rel="noopener noreferrer">' + PLAY_SVG + '<div class="btn-typography"><span class="store-tagline">' + u["play"] + '</span><span class="store-name">Google Play</span></div></a>')}
         </div>
         <p class="wellness-note">{E(t["note"])}</p>
         </div>
         <div class="hero-visual">
-          <img class="hero-screenshot" src="{up}screenshot-{lang}.webp" alt="{E(t["alt"], quote=True)}" width="300" height="650" loading="eager">
+          <img class="hero-screenshot{" wide" if desktop else ""}" src="{up}screenshot-{lang}.webp" alt="{E(t["alt"], quote=True)}" width="{600 if desktop else 300}" height="{375 if desktop else 650}" loading="eager">
         </div>
       </div>
     </section>

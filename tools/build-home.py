@@ -39,7 +39,7 @@ TR = [
   '<strong>Diseño, código, tiendas. Todo en solitario.</strong> Nueve productos reales para trabajo, deporte y bienestar. No te pido que me creas: aquí abajo puedes probar cinco en directo.'),
  ('Prova le app <span', 'Try the apps <span', 'Prueba las apps <span'),
  ('Il codice su GitHub ↗', 'Code on GitHub ↗', 'El código en GitHub ↗'),
- ('aria-label="Cinque delle app in orbita attorno a Caronte. Scegline una per provarla."', 'aria-label="Five of the apps orbiting Charon. Pick one to try it."', 'aria-label="Cinco de las apps orbitando Caronte. Elige una para probarla."'),
+ ('aria-label="Le nove app in orbita attorno a Caronte. Scegline una per provarla o aprirne la scheda."', 'aria-label="The nine apps orbiting Charon. Pick one to try it or open its page."', 'aria-label="Las nueve apps orbitando Caronte. Elige una para probarla o abrir su ficha."'),
  ('Caronte · tocca un\'app', 'Charon · tap an app', 'Caronte · toca una app'),
  ('Non leggere. Prova.', "Don't read. Try.", 'No leer. Probar.'),
  # ---- banco di prova ----
@@ -298,6 +298,7 @@ def build(lang, cfg):
             # alcune voci "di sicurezza" possono non esistere: segnaliamo solo le principali
             missing.append(it[:60]); continue
         s = s.replace(it, tr)
+    s = re.sub(r'aria-label="Scheda di ([^"]+)"', (r'aria-label="\1 page"' if lang == 'en' else r'aria-label="Ficha de \1"'), s)
     s = re.sub(r'aria-label="Prova ([^"]+)"', ('aria-label="Try \\1"' if lang == 'en' else 'aria-label="Probar \\1"'), s)
     s = s.replace('og-card-it.jpg', f'og-card-{lang}.jpg')
     # lingua, canonical, og

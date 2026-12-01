@@ -463,3 +463,6 @@ footer{border-top:1px solid var(--line);padding:50px 0 40px;color:var(--mute);fo
 .app-catalog{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
 @media(max-width:1020px){.fam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.fam-grid,.app-catalog{grid-template-columns:1fr}.fam-shot{height:220px}}
+
+.ring .sat.opp{top:100%}
+.ring a.sat{display:block}

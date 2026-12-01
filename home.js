@@ -118,7 +118,7 @@
       e.preventDefault(); select(tabs[(i + k + tabs.length) % tabs.length].dataset.app, true);
     });
   });
-  $$('.sat').forEach((s) => s.addEventListener('click', () => { select(s.dataset.app); $('#banco').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }));
+  $$('.sat[data-app]').forEach((s) => s.addEventListener('click', () => { select(s.dataset.app); $('#banco').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }));
 
   /* ---------- demo: Preventivi Facili ---------- */
   (function () {

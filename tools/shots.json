@@ -1,0 +1,884 @@
+{
+ "preventivi-facili": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "preventivi",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "dettaglio",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "statistiche",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "preventivi",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "dettaglio",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "statistiche",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "preventivi",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "dettaglio",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "statistiche",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   }
+  ]
+ },
+ "rapportini-facili": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "home",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "list",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "detail",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "stats",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "clients",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "home",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "list",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "detail",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "stats",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "clients",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "home",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "list",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "detail",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "stats",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "clients",
+    "w": 560,
+    "h": 1214
+   }
+  ]
+ },
+ "manutenzioni-facili": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "whatsapp",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "impianti",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "whatsapp",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "impianti",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "whatsapp",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "impianti",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   }
+  ]
+ },
+ "giustafirma": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "pdf_preview",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "lettere",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "materiali",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "verifiche_firma",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "impresa",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "06.webp",
+    "token": "archivio",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "pdf_preview",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "02.webp",
+    "token": "lettere",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "03.webp",
+    "token": "materiali",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "04.webp",
+    "token": "verifiche_firma",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "05.webp",
+    "token": "impresa",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "06.webp",
+    "token": "archivio",
+    "w": 560,
+    "h": 1217
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "pdf_preview",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "02.webp",
+    "token": "lettere",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "03.webp",
+    "token": "materiali",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "04.webp",
+    "token": "verifiche_firma",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "05.webp",
+    "token": "impresa",
+    "w": 560,
+    "h": 1217
+   },
+   {
+    "file": "06.webp",
+    "token": "archivio",
+    "w": 560,
+    "h": 1217
+   }
+  ]
+ },
+ "foodlio": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "recipes",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "menu_engineering",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "reports",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "pdf_export",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "recipes",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "menu_engineering",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "reports",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "pdf_export",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "recipes",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "menu_engineering",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "reports",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "pdf_export",
+    "w": 560,
+    "h": 1214
+   }
+  ]
+ },
+ "padel-match-manager": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "home",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "bracket",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "rankings",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "overview",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "share",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "home",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "bracket",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "rankings",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "overview",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "share",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "home",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "bracket",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "rankings",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "overview",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "share",
+    "w": 560,
+    "h": 1214
+   }
+  ]
+ },
+ "aegis": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "meditations",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "breathing",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "mood",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "programs",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "privacy",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "meditations",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "breathing",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "mood",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "programs",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "privacy",
+    "w": 560,
+    "h": 1214
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "meditations",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "02.webp",
+    "token": "breathing",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "03.webp",
+    "token": "mood",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "04.webp",
+    "token": "programs",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "05.webp",
+    "token": "privacy",
+    "w": 560,
+    "h": 1214
+   }
+  ]
+ },
+ "flipeven": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "02.webp",
+    "token": "calcolo_rapido",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "03.webp",
+    "token": "inventario",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "04.webp",
+    "token": "analisi",
+    "w": 560,
+    "h": 1212
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "02.webp",
+    "token": "calcolo_rapido",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "03.webp",
+    "token": "inventario",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "04.webp",
+    "token": "analisi",
+    "w": 560,
+    "h": 1212
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "dashboard",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "02.webp",
+    "token": "calcolo_rapido",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "03.webp",
+    "token": "inventario",
+    "w": 560,
+    "h": 1212
+   },
+   {
+    "file": "04.webp",
+    "token": "analisi",
+    "w": 560,
+    "h": 1212
+   }
+  ]
+ },
+ "parcella-facile": {
+  "it": [
+   {
+    "file": "01.webp",
+    "token": "editor",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "02.webp",
+    "token": "pdf_parcella",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "03.webp",
+    "token": "forfettario",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "04.webp",
+    "token": "dati",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "05.webp",
+    "token": "tema_scuro",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "06.webp",
+    "token": "stati",
+    "w": 1000,
+    "h": 625
+   }
+  ],
+  "en": [
+   {
+    "file": "01.webp",
+    "token": "editor",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "02.webp",
+    "token": "pdf_parcella",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "03.webp",
+    "token": "forfettario",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "04.webp",
+    "token": "dati",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "05.webp",
+    "token": "tema_scuro",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "06.webp",
+    "token": "stati",
+    "w": 1000,
+    "h": 625
+   }
+  ],
+  "es": [
+   {
+    "file": "01.webp",
+    "token": "editor",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "02.webp",
+    "token": "pdf_parcella",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "03.webp",
+    "token": "forfettario",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "04.webp",
+    "token": "dati",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "05.webp",
+    "token": "tema_scuro",
+    "w": 1000,
+    "h": 625
+   },
+   {
+    "file": "06.webp",
+    "token": "stati",
+    "w": 1000,
+    "h": 625
+   }
+  ]
+ }
+}

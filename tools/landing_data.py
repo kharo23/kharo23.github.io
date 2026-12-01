@@ -203,7 +203,7 @@ NICHES = {
    links=("Learn more", [("All Foodlio features", "/foodlio/en/"), ("Try the calculation on the home page", "/en/#banco")]),
    ctat="Try Foodlio", ctad="Start for free with your first recipes."),
   es=dict(
-   title="Food Cost de la Pizza y Márgenes — Foodlio", desc="Foodlio para pizzerías: calcula el food cost de cada pizza, mantén actualizados los precios de los ingredientes y protege los márgenes de la carta en iOS y Android.",
+   title="Food Cost de la Pizza y Márgenes — Foodlio", desc="Foodlio para pizzerías: calcula el food cost de cada pizza, actualiza los precios de los ingredientes y protege los márgenes de la carta. iOS y Android.",
    eyebrow="PARA PIZZERÍAS • FOOD COST Y MÁRGENES", h1a="¿Cuánto cuesta realmente", h1b="una pizza, ingredientes incluidos?",
    sub="Foodlio calcula el food cost de cada receta, lo recalcula todo cuando cambia el precio de la harina, la mozzarella o el tomate y te ayuda a decidir el precio justo en la carta.",
    s1=("De la receta al precio en carta", "Números claros, sin hojas de cálculo.", [
@@ -268,7 +268,7 @@ NICHES = {
    links=("Learn more", [("All Padel Match Manager features", "/padel-match-manager/en/"), ("Try it on the home page", "/en/#banco")]),
    ctat="Try Padel Match Manager", ctad="Download the app and organize your next tournament."),
   es=dict(
-   title="Torneos de Pádel Americano y Mexicano — Padel Match Manager", desc="Organiza torneos de pádel Americano y Mexicano en tu club: rotaciones en las pistas, resultados y clasificaciones en directo, incluso sin conexión. iOS y Android.",
+   title="Torneos de Pádel Americano y Mexicano — Padel Match Manager", desc="Organiza torneos de pádel Americano y Mexicano en tu club: rotaciones de pistas, resultados y clasificaciones en directo, sin conexión. iOS y Android.",
    eyebrow="PARA CLUBES Y GRUPOS • TORNEOS DE PÁDEL", h1a="El torneo de pádel de tu club,", h1b="sin hojas ni calculadora.",
    sub="Añade a los jugadores y Padel Match Manager reparte los partidos en las pistas disponibles, actualiza la clasificación tras cada partido y funciona sin conexión ni cuenta.",
    s1=("Para quien organiza", "Más tiempo jugando, menos haciendo rotaciones.", [

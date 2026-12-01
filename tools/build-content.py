@@ -61,7 +61,10 @@ for lang in ('it', 'en', 'es'):
         appslug, appname = g['app']; appurl = f'/{appslug}/{sub}'
         related = [(f'{appname}', appurl)]
         if g['niche']: related.append((bl.NICHES[g['niche'][1]][lang]['title'].split(' — ')[0], f'/{g["niche"][0]}/{g["niche"][1]}/{sub}'))
-        related.append((LB['demo_breath'] if slug == 'respirazione-box-4-7-8' else LB['demo'], {'it': '/', 'en': '/en/', 'es': '/es/'}[lang] + '#banco'))
+        if slug in FAMILY:
+            related.append(({'it': "Prova il calcolatore nella pagina dell'app", 'en': 'Try the calculator on the app page', 'es': 'Prueba el calculador en la página de la app'}[lang], f'/{appslug}/{sub}#prova'))
+        else:
+            related.append((LB['demo_breath'] if slug == 'respirazione-box-4-7-8' else LB['demo'], {'it': '/', 'en': '/en/', 'es': '/es/'}[lang] + '#banco'))
         _others = sorted((s for s in GUIDES if s != slug), key=lambda s: (s in FAMILY) != (slug in FAMILY))
         related += [(GUIDES[s][lang]['slug_title'], f'/guide/{s}/{sub}') for s in _others][:2]
         ld = [
@@ -82,8 +85,8 @@ for lang in ('it', 'en', 'es'):
           bl.crumbs(lang, LB['guides'], can)]
     cards = ''.join(f'          <article class="bento-card col-6"><h2 class="bento-title">{e(GUIDES[s][lang]["slug_title"])}</h2><p class="bento-text">{e(GUIDES[s][lang]["desc"])}</p><a class="cta-btn-secondary" style="margin-top:14px;display:inline-flex;padding:10px 18px;" href="/guide/{s}/{sub}">{LB["read"]} →</a></article>\n' for s in GUIDES)
     main = hero(LB['hub_label'], f'{e(LB["hub_h1a"])}<br><span class="hero-gradient-text">{e(LB["hub_h1b"])}</span>', f'<p class="hero-subtext">{e(LB["hub_sub"])}</p>') + f'    <section class="section-wrapper"><div class="container"><div class="bento-grid">\n{cards}        </div></div></section>\n'
-    hubtitle = {'it': 'Guide pratiche: preventivi, rapportini, impianti, food cost', 'en': 'Practical Guides: Quotes, Job Reports, Equipment, Food Cost', 'es': 'Guías prácticas: presupuestos, partes, instalaciones, food cost'}[lang]
-    hubdesc = LB['hub_sub']
+    hubtitle = {'it': 'Guide pratiche: preventivi, rapportini, impianti, food cost', 'en': 'Practical Guides: Quotes, Job Reports, Equipment, Food Cost', 'es': 'Guías prácticas: presupuestos, partes, revisiones, food cost'}[lang]
+    hubdesc = {'it': 'Guide pratiche con formule ed esempi: preventivi, rapportini, scadenze impianti, D.M. 37/08, parcelle, food cost, padel e rivendita.', 'en': 'Practical guides with formulas and examples: quotes, job reports, service dates, D.M. 37/08, fee statements, food cost, padel and reselling.', 'es': 'Guías prácticas con fórmulas y ejemplos: presupuestos, partes, revisiones, D.M. 37/08, minutas, food cost, pádel y reventa.'}[lang]
     made.append(page('guides', lang, None, hubtitle, hubdesc, f'assets/og-card-{lang}.jpg', ld, main, up))
     # ---- scritti
     w = WRITING[lang]; can = bl.url_for('writing', lang); up = '../' * (len(bl.path_for('writing', lang).parts) - 1)

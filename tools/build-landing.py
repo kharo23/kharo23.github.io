@@ -86,7 +86,7 @@ def header(kind, lang, key, up):
     return f'''  <header class="site-nav">
     <nav class="container nav-inner" aria-label="{L[lang]["nav"]}">
       <a class="brand-wrapper" href="{home}">
-        <img class="brand-logo-img" src="{up}assets/studio-icon.png" alt="">
+        <img class="brand-logo-img" src="{up}assets/studio-icon.png" width="36" height="36" alt="">
         <span class="brand-name">Kharonte <span>Studio</span></span>
       </a>
       <div class="nav-right-group">
@@ -112,7 +112,7 @@ def footer(lang, up):
       <div class="footer-columns-grid">
         <div>
           <a class="brand-wrapper" href="{pre}">
-            <img class="brand-logo-img" src="{up}assets/studio-icon.png" alt="" loading="lazy">
+            <img class="brand-logo-img" src="{up}assets/studio-icon.png" width="36" height="36" alt="" loading="lazy">
             <span class="brand-name">Kharonte <span>Studio</span></span>
           </a>
           <p class="footer-bio-p">{t["bio"]}</p>

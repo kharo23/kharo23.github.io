@@ -6,7 +6,7 @@ Last updated: 2026-12-01. Canonical site: https://kharonte.dev/ (Italian), https
 
 Kharonte Studio is an independent one-person software studio run by the developer known as @kharonteAppDev (GitHub: https://github.com/kharo23, TikTok: https://www.tiktok.com/@kharonteappdev, Instagram: https://www.instagram.com/kharonte.appdev/). The developer has 10+ years of experience in software development. One person designs, builds, tests and publishes every app, from the interface to the App Store and Google Play listings. The studio's approach: native apps, fast, on-device first, offline where possible, and without hidden subscriptions.
 
-The website itself is built to demonstrate this: it loads no third-party resources (fonts are self-hosted), sets no cookies and uses no analytics or trackers. The home page contains working miniature demos of five of the apps (a PDF quote generator, a food-cost margin calculator, a padel Americano tournament generator, a guided breathing orb and a reseller profit calculator) that run entirely in the visitor's browser.
+The website itself is built to demonstrate this: the home page and the guides load no third-party resources (fonts are self-hosted); a few product pages show a small badge image hosted by launchstag.com, as required by the directories where the apps were featured, sets no cookies and uses no analytics or trackers. The home page contains working miniature demos of five of the apps (a PDF quote generator, a food-cost margin calculator, a padel Americano tournament generator, a guided breathing orb and a reseller profit calculator) that run entirely in the visitor's browser.
 
 Contact: kharonte.appdev@gmail.com
 
@@ -83,6 +83,7 @@ Contact: kharonte.appdev@gmail.com
 - Purpose: know the minimum selling price and the real net profit before buying an item to resell.
 - Features: instant break-even point; real margin and ROI after percentage and fixed fees; inventory tracker by status (Selling, Draft, Sold, Withdrawn) with photos and dates; fee presets for Vinted, eBay, Wallapop, Depop, Etsy, Poshmark and cash deals; a monthly financial dashboard.
 - Privacy: offline-first, no cloud requirement; financial records stay on the phone (see the app's privacy policy for any diagnostics).
+- Pricing model: free plan with up to 10 items and the last 30 days of sales; Pro (monthly or annual subscription, or one-time lifetime purchase) unlocks unlimited inventory, CSV/Excel export and advanced analytics. Prices are shown in the stores.
 - Stores: App Store (https://apps.apple.com/it/app/id6795444732) and Google Play (package com.kharonte.flipeven). Verify availability on the stores.
 
 ## Custom work

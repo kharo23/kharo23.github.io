@@ -238,3 +238,17 @@ RELATED = {
     "aegis": ("padel-match-manager", "foodlio", "flipeven"),
     "flipeven": ("foodlio", "padel-match-manager", "preventivi-facili"),
 }
+
+
+# modello di prezzo in una riga, da schede store e pagine verificate (nessun importo)
+PRICE_FACT = {
+    "preventivi-facili": ("3 preventivi gratis, poi acquisto singolo", "3 quotes free, then a one-time purchase", "3 presupuestos gratis, luego compra única"),
+    "rapportini-facili": ("Gratis da scaricare, Pro in-app", "Free to download, Pro in-app", "Descarga gratis, Pro en la app"),
+    "manutenzioni-facili": ("Primi 3 impianti gratis", "First 3 pieces of equipment free", "Primeras 3 instalaciones gratis"),
+    "giustafirma": ("Prova gratis, PDF completo con sblocco", "Try free, full PDF with unlock", "Prueba gratis, PDF completo con desbloqueo"),
+    "flipeven": ("Gratis fino a 10 articoli", "Free up to 10 items", "Gratis hasta 10 artículos"),
+}
+for _k, _v in PRICE_FACT.items():
+    for _i, _l in enumerate(L3):
+        if _v[_i] not in FACTS[_k][_l]:
+            FACTS[_k][_l].append(_v[_i])

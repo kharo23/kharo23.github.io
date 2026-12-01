@@ -208,7 +208,7 @@ APPS = {
       note="Giustafirma è uno strumento di compilazione: i requisiti abilitativi, la correttezza dei dati e la responsabilità della dichiarazione restano all’impresa e al Responsabile Tecnico firmatario. Non è affiliata ad alcun ente pubblico o Camera di Commercio.",
       alt="Schermata di Giustafirma: anteprima del PDF della dichiarazione di conformità",
       feat_t="Il fascicolo completo, dal telefono.",
-      feats=[("PDF A4 in 4 pagine", "Modello conforme all’Allegato I, relazione tipologica dei materiali, schema dell’impianto realizzato e verbale delle verifiche con firme."),
+      feats=[("PDF A4 in 4 pagine", "Modello basato sull’Allegato I, relazione tipologica dei materiali, schema dell’impianto realizzato e verbale delle verifiche con firme."),
              ("Tutte le lettere A–G", "Elettrici, antenne e automazione, riscaldamento e climatizzazione, idrici, gas, sollevamento e antincendio."),
              ("Prove e verifiche", "Registri l’esito dei controlli (terra, isolamento, differenziali, tenuta gas, pressione, tiraggio) e fai firmare il committente con il dito."),
              ("Dati impresa una volta sola", "Impresa, Responsabile Tecnico e firma predefinita si inseriscono da soli in ogni nuova dichiarazione."),
@@ -230,7 +230,7 @@ APPS = {
       note="Giustafirma is a form-filling tool: the qualification requirements, the accuracy of the data and the responsibility for the declaration remain with the company and the signing Technical Manager. It is not affiliated with any public body or Chamber of Commerce.",
       alt="Giustafirma screenshot: PDF preview of the declaration of conformity",
       feat_t="The complete file, from your phone.",
-      feats=[("4-page A4 PDF", "Annex I compliant form, materials report, as-built system diagram and test record with signatures."),
+      feats=[("4-page A4 PDF", "Form based on Annex I, materials report, as-built system diagram and test record with signatures."),
              ("All letters A–G", "Electrical, antennas and automation, heating and air conditioning, water, gas, lifting and fire protection."),
              ("Tests and checks", "Record the outcome of checks (earthing, insulation, RCDs, gas tightness, pressure, flue draught) and have the client sign with a finger."),
              ("Company details once", "Company, Technical Manager and default signature fill in by themselves in every new declaration."),
@@ -253,7 +253,7 @@ APPS = {
       note="Giustafirma es una herramienta de cumplimentación: los requisitos de habilitación, la exactitud de los datos y la responsabilidad de la declaración siguen siendo de la empresa y del Responsable Técnico firmante. No está afiliada a ningún organismo público ni Cámara de Comercio.",
       alt="Captura de Giustafirma: vista previa en PDF de la declaración de conformidad",
       feat_t="El expediente completo, desde el móvil.",
-      feats=[("PDF A4 de 4 páginas", "Modelo conforme al Anexo I, informe tipológico de materiales, esquema de la instalación realizada y acta de verificaciones con firmas."),
+      feats=[("PDF A4 de 4 páginas", "Modelo basado en el Anexo I, informe tipológico de materiales, esquema de la instalación realizada y acta de verificaciones con firmas."),
              ("Todas las letras A–G", "Eléctricas, antenas y automatización, calefacción y climatización, agua, gas, elevación y protección contra incendios."),
              ("Pruebas y verificaciones", "Registras el resultado de los controles (tierra, aislamiento, diferenciales, estanqueidad de gas, presión, tiro) y el cliente firma con el dedo."),
              ("Datos de la empresa una sola vez", "Empresa, Responsable Técnico y firma predeterminada se insertan solos en cada nueva declaración."),
@@ -471,7 +471,7 @@ def page(slug, lang):
   <header class="site-nav">
     <nav class="container nav-inner" aria-label="{u["nav"]}">
       <a class="brand-wrapper" href="./">
-        <img class="brand-logo-img" src="{up}icon.png" alt="">
+        <img class="brand-logo-img" src="{up}icon.png" width="36" height="36" alt="">
         <span class="brand-name">{E(name)}</span>
       </a>
       <ul class="nav-links" id="primary-nav-links">
@@ -563,7 +563,7 @@ def page(slug, lang):
       <div class="footer-columns-grid">
         <div>
           <a class="brand-wrapper" href="./">
-            <img src="{up}icon.png" class="brand-logo-img" alt="">
+            <img src="{up}icon.png" class="brand-logo-img" alt="" width="36" height="36">
             <span class="brand-name">{E(name)}</span>
           </a>
           <p class="footer-bio-p">{u["by"]}</p>

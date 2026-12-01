@@ -107,9 +107,9 @@ h1 em{font-style:italic;font-weight:300;color:var(--lamp)}
 .sat:hover::after{opacity:1}
 .orbit:hover .ring,.orbit:hover .sat,.orbit:active .ring,.orbit:active .sat,.orbit:focus-within .ring,.orbit:focus-within .sat{animation-play-state:paused}
 .ring,.ring .sat{animation-delay:calc(var(--o,0)*-1s)}
-.r1{--k:0;inset:22%;--t:30s;--o:4}.r2{--k:1;inset:13%;--t:46s;--o:21}.r3{--k:2;inset:4%;--t:64s;--o:40}.r4{--k:3;inset:-5%;--t:86s;--o:12}.r5{--k:4;inset:-13%;--t:112s;--o:70}
+.r1{--k:0;inset:22%;--t:34s;--o:4}.r2{--k:1;inset:8%;--t:52s;--o:21}.r3{--k:2;inset:-6%;--t:78s;--o:40}
 @keyframes spin{to{transform:rotate(360deg)}}
-.orbit-cap{position:absolute;left:50%;bottom:-62px;translate:-50% 0;text-align:center;white-space:nowrap}
+.orbit-cap{position:absolute;left:50%;bottom:-86px;translate:-50% 0;text-align:center;white-space:nowrap}
 
 /* SECTION HEAD */
 section{position:relative}
@@ -464,5 +464,4 @@ footer{border-top:1px solid var(--line);padding:50px 0 40px;color:var(--mute);fo
 @media(max-width:1020px){.fam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.fam-grid,.app-catalog{grid-template-columns:1fr}.fam-shot{height:220px}}
 
-.ring .sat.opp{top:100%}
 .ring a.sat{display:block}

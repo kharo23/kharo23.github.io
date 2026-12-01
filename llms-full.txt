@@ -71,7 +71,7 @@ Contact: kharonte.appdev@gmail.com
 
 ### Aegis (mindfulness and breathing)
 - Page: https://kharonte.dev/aegis/ (EN: /aegis/en/, ES: /aegis/es/)
-- Purpose: a private space for guided breathing, meditation and a journal, for stress, anxiety and sleep.
+- Purpose: a private space for guided breathing, meditation and a journal, to relax and sleep better.
 - Features: SOS button that starts a short guided breathing exercise; Box Breathing, 4-7-8 and heart-coherence breathing with a visual orb; meditations and multi-day journeys; an encrypted journal protected by PIN and biometrics; mood check-in and trends; offline soundscapes (rain, ocean, forest and more).
 - Privacy: no ads, no account needed (see the privacy policy for what is collected).
 - Pricing model: Premium is offered as monthly and annual auto-renewing subscriptions managed in the store settings; current prices and terms are shown in the app.
@@ -113,7 +113,7 @@ Besides its own apps, the studio takes on custom projects: native mobile apps fo
 
 ## Guides and technical writing
 
-Guides (IT/EN/ES, updated 2026-10-09): https://kharonte.dev/guide/en/ — food cost formula, browser-based calculator and worked pizza example; padel Americano rules with an 8-player, 7-round schedule; minimum resale price (break-even) with ROI and margin; what a professional quote should contain. The plumber page includes an illustrative downloadable quote PDF. Amounts in examples are illustrative; the guides are not tax or legal advice.
+Guides (IT/EN/ES, updated 2026-12-01): https://kharonte.dev/guide/en/ — food cost formula, browser-based calculator and worked pizza example; padel Americano rules with an 8-player, 7-round schedule; minimum resale price (break-even) with ROI and margin; what a professional quote should contain. The plumber page includes an illustrative downloadable quote PDF. Amounts in examples are illustrative; the guides are not tax or legal advice.
 
 Technical writing by the developer (English, on Medium: https://medium.com/@davide.mib), listed at https://kharonte.dev/en/writing.html — topics: Spring Boot and backend API design (idempotency keys, JWT vs session tokens, security misconfigurations), Java 21 virtual threads vs Node.js, REST vs GraphQL vs gRPC, microservices contracts, Flutter state management, Flutter vs React Native, and an AI coding agent workflow.
 

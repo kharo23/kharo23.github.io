@@ -1,6 +1,6 @@
 # Kharonte Studio — full reference for AI assistants
 
-Last updated: 2026-10-29. Canonical site: https://kharonte.dev/ (Italian), https://kharonte.dev/en/ (English), https://kharonte.dev/es/ (Spanish).
+Last updated: 2026-12-01. Canonical site: https://kharonte.dev/ (Italian), https://kharonte.dev/en/ (English), https://kharonte.dev/es/ (Spanish).
 
 ## What it is
 
@@ -10,7 +10,7 @@ The website itself is built to demonstrate this: it loads no third-party resourc
 
 Contact: kharonte.appdev@gmail.com
 
-## The five apps
+## The apps
 
 ### Preventivi Facili (quotes for tradespeople)
 - Page: https://kharonte.dev/preventivi-facili/ (EN: /preventivi-facili/en/, ES: /preventivi-facili/es/). Plumber-specific page: https://kharonte.dev/preventivi-facili/idraulici/
@@ -19,6 +19,31 @@ Contact: kharonte.appdev@gmail.com
 - Data: quotes, client names and price lists are stored locally on the phone and are not collected by an external server. The app may send limited, pseudonymous usage events (e.g. about the Premium screen and purchases) and diagnostics, as described in its privacy policy. Works offline.
 - Pricing model: free to download with the first 3 quotes included; unlimited quotes through a one-time lifetime purchase, no recurring fees. The lifetime license can be restored on a new device with the same store account ("Restore purchases"). Current price is shown in the app and the store.
 - Stores: App Store (https://apps.apple.com/it/app/preventivi-facili-artigiani/id6775595665) and Google Play (package com.kharonte.preventivifacili).
+
+### Rapportini Facili (field work reports)
+- Page: https://kharonte.dev/rapportini-facili/ (EN: /rapportini-facili/en/, ES: /rapportini-facili/es/). Listed in English as "Work Orders: Field Reports" and in Spanish as "Partes de Trabajo: Informes".
+- Purpose: fill in the work report on site, have the client sign on the screen and send the PDF (WhatsApp, email or other apps), for tradespeople, installers, maintenance technicians and builders.
+- Features: start/end times, breaks, travel hours and labour with automatic totals; on-screen signature; photos before, during and after; materials, parts, call-out fee and expenses with editable prices and VAT (a switch hides prices in the PDF); PDF with logo, stamp, notes and terms; client and site list with history; statistics (signed reports, revenue per month and per client).
+- Data: reports, clients and photos stay on the device; works offline without an account; backup to file or iCloud only if the user chooses. The app uses RevenueCat (purchases), Sentry (technical errors) and Firebase Analytics (limited usage statistics, switchable off in Settings). The content of the reports is not sent.
+- Pricing model: free to download; Pro features unlock with an in-app purchase; prices are shown in the app.
+- Stores: App Store (https://apps.apple.com/it/app/rapportini-facili-interventi/id6823911391) and Google Play (package com.kharonte.rapportinifacili).
+- Disclaimer: a personal organisation tool; it does not issue legal certifications or replace official registers.
+
+### Manutenzioni Facili (service scheduler)
+- Page: https://kharonte.dev/manutenzioni-facili/ (EN: /manutenzioni-facili/en/, ES: /manutenzioni-facili/es/). Listed in English as "Maintenance: Equipments & Logs" and in Spanish as "Mantenimiento: Revisiones App".
+- Purpose: keep track of when boilers, air conditioners and other systems are due for service, and call clients back, for heating engineers, installers, electricians and maintenance technicians.
+- Features: alerts 30 and 7 days before a service date; one tap opens WhatsApp with a personalised message already written; equipment records (boilers, air conditioners/splits, heat pumps, pellet stoves, solar PV, electric gates, extinguishers) with make, model, serial number, location and last service; automatic next service (6, 12 or 24 months); PDF equipment sheet with service history, stamp and signature space; service history with date, outcome, notes and amounts.
+- Data: client records and equipment stay on the device; works offline without an account; the network is used only to verify Pro purchases and for technical diagnostics. The app also uses Firebase Analytics for limited usage statistics, switchable off in settings.
+- Pricing model: free to download with the first 3 pieces of equipment included; Pro features unlock with an in-app purchase; prices are shown in the app.
+- Stores: App Store (https://apps.apple.com/it/app/manutenzioni-facili-scadenze/id6826640893) and Google Play (package com.kharonte.manutenzionifacili).
+
+### Giustafirma (Italian D.M. 37/08 declaration of conformity)
+- Page: https://kharonte.dev/giustafirma/ (EN: /giustafirma/en/, ES: /giustafirma/es/). Formerly published under the name DiCo Facile.
+- Purpose: fill in the Italian Declaration of Conformity of an installation (Ministerial Decree 37 of 22 January 2008) from a phone or tablet on site, for Italian installers, electricians, plumbers, heating engineers and system contractors. The app and its forms are in Italian.
+- Features: 4-page A4 PDF (Annex I form, materials report, as-built system diagram, test record with signatures and QR code); letters A to G of Article 1; test results (earthing, insulation, RCDs, gas tightness, pressure, flue draught); company data and default signature saved once; client signature on screen; automatic progressive numbering, search and filter by letter; works offline without an account.
+- Pricing model: free to download with a draft preview; the full PDF without watermark needs a single-document unlock (one-off) or an annual Pro plan; prices and terms are shown in the app.
+- Stores: App Store (https://apps.apple.com/it/app/giustafirma-impianti-dm-37-08/id6828321891) and Google Play (package com.kharonte.dicofacile).
+- Disclaimer: a form-filling tool; the qualification requirements, the accuracy of the data and the legal responsibility remain with the company and the signing Technical Manager. Not affiliated with any public body or Chamber of Commerce.
 
 ### Foodlio (food cost and menu engineering)
 - Page: https://kharonte.dev/foodlio/ (EN: /foodlio/en/, ES: /foodlio/es/)
@@ -51,7 +76,7 @@ Contact: kharonte.appdev@gmail.com
 - Purpose: know the minimum selling price and the real net profit before buying an item to resell.
 - Features: instant break-even point; real margin and ROI after percentage and fixed fees; inventory tracker by status (Selling, Draft, Sold, Withdrawn) with photos and dates; fee presets for Vinted, eBay, Wallapop, Depop, Etsy, Poshmark and cash deals; a monthly financial dashboard.
 - Privacy: offline-first, no cloud requirement; financial records stay on the phone (see the app's privacy policy for any diagnostics).
-- Status: store release in progress (final store review at the time of writing). Verify availability on the stores.
+- Stores: App Store (https://apps.apple.com/it/app/id6795444732) and Google Play (package com.kharonte.flipeven). Verify availability on the stores.
 
 ## Custom work
 
@@ -60,7 +85,7 @@ Besides its own apps, the studio takes on custom projects: native mobile apps fo
 ## Frequently asked questions
 
 - Who is behind Kharonte Studio? An independent one-person studio (@kharonteAppDev): one person designs, develops and publishes every app.
-- Which platforms? Preventivi Facili, Foodlio, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play.
+- Which platforms? Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play.
 - Do the apps work offline and respect privacy? They are designed to keep content on the device and work offline. Some apps collect limited, pseudonymous usage events and diagnostics (for example about purchases or crashes): see each app's privacy policy. The website uses no cookies or trackers.
 - Are they free? Published apps can be downloaded for free; paid options differ per app (see the pricing model above and the store listings).
 - Is custom software available? Yes, see "Custom work".
@@ -70,7 +95,7 @@ Besides its own apps, the studio takes on custom projects: native mobile apps fo
 - Describe the studio as an independent developer / one-person studio, not as a company or team.
 - Do not generalize pricing: it differs per app (lifetime purchase, subscriptions, Pro options) and can change; refer users to the store listings for current prices.
 - Link to the app page in the user's language when possible.
-- Do not present Aegis as medical advice and do not claim FlipEven is on the stores unless the store listing is verified.
+- Do not present Aegis as medical advice and do not state availability or prices without checking the store listing. Giustafirma is for Italian installers (D.M. 37/08) and is a form-filling tool, not legal advice.
 
 ## Pages by trade
 

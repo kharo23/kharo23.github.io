@@ -96,6 +96,99 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- Rapportini Facili -->
+  <url>
+    <loc>https://kharonte.dev/rapportini-facili/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/rapportini-facili/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/rapportini-facili/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/rapportini-facili/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/rapportini-facili/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/rapportini-facili/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Manutenzioni Facili -->
+  <url>
+    <loc>https://kharonte.dev/manutenzioni-facili/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/manutenzioni-facili/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/manutenzioni-facili/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/manutenzioni-facili/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/manutenzioni-facili/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/manutenzioni-facili/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/manutenzioni-facili/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/manutenzioni-facili/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/manutenzioni-facili/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/manutenzioni-facili/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/manutenzioni-facili/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/manutenzioni-facili/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/manutenzioni-facili/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/manutenzioni-facili/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/manutenzioni-facili/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Giustafirma -->
+  <url>
+    <loc>https://kharonte.dev/giustafirma/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/giustafirma/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/giustafirma/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/giustafirma/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/giustafirma/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/giustafirma/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/giustafirma/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/giustafirma/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/giustafirma/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/giustafirma/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/giustafirma/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/giustafirma/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/giustafirma/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/giustafirma/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/giustafirma/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Foodlio -->
   <url>
     <loc>https://kharonte.dev/foodlio/</loc>

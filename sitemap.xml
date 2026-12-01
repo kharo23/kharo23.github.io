@@ -923,4 +923,64 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/libretto-impianto-controlli-caldaia/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/dichiarazione-di-rispondenza-dm-37-08/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

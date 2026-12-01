@@ -166,3 +166,7 @@ FAMILY = {
    faq=[("¿Cómo se calcula una minuta con cotización, IVA y retención?", "Se parte de los honorarios, se suma la cotización, se calcula el IVA sobre honorarios más cotización, se obtiene el total y se resta la retención para tener el neto a pagar."), ("¿Tiene valor fiscal una minuta proforma?", "No: es un documento preliminar. La factura se emite aparte."), ("¿Los porcentajes del ejemplo valen para todos?", "No: son solo un ejemplo. Los tipos, las bases de cálculo y el régimen dependen de tu categoría: consulta a tu asesor."), ("¿En qué ordenadores funciona Parcella Facile?", "En Mac (Mac App Store) y Windows (Microsoft Store). No está disponible en móviles.")]),
  ),
 }
+
+
+from guides_family2 import FAMILY2  # noqa: E402
+FAMILY.update(FAMILY2)

@@ -13,8 +13,8 @@ SHOTS = json.loads((ROOT / "tools" / "shots.json").read_text())
 ICON = {"preventivi-facili": "preventivi", "rapportini-facili": "rapportini", "manutenzioni-facili": "manutenzioni", "giustafirma": "giustafirma",
         "parcella-facile": "parcella", "foodlio": "foodlio", "padel-match-manager": "padel", "aegis": "aegis", "flipeven": "flipeven"}
 E = html.escape
-GUIDE_FOR = {"preventivi-facili": "come-fare-un-preventivo", "rapportini-facili": "rapportino-di-cantiere", "manutenzioni-facili": "scadenze-manutenzione-impianti",
-             "giustafirma": "dichiarazione-conformita-dm-37-08", "parcella-facile": "parcella-proforma-cassa-iva-ritenuta", "foodlio": "food-cost",
+GUIDE_FOR = {"preventivi-facili": "come-fare-un-preventivo", "rapportini-facili": "rapportino-di-cantiere", "manutenzioni-facili": ("scadenze-manutenzione-impianti", "libretto-impianto-controlli-caldaia"),
+             "giustafirma": ("dichiarazione-conformita-dm-37-08", "dichiarazione-di-rispondenza-dm-37-08"), "parcella-facile": "parcella-proforma-cassa-iva-ritenuta", "foodlio": "food-cost",
              "padel-match-manager": "torneo-americano-padel", "aegis": "respirazione-box-4-7-8", "flipeven": "prezzo-minimo-rivendita"}
 GUIDE_LBL = {"it": ("GUIDA PRATICA", "Leggi la guida →"), "en": ("PRACTICAL GUIDE", "Read the guide →"), "es": ("GUÍA PRÁCTICA", "Leer la guía →")}
 IDX = {"it": 0, "en": 1, "es": 2}
@@ -155,16 +155,20 @@ def related_cta(slug, lang):
     u, i = UI2[lang], IDX[lang]
     up, root, prefix = paths(lang)
     import guides_data
-    g = guides_data.GUIDES[GUIDE_FOR[slug]][lang]
     gl, gcta = GUIDE_LBL[lang]
-    guide = f'''    <section class="container v2-guide-wrap" id="guida">
-      <a class="v2-guide" href="{root}guide/{GUIDE_FOR[slug]}/{prefix}">
+    _slugs = GUIDE_FOR[slug] if isinstance(GUIDE_FOR[slug], tuple) else (GUIDE_FOR[slug],)
+    _items = ""
+    for _gs in _slugs:
+        g = guides_data.GUIDES[_gs][lang]
+        _items += f'''      <a class="v2-guide" href="{root}guide/{_gs}/{prefix}">
         <span class="section-label">{gl}</span>
         <strong>{E(g["slug_title"])}</strong>
         <span>{E(g["desc"])}</span>
         <span class="v2-guide-go">{gcta}</span>
       </a>
-    </section>
+'''
+    guide = f'''    <section class="container v2-guide-wrap" id="guida">
+{_items}    </section>
 '''
     cards = ""
     for r in RELATED[slug]:

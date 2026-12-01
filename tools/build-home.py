@@ -137,19 +137,29 @@ TR = [
  ('<span class="mono">Sport</span>', '<span class="mono">Sport</span>', '<span class="mono">Deporte</span>'),
  ('aria-label="FlipEven: guadagno netto reale +65,00 € su una vendita a 110 €"', 'aria-label="FlipEven: real net profit of €65.00 on a €110 sale"', 'aria-label="FlipEven: beneficio neto real de 65,00 € en una venta de 110 €"'),
  ('<strong>Sai quanto<br>guadagni davvero</strong>', '<strong>Know what<br>you really earn</strong>', '<strong>Sabe cuánto<br>ganas de verdad</strong>'),
- ('aria-label="Tutte le app"', 'aria-label="All apps"', 'aria-label="Todas las apps"'),
- ('Tutte le app <em>dello studio.</em>', 'All of the studio\'s <em>apps.</em>', 'Todas las apps <em>del estudio.</em>'),
- ('Nove app pubblicate sugli store. Ognuna ha la sua scheda.', 'Nine apps on the stores. Each one has its own page.', 'Nueve apps en las tiendas. Cada una tiene su propia ficha.'),
  ('<span class="mono">Mac e Windows</span>', '<span class="mono">Mac and Windows</span>', '<span class="mono">Mac y Windows</span>'),
- ('Preventivi PDF in 30 secondi per artigiani, dal telefono.', 'PDF quotes in 30 seconds for tradespeople, from the phone.', 'Presupuestos PDF en 30 segundos para profesionales, desde el móvil.'),
- ('Rapportini di cantiere con foto, ore e firma del cliente.', 'Job reports with photos, hours and the client’s signature.', 'Partes de obra con fotos, horas y firma del cliente.'),
- ('Scadenzario degli impianti e promemoria WhatsApp ai clienti.', 'Equipment service dates and WhatsApp reminders to clients.', 'Calendario de revisiones y avisos por WhatsApp a los clientes.'),
- ('Dichiarazione di conformità D.M. 37/08 in PDF, in cantiere.', 'Italian D.M. 37/08 declaration of conformity in PDF, on site.', 'Declaración de conformidad italiana D.M. 37/08 en PDF, en la obra.'),
  ('Food cost, margini e menu engineering per chi cucina.', 'Food cost, margins and menu engineering for kitchens.', 'Food cost, márgenes e ingeniería de menú para cocinas.'),
  ('Tornei di padel Americano e Mexicano, senza fogli di calcolo.', 'Americano and Mexicano padel tournaments, no spreadsheets.', 'Torneos de pádel Americano y Mexicano, sin hojas de cálculo.'),
  ('Respirazione guidata, meditazioni e diario privato.', 'Guided breathing, meditations and a private journal.', 'Respiración guiada, meditaciones y diario privado.'),
  ('Prezzo di pareggio e guadagno netto per chi rivende.', 'Break-even price and net profit for resellers.', 'Precio de equilibrio y beneficio neto para quien revende.'),
  ('Preventivi e parcelle proforma per professionisti, su Mac e Windows.', 'Quotes and pro-forma fees for professionals, on Mac and Windows.', 'Presupuestos y minutas proforma para profesionales, en Mac y Windows.'),
+ ('aria-label="Le app per chi lavora sul campo"', 'aria-label="Apps for people who work in the field"', 'aria-label="Apps para quien trabaja en campo"'),
+ ('Dal preventivo al richiamo: <em>il lavoro, in quattro app.</em>', 'From quote to call-back: <em>the job, in four apps.</em>', 'Del presupuesto al aviso: <em>el trabajo, en cuatro apps.</em>'),
+ ('Per artigiani, impiantisti e tecnici: ognuna funziona da sola, insieme coprono tutto il giro del lavoro. Offline, senza account, dal telefono.', 'For tradespeople, installers and technicians: each one works on its own, together they cover the whole job cycle. Offline, no account, from your phone.', 'Para profesionales, instaladores y técnicos: cada una funciona sola y juntas cubren todo el ciclo del trabajo. Sin conexión, sin cuenta, desde el móvil.'),
+ ('Scopri l\'app →', 'Discover the app →', 'Descubre la app →'),
+ ('Anche per i liberi professionisti: <a href="./parcella-facile/">Parcella Facile</a>, preventivi e parcelle proforma su Mac e Windows →', 'Also for freelancers: <a href="./parcella-facile/">Parcella Facile</a>, quotes and pro-forma fees on Mac and Windows →', 'También para autónomos: <a href="./parcella-facile/">Parcella Facile</a>, presupuestos y minutas proforma en Mac y Windows →'),
+ ('Le app per artigiani <span', 'Apps for tradespeople <span', 'Apps para profesionales <span'),
+ ('Le altre app <em>dello studio.</em>', 'The studio\'s <em>other apps.</em>', 'Las <em>otras apps</em> del estudio.'),
+ ('Per professionisti, cucina, sport, respiro e rivendita. Ognuna ha la sua scheda.', 'For professionals, kitchens, sport, breathing and resale. Each one has its own page.', 'Para profesionales, cocina, deporte, respiración y reventa. Cada una tiene su propia ficha.'),
+ ('aria-label="Le altre app"', 'aria-label="The other apps"', 'aria-label="Las otras apps"'),
+ ('1 · Prima del lavoro', '1 · Before the job', '1 · Antes del trabajo'),
+ ('Preventivi PDF in 30 secondi, con logo, IVA e firma.', 'PDF quotes in 30 seconds, with logo, VAT and signature.', 'Presupuestos PDF en 30 segundos, con logo, IVA y firma.'),
+ ('2 · Durante il lavoro', '2 · During the job', '2 · Durante el trabajo'),
+ ('Ore, materiali, foto prima e dopo e firma del cliente sullo schermo.', 'Hours, materials, before and after photos and the client’s on-screen signature.', 'Horas, materiales, fotos antes y después y firma del cliente en pantalla.'),
+ ('3 · A fine lavori', '3 · When the job is done', '3 · Al terminar la obra'),
+ ('La dichiarazione di conformità D.M. 37/08 in PDF, compilata in cantiere.', 'The Italian D.M. 37/08 declaration of conformity in PDF, filled in on site.', 'La declaración de conformidad italiana D.M. 37/08 en PDF, rellenada en la obra.'),
+ ('4 · Dopo il lavoro', '4 · After the job', '4 · Después del trabajo'),
+ ('Scadenze degli impianti e promemoria WhatsApp per richiamare i clienti.', 'Equipment service dates and WhatsApp reminders to call clients back.', 'Revisiones de las instalaciones y avisos por WhatsApp para volver a llamar a los clientes.'),
  # ---- tre mestieri ----
  ('aria-label="Tre mestieri, una persona"', 'aria-label="Three jobs, one person"', 'aria-label="Tres oficios, una persona"'),
  ('Tre mestieri, <em>una persona.</em>', 'Three jobs, <em>one person.</em>', 'Tres oficios, <em>una persona.</em>'),
@@ -311,6 +321,10 @@ def build(lang, cfg):
         s = s.replace(f'"url": "https://kharonte.dev/{p}/"', f'"url": "https://kharonte.dev/{p}/{lang}/"')
     for p in PRODUCTS:
         s = s.replace(f'href="./{p}/"', f'href="../{p}/{lang}/"')
+    # galleria 'shots', store e lingua nei link della famiglia
+    s = s.replace('/shots/it/', f'/shots/{cfg["screens"]}/')
+    if lang != 'it':
+        s = s.replace('href="https://apps.apple.com/it/app/id', 'href="https://apps.apple.com/app/id').replace('&amp;hl=it&amp;referrer', f'&amp;hl={lang}&amp;referrer')
     # schermate localizzate
     s = s.replace('screenshot-it.webp', f'screenshot-{cfg["screens"]}.webp').replace('preventivi-facili-hub-it.webp', f'preventivi-facili-hub-{cfg["screens"]}.webp')
     # percorsi relativi: da ./ a ../

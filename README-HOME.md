@@ -6,7 +6,7 @@
 - Home: `home.css` + `home.js` (le demo leggono `<html lang>` per testi, formati e PDF).
 - Tutte le altre pagine (app, Chi sono, assistenza, privacy, 404, versioni EN/ES) caricano `site.css` + `site.js` dopo `style.css`/`products.css`.
   Ogni app mantiene il proprio colore di accento (definito in `products.css`).
-- Nessuna risorsa di terze parti: font in `assets/fonts`, niente analytics, niente cookie.
+- Font in `assets/fonts`, niente cookie; statistiche delle visite con Umami Cloud (vedi `tools/add-analytics.py`).
 
 ## Asset generati (script in `tools/`)
 - `render-charon.py [N] [file]` — pianeta (numpy + Pillow): `assets/charon.webp` (1400) e `assets/charon-700.webp`.

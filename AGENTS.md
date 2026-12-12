@@ -12,7 +12,7 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
   - Bing Webmaster: `~/.config/kharonte/bing-api-key.txt` (permessi 600). API: `https://ssl.bing.com/webmaster/api.svc/json/<Metodo>?apikey=…`.
   - IndexNow: chiave pubblica nel file `426bd80580ca28dd1d4f4de2bbe94a3d.txt` nella radice (deve restare online).
 - Non inventare dati (città, tempi di risposta, recensioni, download, prezzi). Prezzi e disponibilità si verificano sugli store.
-- Affermazioni di privacy: il **sito** non usa cookie né tracker (la home misura 0 richieste a terzi); le **app** possono raccogliere eventi d'uso/diagnostica pseudonimi e limitati (vedi le informative). Non scrivere "senza tracciamento" riferito alle app.
+- Affermazioni di privacy: il **sito** non usa cookie né profilazione; misura le visite con Umami Cloud (senza cookie, script in `tools/add-analytics.py`, ID in `tools/analytics.json`); font e script sono locali; le **app** possono raccogliere eventi d'uso/diagnostica pseudonimi e limitati (vedi le informative). Non scrivere "senza tracciamento" riferito alle app.
 
 ## Prima di ogni pubblicazione
 1. **Home**: `index.html` (italiano) è la fonte. Dopo ogni modifica: `python3 tools/build-home.py` (rigenera `en/index.html` e `es/index.html`; si ferma se una frase italiana cambiata non ha traduzione). Non modificare a mano le home EN/ES.
@@ -27,7 +27,7 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 - Nessun errore in console e **nessun scroll orizzontale a 390 px** su ogni pagina toccata, nelle tre lingue.
 - Accessibilità: zero violazioni axe-core (WCAG 2.1 AA) sulle pagine toccate.
 - Link interni non rotti, ID non duplicati, JSON-LD parsabile.
-- Home: 0 richieste a terzi (font in `assets/fonts`, nessuno script esterno). I badge Launchstag/LaunchBuff stanno nel footer di Padel Match Manager (IT/EN/ES, entrambi), Preventivi Facili (IT/EN/ES, solo Launchstag → https://launchstag.com/p/preventivi-facili), Foodlio e Aegis (IT/EN/ES, solo Launchstag). Richiesti dai siti dove le app sono state presentate: non rimuoverli, non estenderli alla home.
+- Home: nessuna richiesta a terzi tranne lo script Umami (font in `assets/fonts`). I badge Launchstag/LaunchBuff stanno nel footer di Padel Match Manager (IT/EN/ES, entrambi), Preventivi Facili (IT/EN/ES, solo Launchstag → https://launchstag.com/p/preventivi-facili), Foodlio e Aegis (IT/EN/ES, solo Launchstag). Richiesti dai siti dove le app sono state presentate: non rimuoverli, non estenderli alla home.
 - Demo della home funzionanti (PDF, Foodlio, Padel, Aegis, FlipEven) in Chromium e WebKit (Firefox se possibile).
 
 ## Pubblicazione
@@ -46,7 +46,7 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 
 ## Lingue (it, en, es + fr, de, pt)
 - Lingue base: it/en/es su tutte le pagine. Lingue aggiuntive **fr, de, pt** solo dove l'app esiste davvero in quella lingua (Foodlio fr/de/pt, Padel fr/de, Wynd fr/de) più una home per lingua (`/fr/`, `/de/`, `/pt/`). Le altre app dalle home di queste lingue rimandano alla scheda inglese. Testi in `tools/intl_data.py`.
-- Ordine dei generatori dopo una modifica: `build-home.py` → `build-wynd.py` → `build-intl.py` → `add-lang-auto.py` (poi `update-lastmod.py`, sitemap, IndexNow).
+- Ordine dei generatori dopo una modifica: `build-home.py` → `build-wynd.py` → `build-intl.py` → `build-intl-guides.py` → `add-lang-auto.py` → `add-analytics.py` (poi `update-lastmod.py`, sitemap, IndexNow).
 - `lang-auto.js`: sceglie la lingua dal browser (non dall'IP: nessuna richiesta a terzi), una redirezione per sessione, solo se esiste la versione in quella lingua (link hreflang); il selettore manuale vince e viene ricordato (`localStorage kh-lang`); ignora i crawler; `?nolang` la disattiva. Non reintrodurre redirezioni lato server né geolocalizzazione tramite servizi esterni.
 - Prima di aggiungere una lingua a un'app verificare che l'app la supporti (file di localizzazione).
 

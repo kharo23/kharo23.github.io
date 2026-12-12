@@ -106,6 +106,12 @@
     "h": 1214
    },
    {
+    "file": "pdf-firma.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   },
+   {
     "file": "02.webp",
     "token": "list",
     "w": 560,
@@ -138,6 +144,12 @@
     "h": 1214
    },
    {
+    "file": "pdf-firma.webp",
+    "token": "pdf",
+    "w": 560,
+    "h": 1214
+   },
+   {
     "file": "02.webp",
     "token": "list",
     "w": 560,
@@ -166,6 +178,12 @@
    {
     "file": "01.webp",
     "token": "home",
+    "w": 560,
+    "h": 1214
+   },
+   {
+    "file": "pdf-firma.webp",
+    "token": "pdf",
     "w": 560,
     "h": 1214
    },

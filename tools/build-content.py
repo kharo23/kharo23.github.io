@@ -87,7 +87,7 @@ for lang in ('it', 'en', 'es'):
         ld = [
          {"@context": "https://schema.org", "@type": "Article", "@id": can + "#article", "headline": d['slug_title'], "description": d['desc'], "inLanguage": lang, "datePublished": UPDATED, "dateModified": updated, "mainEntityOfPage": can,
           "author": {"@id": AUTH}, "publisher": {"@id": ORG}, "image": f"{R}/assets/og-card-{lang}.jpg", "about": {"@type": "SoftwareApplication", "name": appname, "url": f"{R}/{appslug}/{sub}"}},
-         bl.faq_ld(d['faq']), bl.crumbs(lang, d['slug_title'], can)]
+         bl.faq_ld(d['faq']), bl.crumbs(lang, d['slug_title'], can, (LB['guides'], f"https://kharonte.dev/guide/{'' if lang == 'it' else lang + '/'}"))]
         secs = ''.join(f'        <section class="guide-sec">\n          <h2>{e(h2)}</h2>\n{blocks(bs)}        </section>\n' for h2, bs in d['secs'])
         faq = bl.faq_html(d['faq'])
         main = hero(LB['hub_label'], e(d['h1']), f'<p class="hero-subtext">{d["lead"]}</p><p class="minor">{LB["updated"]} {updated_txt} · {LB["by"]}</p>') + \

@@ -12,9 +12,9 @@ R = 'https://kharonte.dev'
 LOC = {'it': 'it_IT', 'en': 'en_US', 'es': 'es_ES'}
 OGALT = {'it': 'Kharonte Studio: dieci app, una sola mano', 'en': 'Kharonte Studio: ten apps, one maker', 'es': 'Kharonte Studio: diez apps, una sola mano'}
 L = {  # etichette fisse
- 'it': dict(allapps='← Tutte le app', skip='Vai al contenuto', nav='Navigazione principale', lang='Lingua', apps='Applicazioni', info='Supporto & Info', about='Chi sono', services='Servizi', support='Assistenza e FAQ', privacy='Informativa Privacy', contact='Contattami', bio="Applicazioni native indipendenti per iOS e Android. Prodotti veloci, curati nel dettaglio e senza abbonamenti nascosti.", freelance='Hai un progetto o un’idea per un’app? Raccontamela.', write='Scrivimi', home='Home'),
- 'en': dict(allapps='← All apps', skip='Skip to content', nav='Main navigation', lang='Language', apps='Applications', info='Support & Info', about='About', services='Services', support='Support & FAQ', privacy='Privacy Policy', contact='Contact me', bio="Independent native apps for iOS and Android. Fast, carefully crafted products with no hidden subscriptions.", freelance='Have a project or an app idea? Tell me about it.', write='Get in touch', home='Home'),
- 'es': dict(allapps='← Todas las apps', skip='Ir al contenido', nav='Navegación principal', lang='Idioma', apps='Aplicaciones', info='Soporte e Info', about='Sobre mí', services='Servicios', support='Soporte y FAQ', privacy='Política de privacidad', contact='Contáctame', bio="Aplicaciones nativas independientes para iOS y Android. Productos rápidos, cuidados al detalle y sin suscripciones ocultas.", freelance='¿Tienes un proyecto o una idea para una app? Cuéntamela.', write='Escríbeme', home='Inicio'),
+ 'it': dict(allapps='← Tutte le app', skip='Vai al contenuto', nav='Navigazione principale', lang='Lingua', apps='Applicazioni', info='Supporto & Info', about='Chi sono', services='Progetti', support='Assistenza e FAQ', privacy='Informativa Privacy', contact='Contattami', bio="Applicazioni native indipendenti per iOS e Android. Prodotti veloci, curati nel dettaglio e senza abbonamenti nascosti.", freelance='Hai un progetto o un’idea per un’app? Raccontamela.', write='Scrivimi', home='Home'),
+ 'en': dict(allapps='← All apps', skip='Skip to content', nav='Main navigation', lang='Language', apps='Applications', info='Support & Info', about='About', services='Projects', support='Support & FAQ', privacy='Privacy Policy', contact='Contact me', bio="Independent native apps for iOS and Android. Fast, carefully crafted products with no hidden subscriptions.", freelance='Have a project or an app idea? Tell me about it.', write='Get in touch', home='Home'),
+ 'es': dict(allapps='← Todas las apps', skip='Ir al contenido', nav='Navegación principal', lang='Idioma', apps='Aplicaciones', info='Soporte e Info', about='Sobre mí', services='Proyectos', support='Soporte y FAQ', privacy='Política de privacidad', contact='Contáctame', bio="Aplicaciones nativas independientes para iOS y Android. Productos rápidos, cuidados al detalle y sin suscripciones ocultas.", freelance='¿Tienes un proyecto o una idea para una app? Cuéntamela.', write='Escríbeme', home='Inicio'),
 }
 GL = {'it': 'Guide', 'en': 'Guides', 'es': 'Guías'}
 WL = {'it': 'Scritti', 'en': 'Writing', 'es': 'Escritos'}
@@ -126,6 +126,7 @@ def footer(lang, up):
           <ul class="footer-nav-list">
             <li><a href="{about}">{t["about"]}</a></li>
             <li><a href="{serv}">{t["services"]}</a></li>
+            <li><a href="{ {"it": "/contatti.html", "en": "/en/contact.html", "es": "/es/contacto.html"}[lang] }">{ {"it": "Contatti", "en": "Contact", "es": "Contacto"}[lang] }</a></li>
             <li><a href="{guide_hub}">{GL[lang]}</a></li>
             <li><a href="{writ}">{WL[lang]}</a></li>
             <li><a href="mailto:{MAIL}">{t["contact"]}</a></li>
@@ -166,9 +167,10 @@ def faq_html(items):
 def faq_ld(items):
     return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in items]}
 
-def crumbs(lang, name, can):
+def crumbs(lang, name, can, parent=None):
     home = {'it': R + '/', 'en': R + '/en/', 'es': R + '/es/'}[lang]
-    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": L[lang]['home'], "item": home}, {"@type": "ListItem", "position": 2, "name": name, "item": can}]}
+    items = [(L[lang]['home'], home)] + ([parent] if parent else []) + [(name, can)]
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(items, 1)]}
 
 def section(label, title, body, extra=''):
     return f'''    <section class="section-wrapper">
@@ -243,7 +245,7 @@ def build_niche(key, lang):
     parent_can = re.search(r'<link rel="canonical" href="([^"]*)"', ps).group(1)
     ld = [
      {"@context": "https://schema.org", "@type": "WebPage", "@id": can + "#webpage", "url": can, "name": d['title'], "description": d['desc'], "inLanguage": lang, "isPartOf": {"@id": R + "/#website"}, "about": {"@id": parent_can + "#app"}, "primaryImageOfPage": {"@type": "ImageObject", "url": f"{R}/assets/og/{n['parent']}-{lang}.jpg"}},
-     faq_ld(d['faq']), crumbs(lang, n['name'] + ' · ' + d['title'].split(' — ')[0], can)]
+     faq_ld(d['faq']), crumbs(lang, d['title'].split(' — ')[0], can, (n['name'], parent_can))]
     h, up = head('niche', lang, key, d['title'], d['desc'], f"assets/og/{n['parent']}-{lang}.jpg", ld)
     s1, ex, faq, links = d['s1'], d['ex'], d['faq'], d['links']
     rows = ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in r) + '</tr>' for r in ex[3])

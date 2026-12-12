@@ -124,7 +124,7 @@ function initHubInteractions() {
   }
 
   // 2b. Bento Micro-Widgets Controller (available on all devices including touch)
-  // Foodlio Recipe Margin Switcher
+  // Saltworth Recipe Margin Switcher
   document.querySelectorAll('.food-margin-widget').forEach((widget) => {
     const pills = widget.querySelectorAll('.micro-pill');
     const nameEl = widget.querySelector('.recipe-name');
@@ -500,7 +500,7 @@ function initHubInteractions() {
   const isEn = lang === 'en';
   const isEs = lang === 'es';
   // La radice del sito si ricava dalla posizione di questo script (il vecchio calcolo
-  // dava percorsi sbagliati dalle pagine annidate, es. /aegis/ o /foodlio/en/).
+  // dava percorsi sbagliati dalle pagine annidate, es. /aegis/ o /saltworth/en/).
   const selfScript = document.currentScript || Array.from(document.scripts).find((el) => /hub-interactions\.js/.test(el.src));
   const rootPath = selfScript && selfScript.src ? new URL('./', selfScript.src).href : (isEn || isEs ? '../' : './');
 
@@ -532,10 +532,10 @@ function initHubInteractions() {
           </div>
           <span class="cmd-item-kbd">↵ Jump</span>
         </a>
-        <a href="${rootPath}foodlio/${isEn ? 'en/' : isEs ? 'es/' : ''}" class="cmd-item" role="option">
-          <img src="${rootPath}foodlio/icon.png" alt="Foodlio" width="28" height="28">
+        <a href="${rootPath}saltworth/${isEn ? 'en/' : isEs ? 'es/' : ''}" class="cmd-item" role="option">
+          <img src="${rootPath}saltworth/icon.png" alt="Saltworth" width="28" height="28">
           <div class="cmd-item-info">
-            <span class="cmd-item-title">Foodlio</span>
+            <span class="cmd-item-title">Saltworth</span>
             <span class="cmd-item-sub">${isEn ? 'Culinary food cost & recipe margins' : isEs ? 'Food cost y cálculo de márgenes para chefs' : 'Food cost reale e margini ricetta'}</span>
           </div>
           <span class="cmd-item-kbd">↵ Jump</span>

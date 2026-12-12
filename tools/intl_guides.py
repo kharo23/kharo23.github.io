@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Guide nelle lingue aggiuntive (fr, de, pt), solo per le app che esistono in quella lingua: food cost (Foodlio fr/de/pt) e
+"""Guide nelle lingue aggiuntive (fr, de, pt), solo per le app che esistono in quella lingua: food cost (Saltworth fr/de/pt) e
 torneo Americano di padel (Padel Match Manager fr/de). Generate da tools/build-intl-guides.py. Nessuna affermazione fiscale: importi d'esempio."""
 UPD = "2026-12-12"
 UPD_TXT = {"fr": "12 décembre 2026", "de": "12. Dezember 2026", "pt": "12 de dezembro de 2026"}
@@ -15,7 +15,7 @@ CALC = {
 }
 # sections: ("h2", [blocks]) ; blocks: ("p", html) | ("ol", [li]) | ("table", head, rows, note) | ("calc",)
 G = {}
-G[("food-cost", "fr")] = dict(app="foodlio", slug_title="Calculer le food cost (avec un exemple)", title="Calculer le food cost : formule et exemple concret",
+G[("food-cost", "fr")] = dict(app="saltworth", slug_title="Calculer le food cost (avec un exemple)", title="Calculer le food cost : formule et exemple concret",
  desc="Comment calculer le food cost d’un plat : formule, exemple de pizza, prix obtenu à partir d’un objectif de food cost et différence entre marge et bénéfice.",
  h1="Comment calculer le food cost, avec un exemple",
  lead="Le food cost est la part du prix de vente (hors taxe) consacrée aux ingrédients. La formule : <strong>food cost % = coût des ingrédients par portion ÷ prix de vente hors taxe × 100</strong>.",
@@ -25,7 +25,7 @@ G[("food-cost", "fr")] = dict(app="foodlio", slug_title="Calculer le food cost (
   ("De l’objectif de food cost au prix", [("p", "Vous pouvez aussi partir de l’objectif. <strong>Prix hors taxe = coût des ingrédients ÷ food cost visé.</strong> Avec 1,40 € d’ingrédients et un objectif de 30 % : 1,40 ÷ 0,30 = 4,67 €, soit environ 5,13 € avec 10 % de TVA."), ("p", "Il n’existe pas de valeur unique pour tous les établissements : beaucoup de professionnels prennent environ 30 % comme point de départ et l’adaptent à leur modèle.")]),
   ("Attention : la marge n’est pas le bénéfice", [("p", "La différence entre le prix et le coût des ingrédients n’inclut ni le personnel, ni le loyer, ni l’énergie, ni les impôts, ni les autres charges. Un food cost bas ne garantit pas, à lui seul, un établissement rentable.")])],
  faq=[("Quelle est la formule du food cost ?", "Le coût des ingrédients par portion divisé par le prix de vente hors taxe, multiplié par 100."), ("Le food cost se calcule-t-il avec ou sans TVA ?", "Sur le prix hors taxe, car la TVA ne reste pas à l’entreprise."), ("Quand faut-il le recalculer ?", "Chaque fois que le prix d’un ingrédient important ou la recette change.")])
-G[("food-cost", "de")] = dict(app="foodlio", slug_title="Wareneinsatz berechnen (mit Beispiel)", title="Wareneinsatz berechnen: Formel und Praxisbeispiel",
+G[("food-cost", "de")] = dict(app="saltworth", slug_title="Wareneinsatz berechnen (mit Beispiel)", title="Wareneinsatz berechnen: Formel und Praxisbeispiel",
  desc="So berechnest du den Wareneinsatz eines Gerichts: Formel, Pizza-Beispiel, der Preis aus einem Ziel-Wareneinsatz und der Unterschied zwischen Marge und Gewinn.",
  h1="So berechnest du den Wareneinsatz, mit Beispiel",
  lead="Der Wareneinsatz ist der Anteil des Verkaufspreises (ohne Steuer), der auf die Zutaten entfällt. Die Formel: <strong>Wareneinsatz % = Zutatenkosten pro Portion ÷ Verkaufspreis ohne Steuer × 100</strong>.",
@@ -35,7 +35,7 @@ G[("food-cost", "de")] = dict(app="foodlio", slug_title="Wareneinsatz berechnen 
   ("Vom Ziel-Wareneinsatz zum Preis", [("p", "Du kannst auch vom Ziel ausgehen. <strong>Preis ohne Steuer = Zutatenkosten ÷ Ziel-Wareneinsatz.</strong> Bei 1,40 € Zutaten und 30 % Ziel: 1,40 ÷ 0,30 = 4,67 €, mit 10 % Steuer etwa 5,13 €."), ("p", "Es gibt keinen einheitlichen Wert für alle Betriebe: Viele nehmen etwa 30 % als Ausgangspunkt und passen ihn an ihr Modell an.")]),
   ("Vorsicht: Marge ist nicht Gewinn", [("p", "Die Differenz zwischen Preis und Zutatenkosten enthält weder Personal noch Miete, Energie, Steuern oder andere Betriebskosten. Ein niedriger Wareneinsatz allein garantiert keinen rentablen Betrieb.")])],
  faq=[("Wie lautet die Formel für den Wareneinsatz?", "Zutatenkosten pro Portion geteilt durch den Verkaufspreis ohne Steuer, mal 100."), ("Wird der Wareneinsatz mit oder ohne Steuer berechnet?", "Auf den Preis ohne Steuer, denn die Steuer bleibt nicht beim Betrieb."), ("Wann sollte ich ihn neu berechnen?", "Immer wenn sich der Preis einer wichtigen Zutat oder das Rezept ändert.")])
-G[("food-cost", "pt")] = dict(app="foodlio", slug_title="Como calcular o custo dos pratos (com exemplo)", title="Como calcular o custo de um prato: fórmula e exemplo",
+G[("food-cost", "pt")] = dict(app="saltworth", slug_title="Como calcular o custo dos pratos (com exemplo)", title="Como calcular o custo de um prato: fórmula e exemplo",
  desc="Como calcular o custo de um prato (food cost): fórmula, exemplo de pizza, o preço a partir de um custo-alvo e a diferença entre margem e lucro.",
  h1="Como calcular o custo de um prato, com exemplo",
  lead="O custo do prato (food cost) é a parte do preço de venda, sem imposto, que vai para os ingredientes. A fórmula: <strong>food cost % = custo dos ingredientes por porção ÷ preço de venda sem imposto × 100</strong>.",

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Testi per le lingue aggiuntive del sito (fr, de, pt). Solo le app che esistono davvero in quella lingua:
-Foodlio (fr, de, pt), Padel Match Manager (fr, de), Wynd (fr, de). Verificato sui file di localizzazione delle app il 2026-12-12.
+Saltworth (fr, de, pt), Padel Match Manager (fr, de), Wynd (fr, de). Verificato sui file di localizzazione delle app il 2026-12-12.
 Le altre app restano in it/en/es: dalle home di queste lingue rimandano alla scheda inglese."""
 MAIL = "kharonte.appdev@gmail.com"
 LANGS = {"fr": dict(locale="fr_FR", name="Français"), "de": dict(locale="de_DE", name="Deutsch"), "pt": dict(locale="pt_BR", name="Português")}
@@ -27,8 +27,8 @@ UI = {
 }
 
 APPS = {
- "foodlio": dict(name="Foodlio", cls="food", accent="#10b981", category="BusinessApplication", ios="https://apps.apple.com/app/id6777711571", appid="6777711571",
-   play="com.kharonte.food_cost_pro", privacy="https://kharonte.dev/foodlio-legal/", support="https://kharonte.dev/foodlio-legal/support.html", icon="foodlio-128.webp",
+ "saltworth": dict(name="Saltworth", cls="food", accent="#10b981", category="BusinessApplication", ios="https://apps.apple.com/app/id6777711571", appid="6777711571",
+   play="com.kharonte.food_cost_pro", privacy="https://kharonte.dev/foodlio-legal/", support="https://kharonte.dev/foodlio-legal/support.html", icon="saltworth-128.webp",
    langs=["fr", "de", "pt"]),
  "padel-match-manager": dict(name="Padel Match Manager", cls="padel", accent="#f06400", category="SportsApplication", ios="https://apps.apple.com/app/id6775152321", appid="6775152321",
    play="it.kharonte.padel_tournament_organizer", privacy="https://kharonte.dev/padel-organizer-legal/privacy.html", support="https://kharonte.dev/padel-match-manager/support.html", icon="padel-128.webp",
@@ -38,16 +38,16 @@ APPS = {
 }
 
 T = {}
-# ------------------------------------------------------------------ FOODLIO
-T[("foodlio", "fr")] = dict(
- title="Foodlio — Food cost et menu engineering pour restaurants",
+# ------------------------------------------------------------------ SALTWORTH
+T[("saltworth", "fr")] = dict(
+ title="Saltworth — Food cost et menu engineering pour restaurants",
  desc="Calculez le food cost de chaque recette et protégez les marges de votre restaurant, pizzeria, bar ou pâtisserie. Menu engineering sur iOS et Android.",
- og_t="Foodlio — Food cost et menu engineering", tw_t="Foodlio — Food cost, marges et prix conseillés",
+ og_t="Saltworth — Food cost et menu engineering", tw_t="Saltworth — Food cost, marges et prix conseillés",
  pill="FOOD COST ET MENU ENGINEERING POUR CHEFS ET RESTAURANTS",
  h1a="Le prix des ingrédients varie.", h1b="Vos plats restent-ils rentables ?",
- sub="Oubliez les tableurs compliqués et les estimations. Modifiez le prix d’un ingrédient : Foodlio recalcule aussitôt le coût par portion, les marges et les prix conseillés sur toute votre carte.",
- note="Foodlio est un outil de calcul : la marge affichée n’est pas le bénéfice net (personnel, loyer, énergie et impôts ne sont pas inclus).",
- alt="Capture de Foodlio : tableau de bord du food cost moyen avec recettes et marges",
+ sub="Oubliez les tableurs compliqués et les estimations. Modifiez le prix d’un ingrédient : Saltworth recalcule aussitôt le coût par portion, les marges et les prix conseillés sur toute votre carte.",
+ note="Saltworth est un outil de calcul : la marge affichée n’est pas le bénéfice net (personnel, loyer, énergie et impôts ne sont pas inclus).",
+ alt="Capture de Saltworth : tableau de bord du food cost moyen avec recettes et marges",
  feat_t="Dans l’app, écran par écran.",
  feats=[("Ingrédients toujours à jour","Modifiez une fois le prix d’une matière première : le changement se répercute sur toutes les recettes liées."),
   ("Coût par portion","Ingrédients et quantités deviennent des indicateurs clairs : coût de la recette, pourcentage de food cost et marge unitaire."),
@@ -55,21 +55,21 @@ T[("foodlio", "fr")] = dict(
   ("Prix conseillé","Indiquez le pourcentage de food cost visé pour obtenir rapidement un prix de vente recommandé."),
   ("Rapports PDF","Exportez vos chiffres depuis l’app pour partager des rapports professionnels avec vos associés et votre équipe."),
   ("Valeur du stock","Gardez un œil sur la valeur totale des ingrédients en stock.")],
- plans_h="Découvrir Foodlio", plans_p="Saisissez vos premières recettes et voyez le food cost en quelques minutes.",
+ plans_h="Découvrir Saltworth", plans_p="Saisissez vos premières recettes et voyez le food cost en quelques minutes.",
  plans_more="Téléchargement gratuit. Les options Pro sont clairement indiquées dans l’app avant tout achat.",
- faqs=[("Pour qui est conçu Foodlio ?","Restaurants, pizzerias, cafés, traiteurs, boulangeries-pâtisseries et toute personne qui veut maîtriser le coût de ses recettes."),
+ faqs=[("Pour qui est conçu Saltworth ?","Restaurants, pizzerias, cafés, traiteurs, boulangeries-pâtisseries et toute personne qui veut maîtriser le coût de ses recettes."),
   ("La marge correspond-elle au bénéfice net ?","Non. La différence entre le prix et le coût des ingrédients n’inclut ni les salaires, ni le loyer, ni l’énergie, ni les impôts, ni les frais généraux."),
-  ("Puis-je essayer Foodlio avant de passer à Pro ?","Oui, vous pouvez commencer gratuitement avec vos premières recettes et ingrédients. Les options payantes sont indiquées dans l’app."),
+  ("Puis-je essayer Saltworth avant de passer à Pro ?","Oui, vous pouvez commencer gratuitement avec vos premières recettes et ingrédients. Les options payantes sont indiquées dans l’app."),
   ("Dans quelles langues l’app est-elle disponible ?","L’app est disponible en italien, anglais, espagnol, français, allemand et portugais.")])
-T[("foodlio", "de")] = dict(
- title="Foodlio — Wareneinsatz und Menu Engineering für Gastronomie",
+T[("saltworth", "de")] = dict(
+ title="Saltworth — Wareneinsatz und Menu Engineering",
  desc="Berechne den Wareneinsatz jedes Rezepts und schütze die Margen von Restaurant, Pizzeria, Bar oder Konditorei. Menu Engineering für iOS und Android.",
- og_t="Foodlio — Wareneinsatz und Menu Engineering", tw_t="Foodlio — Wareneinsatz, Margen und Preisvorschläge",
+ og_t="Saltworth — Wareneinsatz und Menu Engineering", tw_t="Saltworth — Wareneinsatz, Margen und Preisvorschläge",
  pill="WARENEINSATZ UND MENU ENGINEERING FÜR KÖCHE UND GASTRONOMEN",
  h1a="Die Zutatenpreise schwanken.", h1b="Verdienen deine Gerichte noch Geld?",
- sub="Schluss mit unübersichtlichen Tabellen und Bauchgefühl. Ändere den Preis einer Zutat – Foodlio berechnet sofort Portionskosten, Margen und Preisvorschläge für deine gesamte Karte neu.",
- note="Foodlio ist ein Rechenwerkzeug: Die angezeigte Marge ist nicht der Nettogewinn (Personal, Miete, Energie und Steuern sind nicht enthalten).",
- alt="Foodlio-Screenshot: Dashboard mit durchschnittlichem Wareneinsatz, Rezepten und Margen",
+ sub="Schluss mit unübersichtlichen Tabellen und Bauchgefühl. Ändere den Preis einer Zutat – Saltworth berechnet sofort Portionskosten, Margen und Preisvorschläge für deine gesamte Karte neu.",
+ note="Saltworth ist ein Rechenwerkzeug: Die angezeigte Marge ist nicht der Nettogewinn (Personal, Miete, Energie und Steuern sind nicht enthalten).",
+ alt="Saltworth-Screenshot: Dashboard mit durchschnittlichem Wareneinsatz, Rezepten und Margen",
  feat_t="In der App, Bildschirm für Bildschirm.",
  feats=[("Immer aktuelle Zutaten","Ändere den Preis einer Zutat einmal – die Kosten aller verknüpften Rezepte passen sich automatisch an."),
   ("Kosten pro Portion","Zutaten und Mengen werden zu klaren Kennzahlen: Rezeptkosten, Wareneinsatz in Prozent und Marge pro Einheit."),
@@ -77,21 +77,21 @@ T[("foodlio", "de")] = dict(
   ("Preisvorschlag","Gib den gewünschten Wareneinsatz in Prozent an und erhalte schnell einen empfohlenen Verkaufspreis."),
   ("PDF-Berichte","Exportiere deine Zahlen aus der App und teile professionelle Berichte mit Partnern und Team."),
   ("Lagerwert","Behalte den Gesamtwert der Zutaten auf Lager im Blick.")],
- plans_h="Foodlio entdecken", plans_p="Gib deine ersten Rezepte ein und sieh den Wareneinsatz in wenigen Minuten.",
+ plans_h="Saltworth entdecken", plans_p="Gib deine ersten Rezepte ein und sieh den Wareneinsatz in wenigen Minuten.",
  plans_more="Kostenlos laden. Die Pro-Optionen werden vor dem Kauf klar in der App angezeigt.",
- faqs=[("Für wen ist Foodlio gedacht?","Restaurants, Pizzerien, Cafés, Caterer, Bäckereien und alle, die ihre Rezeptkosten im Griff haben wollen."),
+ faqs=[("Für wen ist Saltworth gedacht?","Restaurants, Pizzerien, Cafés, Caterer, Bäckereien und alle, die ihre Rezeptkosten im Griff haben wollen."),
   ("Ist die Marge dasselbe wie der Nettogewinn?","Nein. Die Differenz zwischen Preis und Zutatenkosten enthält weder Löhne noch Miete, Energie, Steuern oder Gemeinkosten."),
-  ("Kann ich Foodlio vor dem Upgrade auf Pro testen?","Ja, du kannst kostenlos mit deinen ersten Rezepten und Zutaten starten. Die kostenpflichtigen Optionen werden in der App angezeigt."),
+  ("Kann ich Saltworth vor dem Upgrade auf Pro testen?","Ja, du kannst kostenlos mit deinen ersten Rezepten und Zutaten starten. Die kostenpflichtigen Optionen werden in der App angezeigt."),
   ("In welchen Sprachen gibt es die App?","Die App gibt es auf Italienisch, Englisch, Spanisch, Französisch, Deutsch und Portugiesisch.")])
-T[("foodlio", "pt")] = dict(
- title="Foodlio — Custo dos pratos e engenharia de cardápio",
+T[("saltworth", "pt")] = dict(
+ title="Saltworth — Custo dos pratos e engenharia de cardápio",
  desc="Calcule o custo de cada receita e proteja a margem do seu restaurante, pizzaria, bar ou confeitaria. Engenharia de cardápio no iOS e no Android.",
- og_t="Foodlio — Custo dos pratos e engenharia de cardápio", tw_t="Foodlio — Custo, margens e preços sugeridos",
+ og_t="Saltworth — Custo dos pratos e engenharia de cardápio", tw_t="Saltworth — Custo, margens e preços sugeridos",
  pill="CUSTO DOS PRATOS E ENGENHARIA DE CARDÁPIO PARA CHEFS E RESTAURANTES",
  h1a="O preço dos ingredientes oscila.", h1b="Seus pratos continuam dando lucro?",
- sub="Deixe para trás as planilhas confusas e o achismo. Atualize o preço de um ingrediente e o Foodlio recalcula na hora o custo por porção, as margens e os preços sugeridos de todo o cardápio.",
- note="O Foodlio é uma ferramenta de cálculo: a margem exibida não é o lucro líquido (pessoal, aluguel, energia e impostos não estão incluídos).",
- alt="Captura do Foodlio: painel com custo médio dos pratos, receitas e margens",
+ sub="Deixe para trás as planilhas confusas e o achismo. Atualize o preço de um ingrediente e o Saltworth recalcula na hora o custo por porção, as margens e os preços sugeridos de todo o cardápio.",
+ note="O Saltworth é uma ferramenta de cálculo: a margem exibida não é o lucro líquido (pessoal, aluguel, energia e impostos não estão incluídos).",
+ alt="Captura do Saltworth: painel com custo médio dos pratos, receitas e margens",
  feat_t="Dentro do app, tela por tela.",
  feats=[("Ingredientes sempre atualizados","Atualize o preço de um insumo uma vez e a mudança vale para todas as receitas ligadas a ele."),
   ("Custo por porção","Ingredientes e quantidades viram indicadores claros: custo da receita, percentual de custo e margem unitária."),
@@ -99,11 +99,11 @@ T[("foodlio", "pt")] = dict(
   ("Preço sugerido","Informe o percentual de custo desejado e veja rapidamente o preço de venda recomendado."),
   ("Relatórios em PDF","Exporte seus números do app e compartilhe relatórios profissionais com sócios e equipe."),
   ("Valor do estoque","Acompanhe o valor total dos ingredientes que você tem em estoque.")],
- plans_h="Conheça o Foodlio", plans_p="Cadastre suas primeiras receitas e veja o custo em poucos minutos.",
+ plans_h="Conheça o Saltworth", plans_p="Cadastre suas primeiras receitas e veja o custo em poucos minutos.",
  plans_more="Download gratuito. As opções Pro são mostradas com clareza no app antes da compra.",
- faqs=[("Para quem o Foodlio foi feito?","Restaurantes, pizzarias, cafés, buffets, padarias e confeitarias e qualquer pessoa que queira dominar o custo das receitas."),
+ faqs=[("Para quem o Saltworth foi feito?","Restaurantes, pizzarias, cafés, buffets, padarias e confeitarias e qualquer pessoa que queira dominar o custo das receitas."),
   ("Margem é o mesmo que lucro líquido?","Não. A diferença entre o preço e o custo dos ingredientes não inclui salários, aluguel, energia, impostos nem custos gerais."),
-  ("Posso testar o Foodlio antes de assinar o Pro?","Sim, você pode começar de graça com suas primeiras receitas e ingredientes. As opções pagas aparecem no app."),
+  ("Posso testar o Saltworth antes de assinar o Pro?","Sim, você pode começar de graça com suas primeiras receitas e ingredientes. As opções pagas aparecem no app."),
   ("Em quais idiomas o app está disponível?","O app está disponível em italiano, inglês, espanhol, francês, alemão e português.")])
 # ------------------------------------------------------------------ PADEL
 T[("padel-match-manager", "fr")] = dict(
@@ -201,17 +201,17 @@ HOME = {
    sec_t="Les apps", sec_p="Les fiches disponibles en français sont marquées. Les autres s’ouvrent en anglais.", fr="Fiche en français", en="Fiche en anglais", it_only="Pensée pour le marché italien",
    cta="Me contacter", cta_t="Un projet ou une idée d’app ?",
    about="Kharonte Studio est un studio indépendant d’une seule personne. Les apps fonctionnent d’abord hors ligne, sans compte, et sans abonnement caché. Pour les statistiques d’usage et les rapports d’erreurs, voir la politique de confidentialité de chaque app.",
-   apps={"preventivi-facili":"Devis PDF pour artisans (marché italien).","rapportini-facili":"Rapports d’intervention avec signature du client en PDF.","manutenzioni-facili":"Calendrier d’entretien des installations de chauffage.","giustafirma":"Déclaration de conformité D.M. 37/08 (Italie).","foodlio":"Food cost et menu engineering pour restaurants.","padel-match-manager":"Tournois de padel Americano et Mexicano.","aegis":"Respiration guidée, méditations et journal privé.","flipeven":"Seuil de rentabilité et gain net pour la revente.","wynd":"Transcription et résumés IA de vos réunions, sur le téléphone.","parcella-facile":"Devis et factures proforma pour indépendants (Mac et Windows)."}),
+   apps={"preventivi-facili":"Devis PDF pour artisans (marché italien).","rapportini-facili":"Rapports d’intervention avec signature du client en PDF.","manutenzioni-facili":"Calendrier d’entretien des installations de chauffage.","giustafirma":"Déclaration de conformité D.M. 37/08 (Italie).","saltworth":"Food cost et menu engineering pour restaurants.","padel-match-manager":"Tournois de padel Americano et Mexicano.","aegis":"Respiration guidée, méditations et journal privé.","flipeven":"Seuil de rentabilité et gain net pour la revente.","wynd":"Transcription et résumés IA de vos réunions, sur le téléphone.","parcella-facile":"Devis et factures proforma pour indépendants (Mac et Windows)."}),
  "de": dict(title="Kharonte Studio — Unabhängige iOS- und Android-Apps", desc="Zehn native Apps für Arbeit, Sport und Wohlbefinden von einem unabhängigen Entwickler: Wareneinsatz, Padel-Turniere, KI-Transkription und mehr. Deine Daten bleiben auf dem Gerät.",
    h1a="Zehn Apps.", h1b="Ein Entwickler.", sub="Ich entwerfe, entwickle und veröffentliche native Apps für iOS und Android: Wareneinsatz, Padel-Turniere, Meeting-Transkription, geführtes Atmen und Werkzeuge für Handwerker. Die Inhalte bleiben auf deinem Gerät.",
    sec_t="Die Apps", sec_p="Seiten, die es auf Deutsch gibt, sind markiert. Die übrigen öffnen sich auf Englisch.", fr="Seite auf Deutsch", en="Seite auf Englisch", it_only="Für den italienischen Markt gedacht",
    cta="Kontakt", cta_t="Ein Projekt oder eine App-Idee?",
    about="Kharonte Studio ist ein unabhängiges Ein-Personen-Studio. Die Apps funktionieren zuerst offline, ohne Konto und ohne versteckte Abos. Zu Nutzungsstatistiken und Fehlerberichten siehe die Datenschutzerklärung jeder App.",
-   apps={"preventivi-facili":"Angebote als PDF für Handwerker (italienischer Markt).","rapportini-facili":"Einsatzberichte mit Kundenunterschrift als PDF.","manutenzioni-facili":"Wartungskalender für Heizungsanlagen.","giustafirma":"Konformitätserklärung D.M. 37/08 (Italien).","foodlio":"Wareneinsatz und Menu Engineering für Gastronomie.","padel-match-manager":"Padel-Turniere im Americano- und Mexicano-Modus.","aegis":"Geführtes Atmen, Meditationen und privates Tagebuch.","flipeven":"Break-even und Nettogewinn für Wiederverkäufer.","wynd":"KI-Transkription und Zusammenfassungen deiner Meetings, auf dem Handy.","parcella-facile":"Angebote und Proforma-Rechnungen für Freiberufler (Mac und Windows)."}),
+   apps={"preventivi-facili":"Angebote als PDF für Handwerker (italienischer Markt).","rapportini-facili":"Einsatzberichte mit Kundenunterschrift als PDF.","manutenzioni-facili":"Wartungskalender für Heizungsanlagen.","giustafirma":"Konformitätserklärung D.M. 37/08 (Italien).","saltworth":"Wareneinsatz und Menu Engineering für Gastronomie.","padel-match-manager":"Padel-Turniere im Americano- und Mexicano-Modus.","aegis":"Geführtes Atmen, Meditationen und privates Tagebuch.","flipeven":"Break-even und Nettogewinn für Wiederverkäufer.","wynd":"KI-Transkription und Zusammenfassungen deiner Meetings, auf dem Handy.","parcella-facile":"Angebote und Proforma-Rechnungen für Freiberufler (Mac und Windows)."}),
  "pt": dict(title="Kharonte Studio — Apps independentes para iOS e Android", desc="Dez apps nativos para trabalho, esporte e bem-estar, feitos por um desenvolvedor independente: custo de pratos, torneios de padel, transcrição com IA e mais. Seus dados ficam no aparelho.",
    h1a="Dez apps.", h1b="Um só criador.", sub="Eu projeto, desenvolvo e publico apps nativos para iOS e Android: custo de pratos, torneios de padel, transcrição de reuniões, respiração guiada e ferramentas para profissionais. O conteúdo fica no seu aparelho.",
    sec_t="Os apps", sec_p="As páginas disponíveis em português estão marcadas. As demais abrem em inglês.", fr="Página em português", en="Página em inglês", it_only="Pensado para o mercado italiano",
    cta="Fale comigo", cta_t="Tem um projeto ou uma ideia de app?",
    about="A Kharonte Studio é um estúdio independente de uma só pessoa. Os apps funcionam primeiro offline, sem conta e sem assinatura escondida. Sobre estatísticas de uso e relatórios de erro, veja a política de privacidade de cada app.",
-   apps={"preventivi-facili":"Orçamentos em PDF para profissionais (mercado italiano).","rapportini-facili":"Relatórios de serviço com assinatura do cliente em PDF.","manutenzioni-facili":"Agenda de manutenção de instalações de aquecimento.","giustafirma":"Declaração de conformidade D.M. 37/08 (Itália).","foodlio":"Custo dos pratos e engenharia de cardápio.","padel-match-manager":"Torneios de padel Americano e Mexicano.","aegis":"Respiração guiada, meditações e diário privado.","flipeven":"Ponto de equilíbrio e lucro líquido para revenda.","wynd":"Transcrição e resumos com IA das suas reuniões, no celular.","parcella-facile":"Orçamentos e faturas proforma para autônomos (Mac e Windows)."}),
+   apps={"preventivi-facili":"Orçamentos em PDF para profissionais (mercado italiano).","rapportini-facili":"Relatórios de serviço com assinatura do cliente em PDF.","manutenzioni-facili":"Agenda de manutenção de instalações de aquecimento.","giustafirma":"Declaração de conformidade D.M. 37/08 (Itália).","saltworth":"Custo dos pratos e engenharia de cardápio.","padel-match-manager":"Torneios de padel Americano e Mexicano.","aegis":"Respiração guiada, meditações e diário privado.","flipeven":"Ponto de equilíbrio e lucro líquido para revenda.","wynd":"Transcrição e resumos com IA das suas reuniões, no celular.","parcella-facile":"Orçamentos e faturas proforma para autônomos (Mac e Windows)."}),
 }

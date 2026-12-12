@@ -9,7 +9,7 @@ from v2_sections import ROOT, SHOTS, STORES, balanced, facts, wrap, gallery, rel
 
 FEAT = re.compile(r'<section class="section-wrapper" id="(?:funzionalita|features|funciones|bento-features)">')
 PLANS = re.compile(r'<section class="(?:container|section-wrapper)" id="(?:piani|plans|planes|prezzi)">')
-SLUGS = ["preventivi-facili", "rapportini-facili", "manutenzioni-facili", "giustafirma", "parcella-facile", "foodlio", "padel-match-manager", "aegis", "flipeven"]
+SLUGS = ["preventivi-facili", "rapportini-facili", "manutenzioni-facili", "giustafirma", "parcella-facile", "saltworth", "padel-match-manager", "aegis", "flipeven"]
 
 
 def set_screenshots(s, slug, lang):

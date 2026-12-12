@@ -16,7 +16,7 @@ SRC = (ROOT / "index.html").read_text()
 TR = [
  # ---- head ----
  ('<title>Kharonte Studio — App native iOS e Android indipendenti</title>', '<title>Kharonte Studio — Independent native iOS &amp; Android apps</title>', '<title>Kharonte Studio — Apps nativas independientes iOS y Android</title>'),
- ('Dieci app: Preventivi, Rapportini, Manutenzioni, Giustafirma, Foodlio, Padel, Aegis, FlipEven, Wynd (iOS e Android; Wynd solo iOS) e Parcella Facile (Mac e Windows). Kharonte Studio.', 'Ten apps: Preventivi, Work Orders, Maintenance, Giustafirma, Foodlio, Padel, Aegis, FlipEven, Wynd (iOS, Android; Wynd iOS only) & Parcella Facile (Mac, Windows). Kharonte Studio.', 'Diez apps: Preventivi, Partes de Trabajo, Mantenimiento, Giustafirma, Foodlio, Padel, Aegis, FlipEven, Wynd (iOS, Android; Wynd solo iOS) y Parcella Facile (Mac, Windows).'),
+ ('Dieci app: Preventivi, Rapportini, Manutenzioni, Giustafirma, Saltworth, Padel, Aegis, FlipEven, Wynd (iOS e Android; Wynd solo iOS) e Parcella Facile (Mac e Windows). Kharonte Studio.', 'Ten apps: Preventivi, Work Orders, Maintenance, Giustafirma, Saltworth, Padel, Aegis, FlipEven, Wynd (iOS, Android; Wynd iOS only) & Parcella Facile (Mac, Windows). Kharonte Studio.', 'Diez apps: Preventivi, Partes de Trabajo, Mantenimiento, Giustafirma, Saltworth, Padel, Aegis, FlipEven, Wynd (iOS, Android; Wynd solo iOS) y Parcella Facile (Mac, Windows).'),
  ('content="Kharonte Studio — App native iOS e Android indipendenti"', 'content="Kharonte Studio — Independent native iOS &amp; Android apps"', 'content="Kharonte Studio — Apps nativas independientes iOS y Android"'),
  ('App native per lavoro, sport e benessere create da @kharonteAppDev per iOS e Android.', 'Native apps for productivity, sports, and daily mindfulness by @kharonteAppDev.', 'Apps nativas para productividad, deporte y bienestar creadas por @kharonteAppDev para iOS y Android.'),
  ('"description": "Kharonte Studio crea app native indipendenti, veloci e senza abbonamenti nascosti per lavoro, sport e benessere."',
@@ -76,7 +76,7 @@ TR = [
  ('Scopri Rapportini Facili →', 'Discover Rapportini Facili →', 'Descubre Rapportini Facili →'),
  ('Scopri Giustafirma →', 'Discover Giustafirma →', 'Descubre Giustafirma →'),
  ('Scopri Manutenzioni Facili →', 'Discover Manutenzioni Facili →', 'Descubre Manutenzioni Facili →'),
- ('Scheda completa di Foodlio →', 'Full details of Foodlio →', 'Ficha completa de Foodlio →'),
+ ('Scheda completa di Saltworth →', 'Full details of Saltworth →', 'Ficha completa de Saltworth →'),
  ('Scheda completa di Padel Match Manager →', 'Full details of Padel Match Manager →', 'Ficha completa de Padel Match Manager →'),
  ('Scheda completa di Aegis →', 'Full details of Aegis →', 'Ficha completa de Aegis →'),
  ('Scheda completa di FlipEven →', 'Full details of FlipEven →', 'Ficha completa de FlipEven →'),
@@ -128,7 +128,7 @@ TR = [
  ('aria-label="Precedente"', 'aria-label="Previous"', 'aria-label="Anterior"'),
  ('aria-label="Successiva"', 'aria-label="Next"', 'aria-label="Siguiente"'),
  ('alt="Preventivi Facili: dettaglio di un preventivo con voci e totali"', 'alt="Preventivi Facili: quote detail with items and totals"', 'alt="Preventivi Facili: importe aceptado y presupuestos recientes"'),
- ('alt="Foodlio: food cost e margini"', 'alt="Foodlio: food cost and margins"', 'alt="Foodlio: food cost y márgenes"'),
+ ('alt="Saltworth: food cost e margini"', 'alt="Saltworth: food cost and margins"', 'alt="Saltworth: food cost y márgenes"'),
  ('alt="Padel Match Manager: torneo in corso"', 'alt="Padel Match Manager: tournament in progress"', 'alt="Padel Match Manager: torneo en curso"'),
  ('alt="Aegis: respirazione guidata"', 'alt="Aegis: guided breathing"', 'alt="Aegis: respiración guiada"'),
  ('alt="Rapportini Facili: ore lavorate e rapportini da firmare"', 'alt="Work Orders: hours worked and reports to sign"', 'alt="Partes de Trabajo: horas trabajadas y partes por firmar"'),
@@ -180,12 +180,12 @@ TR = [
  ('App native, offline, con i calcoli sul telefono. I tuoi contenuti restano sul dispositivo.', 'Native apps, offline, with the calculations on your phone. Your content stays on your device.', 'Apps nativas, offline, con los cálculos en el móvil. Tus contenidos se quedan en el dispositivo.'),
  ('<strong>Store</strong>', '<strong>Store</strong>', '<strong>Tiendas</strong>'),
  ('Build, test, revisione, scheda, screenshot, assistenza. Rispondo io, direttamente.', 'Build, testing, review, listing, screenshots, support. I reply directly.', 'Compilación, pruebas, revisión, ficha, capturas, soporte. Respondo yo, directamente.'),
- ('alt="Foodlio: schermata principale"', 'alt="Foodlio: main screen"', 'alt="Foodlio: pantalla principal"'),
+ ('alt="Saltworth: schermata principale"', 'alt="Saltworth: main screen"', 'alt="Saltworth: pantalla principal"'),
  ('<em>Un solo dato in primo piano</em>', '<em>One number up front</em>', '<em>Un solo dato en primer plano</em>'),
  ('<em>Etichette piccole, numeri grandi</em>', '<em>Small labels, big numbers</em>', '<em>Etiquetas pequeñas, números grandes</em>'),
  ('<em>Azioni in basso, a portata di pollice</em>', '<em>Actions at the bottom, within thumb reach</em>', '<em>Acciones abajo, al alcance del pulgar</em>'),
  ('<em>Colore = stato: verde bene, rosso attenzione</em>', '<em>Color = status: green good, red warning</em>', '<em>Color = estado: verde bien, rojo atención</em>'),
- ('La logica della demo di Foodlio, semplificata', 'Foodlio demo logic, simplified', 'La lógica de la demo de Foodlio, simplificada'),
+ ('La logica della demo di Saltworth, semplificata', 'Saltworth demo logic, simplified', 'La lógica de la demo de Saltworth, simplificada'),
  ('aria-label="Codice di esempio"', 'aria-label="Example code"', 'aria-label="Código de ejemplo"'),
  ('''<span class="c">// Il calcolo che hai appena visto</span>
 <span class="k">double</span> <span class="f">margine</span>(<span class="k">double</span> costo, <span class="k">double</span> prezzo) {
@@ -224,7 +224,7 @@ TR = [
  ('<span>Revisione store</span>', '<span>Store review</span>', '<span>Revisión de tienda</span>'),
  ('<span>Pubblicata</span>', '<span>Published</span>', '<span>Publicada</span>'),
  ('<span>Food cost, margini e menu engineering</span>', '<span>Food cost, margins and menu engineering</span>', '<span>Food cost, márgenes e ingeniería de menú</span>'),
- ('class="get" href="./foodlio/">Scheda</a>', 'class="get" href="./foodlio/">Details</a>', 'class="get" href="./foodlio/">Ficha</a>'),
+ ('class="get" href="./saltworth/">Scheda</a>', 'class="get" href="./saltworth/">Details</a>', 'class="get" href="./saltworth/">Ficha</a>'),
  # ---- FAQ e social ----
  ('Domande <em>frequenti.</em>', 'Frequently asked <em>questions.</em>', 'Preguntas <em>frecuentes.</em>'),
  ('Le risposte brevi a quello che mi chiedono più spesso.', 'Short answers to what people ask me most.', 'Respuestas breves a lo que más me preguntan.'),
@@ -232,7 +232,7 @@ TR = [
  ("Chi c'è dietro Kharonte Studio?", 'Who is behind Kharonte Studio?', '¿Quién está detrás de Kharonte Studio?'),
  ("Kharonte Studio è uno studio indipendente di una sola persona (@kharonteAppDev): progetto, sviluppo e pubblico ogni app, dall'interfaccia agli store.", 'Kharonte Studio is an independent one-person studio (@kharonteAppDev): I design, build and publish every app, from the interface to the stores.', 'Kharonte Studio es un estudio independiente de una sola persona (@kharonteAppDev): diseño, desarrollo y publico cada app, desde la interfaz hasta las tiendas.'),
  ('Su quali piattaforme sono disponibili le app?', 'Which platforms are the apps available on?', '¿En qué plataformas están disponibles las apps?'),
- ('Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis e FlipEven sono su App Store e Google Play. Parcella Facile è per Mac e Windows. Wynd è su App Store (Android non ancora pubblico).', 'Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play. Parcella Facile is for Mac and Windows. Wynd is on the App Store (Android not public yet).', 'Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis y FlipEven están en App Store y Google Play. Parcella Facile es para Mac y Windows. Wynd está en la App Store (Android aún no es público).'),
+ ('Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Saltworth, Padel Match Manager, Aegis e FlipEven sono su App Store e Google Play. Parcella Facile è per Mac e Windows. Wynd è su App Store (Android non ancora pubblico).', 'Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Saltworth, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play. Parcella Facile is for Mac and Windows. Wynd is on the App Store (Android not public yet).', 'Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Saltworth, Padel Match Manager, Aegis y FlipEven están en App Store y Google Play. Parcella Facile es para Mac y Windows. Wynd está en la App Store (Android aún no es público).'),
  ('Le app funzionano offline e rispettano la privacy?', 'Do the apps work offline and respect privacy?', '¿Las apps funcionan sin conexión y respetan la privacidad?'),
  ("Sono progettate per tenere i tuoi contenuti sul dispositivo e funzionare anche offline: Preventivi Facili salva preventivi e clienti solo sul telefono, Padel Match Manager gestisce i tornei offline e Aegis non ha pubblicità. Alcune app raccolgono eventi d'uso e diagnostica pseudonimi e limitati (per esempio sugli acquisti o sui crash): i dettagli sono nell'informativa privacy di ciascuna app. Questo sito non usa cookie né profilazione: misura le visite in forma aggregata con Umami, un servizio senza cookie.", "They are designed to keep your content on your device and to work offline too: Preventivi Facili stores quotes and clients only on the phone, Padel Match Manager runs tournaments offline, and Aegis has no ads. Some apps collect limited, pseudonymous usage events and diagnostics (for example about purchases or crashes): details are in each app's privacy policy. This site uses no cookies and no profiling: it measures visits in aggregate with Umami, a cookie-free service.", "Están pensadas para mantener tus contenidos en el dispositivo y funcionar también sin conexión: Preventivi Facili guarda presupuestos y clientes solo en el móvil, Padel Match Manager gestiona los torneos sin conexión y Aegis no tiene publicidad. Algunas apps recogen eventos de uso y diagnósticos pseudónimos y limitados (por ejemplo sobre compras o fallos): los detalles están en la política de privacidad de cada app. Este sitio no usa cookies ni elaboración de perfiles: mide las visitas de forma agregada con Umami, un servicio sin cookies."),
  ('Le app sono gratuite?', 'Are the apps free?', '¿Las apps son gratuitas?'),
@@ -282,7 +282,7 @@ LANGS = {
     'es': dict(idx=2, htmllang='es', locale='es_ES', canon='https://kharonte.dev/es/', screens='es', ct='kharo23_hub_es', hl='es'),
 }
 
-PRODUCTS = ['preventivi-facili', 'rapportini-facili', 'manutenzioni-facili', 'giustafirma', 'parcella-facile', 'foodlio', 'padel-match-manager', 'aegis', 'flipeven']
+PRODUCTS = ['preventivi-facili', 'rapportini-facili', 'manutenzioni-facili', 'giustafirma', 'parcella-facile', 'saltworth', 'padel-match-manager', 'aegis', 'flipeven']
 
 
 def fix_webpage(s, lang, cfg):

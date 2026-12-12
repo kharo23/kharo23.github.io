@@ -55,8 +55,8 @@ Contact: kharonte.appdev@gmail.com
 - Data: works offline and without an account.
 - Pricing model: free to download; an unlock is offered as an in-app purchase (see the store listing).
 
-### Foodlio (food cost and menu engineering)
-- Page: https://kharonte.dev/foodlio/ (EN: /foodlio/en/, ES: /foodlio/es/)
+### Saltworth (food cost and menu engineering)
+- Page: https://kharonte.dev/saltworth/ (EN: /saltworth/en/, ES: /saltworth/es/)
 - Purpose: calculate the food cost of every recipe and protect margins in restaurants, pizzerias, bars, catering and bakeries.
 - Features: always-updated ingredient prices that propagate to all linked recipes; cost per portion, food cost percentage and unit margin; menu engineering classification (Stars, Plowhorses, Puzzles, Dogs); target-price suggestions from a desired food cost; PDF reports; inventory valuation.
 - Important caveat stated by the app: margin is the difference between price and ingredient cost and does not include staff, rent, energy, taxes or other business costs.
@@ -104,7 +104,7 @@ The studio publishes its own apps and welcomes enquiries about the apps and abou
 ## Frequently asked questions
 
 - Who is behind Kharonte Studio? An independent one-person studio (@kharonteAppDev): one person designs, develops and publishes every app.
-- Which platforms? Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play; Wynd is on the App Store only (Android not public yet); Parcella Facile is a Mac and Windows app.
+- Which platforms? Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Saltworth, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play; Wynd is on the App Store only (Android not public yet); Parcella Facile is a Mac and Windows app.
 - Do the apps work offline and respect privacy? They are designed to keep content on the device and work offline. Some apps collect limited, pseudonymous usage events and diagnostics (for example about purchases or crashes): see each app's privacy policy. The website uses no cookies or trackers.
 - Are they free? Published apps can be downloaded for free; paid options differ per app (see the pricing model above and the store listings).
 - Do you take collaboration requests? Enquiries are welcome and evaluated case by case, see "Projects, collaborations and trade pages".
@@ -119,7 +119,7 @@ The studio publishes its own apps and welcomes enquiries about the apps and abou
 ## Pages by trade
 
 - Electricians: https://kharonte.dev/preventivi-facili/elettricisti/en/ — Preventivi Facili for quotes on electrical jobs (illustrative example amounts, not a price list).
-- Pizzerias: https://kharonte.dev/foodlio/pizzerie/en/ — how to compute pizza food cost (food cost = ingredient cost per portion / price before VAT) with a worked example; margin is not profit.
+- Pizzerias: https://kharonte.dev/saltworth/pizzerie/en/ — how to compute pizza food cost (food cost = ingredient cost per portion / price before VAT) with a worked example; margin is not profit.
 - Padel clubs: https://kharonte.dev/padel-match-manager/circoli/en/ — how Americano and Mexicano formats work and how the app organizes them.
 
 ## Guides and technical writing

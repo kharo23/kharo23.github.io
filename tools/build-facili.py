@@ -17,7 +17,7 @@ E = html.escape
 OTHERS = [  # (slug, nome) per il footer "Le nostre app"
     ("preventivi-facili", "Preventivi Facili"), ("rapportini-facili", "Rapportini Facili"),
     ("manutenzioni-facili", "Manutenzioni Facili"), ("giustafirma", "Giustafirma"), ("parcella-facile", "Parcella Facile"),
-    ("foodlio", "Foodlio"), ("padel-match-manager", "Padel Match Manager"),
+    ("saltworth", "Saltworth"), ("padel-match-manager", "Padel Match Manager"),
     ("aegis", "Aegis"), ("flipeven", "FlipEven"),
 ]
 

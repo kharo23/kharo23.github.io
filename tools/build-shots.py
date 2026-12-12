@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = {
  'preventivi-facili': 'preventivi-facili/fastlane/ios_screenshots', 'rapportini-facili': 'rapportini-facili/fastlane/ios_screenshots',
  'manutenzioni-facili': 'manutenzioni-facili/fastlane/ios_screenshots', 'giustafirma': 'dico-facile/fastlane/ios_screenshots',
- 'foodlio': 'food-cost-pro/ios/fastlane/screenshots', 'padel-match-manager': 'padel-match-manager/ios/fastlane/screenshots',
+ 'saltworth': 'food-cost-pro/ios/fastlane/screenshots', 'padel-match-manager': 'padel-match-manager/ios/fastlane/screenshots',
  'aegis': 'mindfulness/ios/fastlane/screenshots', 'flipeven': 'flipeven/ios/fastlane/screenshots',
 }
 LOC = {'it': ['it'], 'en': ['en-US', 'en-GB'], 'es': ['es-ES', 'en-US']}

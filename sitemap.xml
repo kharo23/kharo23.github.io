@@ -229,43 +229,43 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Foodlio -->
+  <!-- Saltworth -->
   <url>
-    <loc>https://kharonte.dev/foodlio/</loc>
+    <loc>https://kharonte.dev/saltworth/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/saltworth/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/saltworth/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/saltworth/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/en/</loc>
+    <loc>https://kharonte.dev/saltworth/en/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/saltworth/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/saltworth/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/saltworth/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/es/</loc>
+    <loc>https://kharonte.dev/saltworth/es/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/saltworth/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/saltworth/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/saltworth/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -557,32 +557,32 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/pizzerie/</loc>
+    <loc>https://kharonte.dev/saltworth/pizzerie/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/pizzerie/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/pizzerie/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/pizzerie/es/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/pizzerie/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/pizzerie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/pizzerie/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/pizzerie/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/pizzerie/" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/pizzerie/en/</loc>
+    <loc>https://kharonte.dev/saltworth/pizzerie/en/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/pizzerie/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/pizzerie/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/pizzerie/es/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/pizzerie/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/pizzerie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/pizzerie/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/pizzerie/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/pizzerie/" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/pizzerie/es/</loc>
+    <loc>https://kharonte.dev/saltworth/pizzerie/es/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/pizzerie/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/pizzerie/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/pizzerie/es/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/pizzerie/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/pizzerie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/pizzerie/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/pizzerie/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/pizzerie/" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1209,41 +1209,41 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/fr/</loc>
+    <loc>https://kharonte.dev/saltworth/fr/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/saltworth/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/saltworth/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/saltworth/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/" />
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/de/</loc>
+    <loc>https://kharonte.dev/saltworth/de/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/saltworth/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/saltworth/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/saltworth/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/" />
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kharonte.dev/foodlio/pt/</loc>
+    <loc>https://kharonte.dev/saltworth/pt/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/saltworth/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/saltworth/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/saltworth/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/" />
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

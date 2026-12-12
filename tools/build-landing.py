@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Genera le pagine Servizi (servizi.html, en/services.html, es/servicios.html) e le pagine per mestiere
-(preventivi-facili/elettricisti, foodlio/pizzerie, padel-match-manager/circoli, ciascuna in it/en/es).
+(preventivi-facili/elettricisti, saltworth/pizzerie, padel-match-manager/circoli, ciascuna in it/en/es).
 Contenuti in tools/landing_data.py.  Uso:  python3 tools/build-landing.py"""
 import re, sys, json, html, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))

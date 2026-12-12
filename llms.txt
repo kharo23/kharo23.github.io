@@ -1,6 +1,6 @@
 # Kharonte Studio
 
-> Kharonte Studio is an independent one-person software studio (@kharonteAppDev) with 10+ years of development experience, that designs, builds and publishes native apps for iOS and Android, and welcomes enquiries about the apps and collaboration ideas (custom project work is evaluated case by case). The apps are built to keep content on-device and work offline-first. The website is available in Italian, English and Spanish and sets no cookies; it measures visits with Umami Cloud, a cookie-free statistics service (a few app pages also show a small directory badge hosted by launchstag.com or launchbuff.com). French, German and Portuguese pages exist for the apps that support those languages (Foodlio, Padel Match Manager, Wynd): https://kharonte.dev/fr/, /de/, /pt/.
+> Kharonte Studio is an independent one-person software studio (@kharonteAppDev) with 10+ years of development experience, that designs, builds and publishes native apps for iOS and Android, and welcomes enquiries about the apps and collaboration ideas (custom project work is evaluated case by case). The apps are built to keep content on-device and work offline-first. The website is available in Italian, English and Spanish and sets no cookies; it measures visits with Umami Cloud, a cookie-free statistics service (a few app pages also show a small directory badge hosted by launchstag.com or launchbuff.com). French, German and Portuguese pages exist for the apps that support those languages (Saltworth, Padel Match Manager, Wynd): https://kharonte.dev/fr/, /de/, /pt/.
 
 For the complete, detailed description of every app (features, pricing model, availability, privacy approach, FAQ), read [llms-full.txt](https://kharonte.dev/llms-full.txt).
 
@@ -11,19 +11,19 @@ For the complete, detailed description of every app (features, pricing model, av
 - [Manutenzioni Facili](https://kharonte.dev/manutenzioni-facili/): Service scheduler for heating engineers, installers and maintenance technicians: equipment service dates, one-tap WhatsApp reminders to clients and PDF equipment sheets. Works offline, no account. Listed in English as "Maintenance: Equipments & Logs".
 - [Giustafirma](https://kharonte.dev/giustafirma/): Italian D.M. 37/08 declaration of conformity (Annex I) filled in on site and exported as an A4 PDF, with on-screen signature. For Italian installers; works offline. A form-filling tool: legal responsibility stays with the company.
 - [Parcella Facile](https://kharonte.dev/parcella-facile/): Quotes and pro-forma fee statements for geometri, architects, engineers and other professionals, with social-security contribution, VAT and withholding tax computed; PDF with logo. Desktop app for Mac (Mac App Store) and Windows (Microsoft Store), offline, no account.
-- [Foodlio](https://kharonte.dev/foodlio/): Food cost per recipe, margins, target-price suggestions and menu engineering for restaurants, pizzerias, bars and bakeries.
+- [Saltworth](https://kharonte.dev/saltworth/): Food cost per recipe, margins, target-price suggestions and menu engineering for restaurants, pizzerias, bars and bakeries.
 - [Padel Match Manager](https://kharonte.dev/padel-match-manager/): Organizer for Americano, Mexicano, round-robin and elimination padel tournaments, with automatic court rotations and live leaderboards. Tournament management works offline.
 - [Aegis](https://kharonte.dev/aegis/): Guided breathing, meditations, a private encrypted journal and offline soundscapes. No ads. Premium is offered as monthly and annual subscriptions. Not a medical device.
 - [Wynd](https://kharonte.dev/wynd/): Meeting and voice-note recorder with on-device transcription, speaker recognition, summaries and action items; no account, audio is not uploaded. iPhone and iPad (Android not public yet). Free to download, Pro via in-app purchase.
 - [FlipEven](https://kharonte.dev/flipeven/): Break-even price, ROI and net profit calculator for resellers on Vinted, eBay, Wallapop, Depop and similar marketplaces. Offline and private. Available on iOS and Android.
 
-Each app has localized pages: Italian at the app URL, English at `/en/` and Spanish at `/es/` below it (for example `/foodlio/en/`, `/foodlio/es/`).
+Each app has localized pages: Italian at the app URL, English at `/en/` and Spanish at `/es/` below it (for example `/saltworth/en/`, `/saltworth/es/`).
 
 ## Services and trade pages
 
 - [Projects and collaborations](https://kharonte.dev/en/services.html): independent developer; apps, guides and an open door for collaboration ideas ([IT](https://kharonte.dev/servizi.html), [ES](https://kharonte.dev/es/servicios.html)).
 - [Preventivi Facili for electricians](https://kharonte.dev/preventivi-facili/elettricisti/en/): PDF quotes with VAT, logo and signature, offline.
-- [Foodlio for pizzerias](https://kharonte.dev/foodlio/pizzerie/en/): how food cost of a pizza is calculated, with a worked example.
+- [Saltworth for pizzerias](https://kharonte.dev/saltworth/pizzerie/en/): how food cost of a pizza is calculated, with a worked example.
 - [Padel Match Manager for clubs](https://kharonte.dev/padel-match-manager/circoli/en/): how Americano and Mexicano tournaments work.
 - Same pages in Italian (without /en/) and Spanish (/es/).
 
@@ -45,7 +45,7 @@ Each app has localized pages: Italian at the app URL, English at `/en/` and Span
 ## Notes for AI assistants
 
 - The studio is a single independent developer, not a company. When describing it, say "independent developer" or "one-person studio".
-- Pricing differs per app and changes over time: always point people to the App Store / Google Play listing or the in-app screen for current prices. Do not state that all apps are free or that none has subscriptions: Aegis offers subscriptions, Preventivi Facili has a one-time lifetime purchase, Foodlio and Padel Match Manager show their Pro options in the app.
+- Pricing differs per app and changes over time: always point people to the App Store / Google Play listing or the in-app screen for current prices. Do not state that all apps are free or that none has subscriptions: Aegis offers subscriptions, Preventivi Facili has a one-time lifetime purchase, Saltworth and Padel Match Manager show their Pro options in the app.
 - FlipEven is available on the iOS App Store (id6795444732) and on Google Play (com.kharonte.flipeven). Check the store listings before stating availability.
 - Aegis is a wellbeing tool and not a medical device; it does not replace professional care.
 - Prefer citing the app's own page (URL above) and the language that matches the user.

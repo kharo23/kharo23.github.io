@@ -21,14 +21,14 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 3. **Immagini social**, se cambiano titoli o screenshot: server locale + `python3 tools/render-og.py` (home) e `python3 tools/render-og-apps.py` (pagine app).
 4. **Nuove pagine**: aggiungerle a `sitemap.xml` (con hreflang it/en/es/x-default e `lastmod` aggiornato), a `llms.txt` / `llms-full.txt` e collegarle da almeno una pagina esistente. Ogni pagina indicizzabile deve avere: title ≤ 60 car., description ≤ 160, un solo H1, canonical, hreflang reciproci, Open Graph + Twitter `summary_large_image`, JSON-LD valido, `<main>` e skip-link.
 5. **Aggiornare le date**: `lastmod` nel sitemap per le pagine toccate; "Last updated" in `llms-full.txt`.
-6. **Contenuti sensibili da riallineare** se cambia la realtà: piattaforme: tutte le app mobili in produzione (Preventivi, Rapportini, Manutenzioni, Giustafirma, Foodlio, Padel, Aegis, FlipEven) sono su App Store e Google Play; Parcella Facile è solo desktop (Mac App Store e Microsoft Store). Una app nuova va aggiunta con `tools/build-facili.py` o equivalente solo quando è pubblicata sugli store, modello di prezzo delle app (Aegis ha abbonamenti), FAQ della home, `llms*.txt`.
+6. **Contenuti sensibili da riallineare** se cambia la realtà: piattaforme: tutte le app mobili in produzione (Preventivi, Rapportini, Manutenzioni, Giustafirma, Saltworth, Padel, Aegis, FlipEven) sono su App Store e Google Play; Parcella Facile è solo desktop (Mac App Store e Microsoft Store). Una app nuova va aggiunta con `tools/build-facili.py` o equivalente solo quando è pubblicata sugli store, modello di prezzo delle app (Aegis ha abbonamenti), FAQ della home, `llms*.txt`.
 
 ## Verifica (locale: `python3 -m http.server 8765`)
 - Nessun errore in console e **nessun scroll orizzontale a 390 px** su ogni pagina toccata, nelle tre lingue.
 - Accessibilità: zero violazioni axe-core (WCAG 2.1 AA) sulle pagine toccate.
 - Link interni non rotti, ID non duplicati, JSON-LD parsabile.
-- Home: nessuna richiesta a terzi tranne lo script Umami (font in `assets/fonts`). I badge Launchstag/LaunchBuff stanno nel footer di Padel Match Manager (IT/EN/ES, entrambi), Preventivi Facili (IT/EN/ES, solo Launchstag → https://launchstag.com/p/preventivi-facili), Foodlio e Aegis (IT/EN/ES, solo Launchstag). Richiesti dai siti dove le app sono state presentate: non rimuoverli, non estenderli alla home.
-- Demo della home funzionanti (PDF, Foodlio, Padel, Aegis, FlipEven) in Chromium e WebKit (Firefox se possibile).
+- Home: nessuna richiesta a terzi tranne lo script Umami (font in `assets/fonts`). I badge Launchstag/LaunchBuff stanno nel footer di Padel Match Manager (IT/EN/ES, entrambi), Preventivi Facili (IT/EN/ES, solo Launchstag → https://launchstag.com/p/preventivi-facili), Saltworth e Aegis (IT/EN/ES, solo Launchstag). Richiesti dai siti dove le app sono state presentate: non rimuoverli, non estenderli alla home.
+- Demo della home funzionanti (PDF, Saltworth, Padel, Aegis, FlipEven) in Chromium e WebKit (Firefox se possibile).
 
 ## Pubblicazione
 1. Commit con messaggio chiaro. Prima del push: `git fetch` e unire `origin/main` se è avanti (qualcuno può aver pubblicato modifiche, es. badge o informative privacy): **non sovrascrivere** il lavoro altrui, risolvere i conflitti mantenendo entrambi i contributi.
@@ -45,7 +45,7 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 `robots.txt` (ricerca consentita, addestramento modelli escluso), `sitemap.xml`, `llms.txt`, `llms-full.txt`, chiave IndexNow `*.txt`, `.well-known/security.txt` (rinnovare `Expires` ogni anno).
 
 ## Lingue (it, en, es + fr, de, pt)
-- Lingue base: it/en/es su tutte le pagine. Lingue aggiuntive **fr, de, pt** solo dove l'app esiste davvero in quella lingua (Foodlio fr/de/pt, Padel fr/de, Wynd fr/de) più una home per lingua (`/fr/`, `/de/`, `/pt/`). Le altre app dalle home di queste lingue rimandano alla scheda inglese. Testi in `tools/intl_data.py`.
+- Lingue base: it/en/es su tutte le pagine. Lingue aggiuntive **fr, de, pt** solo dove l'app esiste davvero in quella lingua (Saltworth fr/de/pt, Padel fr/de, Wynd fr/de) più una home per lingua (`/fr/`, `/de/`, `/pt/`). Le altre app dalle home di queste lingue rimandano alla scheda inglese. Testi in `tools/intl_data.py`.
 - Ordine dei generatori dopo una modifica: `build-home.py` → `build-wynd.py` → `build-intl.py` → `build-intl-guides.py` → `add-lang-auto.py` → `add-analytics.py` (poi `update-lastmod.py`, sitemap, IndexNow).
 - `lang-auto.js`: sceglie la lingua dal browser (non dall'IP: nessuna richiesta a terzi), una redirezione per sessione, solo se esiste la versione in quella lingua (link hreflang); il selettore manuale vince e viene ricordato (`localStorage kh-lang`); ignora i crawler; `?nolang` la disattiva. Non reintrodurre redirezioni lato server né geolocalizzazione tramite servizi esterni.
 - Prima di aggiungere una lingua a un'app verificare che l'app la supporti (file di localizzazione).

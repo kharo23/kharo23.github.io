@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lingue aggiuntive del sito (fr, de, pt): genera le pagine app che esistono davvero in quella lingua (Foodlio fr/de/pt, Padel fr/de,
+"""Lingue aggiuntive del sito (fr, de, pt): genera le pagine app che esistono davvero in quella lingua (Saltworth fr/de/pt, Padel fr/de,
 Wynd fr/de) e una home per lingua, poi estende selettori di lingua e hreflang delle pagine it/en/es dello stesso gruppo.
 Idempotente. Uso dalla radice del repo, DOPO build-home.py e build-wynd.py:  python3 tools/build-intl.py
 Testi in tools/intl_data.py. Le app non disponibili in quella lingua rimandano alla scheda inglese."""
@@ -10,10 +10,10 @@ import intl_data as D
 spec = importlib.util.spec_from_file_location("bf", ROOT / "tools" / "build-facili.py"); bf = importlib.util.module_from_spec(spec); spec.loader.exec_module(bf)
 E = html.escape
 BASE = "https://kharonte.dev"
-ALL_APPS = ["preventivi-facili", "rapportini-facili", "manutenzioni-facili", "giustafirma", "foodlio", "padel-match-manager", "aegis", "flipeven", "wynd", "parcella-facile"]
+ALL_APPS = ["preventivi-facili", "rapportini-facili", "manutenzioni-facili", "giustafirma", "saltworth", "padel-match-manager", "aegis", "flipeven", "wynd", "parcella-facile"]
 NAMES = {"preventivi-facili": "Preventivi Facili", "rapportini-facili": "Work Orders (Rapportini Facili)", "manutenzioni-facili": "Maintenance (Manutenzioni Facili)", "giustafirma": "Giustafirma",
-         "foodlio": "Foodlio", "padel-match-manager": "Padel Match Manager", "aegis": "Aegis", "flipeven": "FlipEven", "wynd": "Wynd", "parcella-facile": "Parcella Facile"}
-ICONS = {"preventivi-facili": "preventivi-128.webp", "rapportini-facili": "rapportini-128.webp", "manutenzioni-facili": "manutenzioni-128.webp", "giustafirma": "giustafirma-128.webp", "foodlio": "foodlio-128.webp",
+         "saltworth": "Saltworth", "padel-match-manager": "Padel Match Manager", "aegis": "Aegis", "flipeven": "FlipEven", "wynd": "Wynd", "parcella-facile": "Parcella Facile"}
+ICONS = {"preventivi-facili": "preventivi-128.webp", "rapportini-facili": "rapportini-128.webp", "manutenzioni-facili": "manutenzioni-128.webp", "giustafirma": "giustafirma-128.webp", "saltworth": "saltworth-128.webp",
          "padel-match-manager": "padel-128.webp", "aegis": "aegis-128.webp", "flipeven": "flipeven-128.webp", "wynd": "wynd-128.webp", "parcella-facile": "parcella-128.webp"}
 BASE_LANGS = ["it", "en", "es"]
 HOME_LABEL = {"fr": "Accueil", "de": "Startseite", "pt": "Início"}

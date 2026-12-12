@@ -4,7 +4,7 @@
 
 **Voce**: diretta, concreta, in prima persona. Niente superlativi vuoti. Si prova, non si promette. Ogni claim deve essere verificabile (es. "0 richieste a terzi" è misurato dalla pagina stessa).
 
-**Colori**: inchiostro `#0a0b0d`, osso `#ece6d8`, lampada ambra `#ffb347` (accento unico dello studio). Ogni app mantiene il proprio colore: Preventivi `#3d7eff`, Foodlio `#10b981`, Padel `#ff7a1a`, Aegis `#a78bfa`, FlipEven `#22d3ee`.
+**Colori**: inchiostro `#0a0b0d`, osso `#ece6d8`, lampada ambra `#ffb347` (accento unico dello studio). Ogni app mantiene il proprio colore: Preventivi `#3d7eff`, Saltworth `#10b981`, Padel `#ff7a1a`, Aegis `#a78bfa`, FlipEven `#22d3ee`.
 
 **Tipografia**: Fraunces (titoli, peso 340, corsivo per l'accento), Plus Jakarta Sans (testo), JetBrains Mono (etichette in maiuscolo).
 

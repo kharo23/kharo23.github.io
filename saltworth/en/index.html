@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <title>Saltworth — Food Cost &amp; Menu Engineering for Restaurants</title>
+  <meta name="description" content="Calculate the food cost of every recipe and protect margins for restaurants, pizzerias, bars and bakeries. Menu engineering on iOS and Android.">
+  <link rel="canonical" href="https://kharonte.dev/saltworth/en/">
+  <link rel="alternate" hreflang="it" href="https://kharonte.dev/saltworth/">
+  <link rel="alternate" hreflang="en" href="https://kharonte.dev/saltworth/en/">
+  <link rel="alternate" hreflang="es" href="https://kharonte.dev/saltworth/es/">
+  <link rel="alternate" hreflang="fr" href="https://kharonte.dev/saltworth/fr/">
+  <link rel="alternate" hreflang="de" href="https://kharonte.dev/saltworth/de/">
+  <link rel="alternate" hreflang="pt" href="https://kharonte.dev/saltworth/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://kharonte.dev/saltworth/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saltworth">
+  <meta property="og:title" content="Saltworth — Recipe Costing &amp; Menu Engineering for Restaurants">
+  <meta property="og:description" content="Calculate recipe food costs, track ingredient prices, and engineer a profitable restaurant menu with Saltworth for iOS and Android.">
+  <meta property="og:url" content="https://kharonte.dev/saltworth/en/">
+  <meta property="og:image" content="https://kharonte.dev/assets/og/saltworth-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ingredient costs fluctuate. Are your dishes still profitable?">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Saltworth — Know your dish food cost and margin">
+  <meta name="twitter:description" content="Ingredients, recipes, food cost percentage and live margins for restaurants, bakeries, and chefs.">
+  <meta name="twitter:image" content="https://kharonte.dev/assets/og/saltworth-en.jpg">
+  <meta name="twitter:image:alt" content="Ingredient costs fluctuate. Are your dishes still profitable?">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#06080e">
+  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="../screenshot-en.webp">
+  <link rel="stylesheet" href="../../style.css?v=20260924e">
+  <link rel="stylesheet" href="../../products.css?v=20261201g">
+  <link rel="stylesheet" href="../../site.css?v=1">
+  <script src="../../products.js?v=20260924e" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://kharonte.dev/saltworth/en/#app",
+  "name": "Saltworth",
+  "url": "https://kharonte.dev/saltworth/en/",
+  "description": "Culinary cost calculator app for restaurants, chefs, and bakeries to track recipe food cost and maximize profit margins.",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "inLanguage": "en",
+  "image": "https://kharonte.dev/saltworth/icon.png",
+  "screenshot": [
+    "https://kharonte.dev/saltworth/shots/en/01.webp",
+    "https://kharonte.dev/saltworth/shots/en/02.webp",
+    "https://kharonte.dev/saltworth/shots/en/03.webp",
+    "https://kharonte.dev/saltworth/shots/en/04.webp",
+    "https://kharonte.dev/saltworth/shots/en/05.webp"
+  ],
+  "featureList": [
+    "Always updated ingredients",
+    "Cost per portion",
+    "Menu engineering",
+    "Target price suggestions",
+    "PDF reports",
+    "Inventory valuation"
+  ],
+  "downloadUrl": "https://apps.apple.com/app/id6777711571",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.kharonte.food_cost_pro",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://kharonte.dev/#org",
+    "name": "Kharonte Studio",
+    "url": "https://kharonte.dev/en/",
+    "sameAs": [
+      "https://www.tiktok.com/@kharonteappdev",
+      "https://www.instagram.com/kharonte.appdev/",
+      "https://github.com/kharo23"
+    ]
+  },
+  "publisher": {
+    "@id": "https://kharonte.dev/#org"
+  }
+}
+  </script>
+  <meta name="apple-itunes-app" content="app-id=6777711571">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is Saltworth built for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Restaurants, pizzerias, cafes, catering companies, bakeries, and anyone looking to master their recipe costs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does margin equal net profit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The difference between price and ingredient cost does not include staff wages, rent, energy, taxes, or general overhead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I try Saltworth before upgrading to Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can start for free with your initial recipes and ingredients. Pro options (purchase or subscription) and prices are shown in the store and in the app."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="../../hub-interactions.js?v=20260924e" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://kharonte.dev/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Saltworth",
+      "item": "https://kharonte.dev/saltworth/en/"
+    }
+  ]
+}
+  </script>
+  <script src="../../site.js?v=1" defer></script>
+  <script src="/lang-auto.js"></script>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="2c95929e-861c-4d13-8719-ee7d8b24a6df" data-domains="kharonte.dev" data-do-not-track="true"></script>
+</head>
+<body class="product-page food">
+  <a class="skip-link" href="#main">Skip to content</a>
+  
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <div class="hero-mesh" aria-hidden="true">
+    <div class="hero-mesh-blob b1"></div>
+    <div class="hero-mesh-blob b2"></div>
+    <div class="hero-mesh-blob b3"></div>
+    <div class="hero-mesh-blob b4"></div>
+    <div class="hero-mesh-blob b5"></div>
+    <div class="hero-mesh-blob b6"></div>
+  </div>
+  <div class="hero-spotlight" aria-hidden="true"></div>
+
+  <header class="site-nav">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <a class="brand-wrapper" href="./">
+        <img class="brand-logo-img" src="/assets/app-icons/saltworth-128.webp" alt="" width="36" height="36">
+        <span class="brand-name">Saltworth</span>
+      </a>
+      <ul class="nav-links" id="primary-nav-links">
+        <li><a class="nav-item-link" href="#preview">Preview</a></li>
+        <li><a class="nav-item-link" href="#features">Features</a></li>
+        <li><a class="nav-item-link" href="#faq">FAQ</a></li>
+      <li class="nav-links-lang-item"><div class="lang-switch" aria-label="Language / Lingua / Idioma">
+          <a href="../" class="lang-link">IT</a>
+          <a href="./" class="lang-link active" aria-current="page">EN</a>
+          <a href="../es/" class="lang-link">ES</a>
+          <a href="../fr/" class="lang-link">FR</a>
+          <a href="../de/" class="lang-link">DE</a>
+          <a href="../pt/" class="lang-link">PT</a>
+        </div></li>
+      </ul>
+      <button class="nav-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links" aria-label="Open menu">
+        <span class="nav-menu-toggle-bar"></span>
+        <span class="nav-menu-toggle-bar"></span>
+        <span class="nav-menu-toggle-bar"></span>
+      </button>
+      <div class="nav-right-group">
+        <div class="lang-switch" aria-label="Language / Lingua / Idioma">
+          <a href="../" class="lang-link">IT</a>
+          <a href="./" class="lang-link active" aria-current="page">EN</a>
+          <a href="../es/" class="lang-link">ES</a>
+          <a href="../fr/" class="lang-link">FR</a>
+          <a href="../de/" class="lang-link">DE</a>
+          <a href="../pt/" class="lang-link">PT</a>
+        </div>
+        <a class="hub-link" href="../../en/">All apps ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="download">
+      <div class="container hero-split">
+        <div class="hero-copy">
+        <div class="pill-badge"><span class="pill-dot"></span>FOOD COST &amp; MENU ENGINEERING FOR CHEFS &amp; RESTAURANTS</div>
+        <h1 class="hero-heading">Ingredient costs fluctuate.<br><span class="hero-gradient-text">Are your dishes still profitable?</span></h1>
+        <p class="hero-subtext">Leave messy spreadsheets and guesswork behind. Update one ingredient price, and Saltworth instantly recalculates portion costs, profit margins, and suggested pricing across your entire menu.</p>
+        <div class="store-buttons-container">
+          <a class="apple-store-btn" href="https://apps.apple.com/app/id6777711571?ct=kharo23_site" target="_blank" rel="noopener noreferrer" data-umami-event="store_click" data-umami-event-store="app_store" data-umami-event-app="saltworth">
+          <svg viewBox="0 0 170 170" aria-hidden="true"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.7-3.04-7.6-7.7-11.73-13.97-6.03-9.12-10.74-19.14-14.13-30.04-3.39-10.9-5.09-21.36-5.09-31.39 0-14.54 3.73-26.6 11.19-36.19 7.46-9.58 17.06-14.49 28.8-14.73 4.89 0 10.5 1.25 16.84 3.76 6.34 2.51 10.37 3.82 12.1 3.93 1.83-.11 5.96-1.42 12.39-3.93 6.43-2.51 11.94-3.71 16.53-3.6 12.24.47 22.18 4.7 29.83 12.71-10.88 6.64-16.19 15.75-15.93 27.32.26 9.07 3.66 16.84 10.2 23.3 6.54 6.46 14.35 10.08 23.42 10.87-2.3 6.84-5.14 13.88-8.52 21.11zM119.22 31.84c0-7.39 2.65-14.3 7.94-20.73 5.3-6.43 11.89-10.42 19.78-11.96.22 1.3.33 2.45.33 3.44 0 7.33-2.73 14.39-8.2 21.17-5.46 6.78-12.18 10.71-20.17 11.8-.22-1.08-.34-2.32-.34-3.72z"/></svg>
+
+            <div class="btn-typography">
+              <span class="store-tagline">Download on the</span>
+              <span class="store-name">App Store</span>
+            </div>
+          </a>
+          <a class="google-play-btn" href="https://play.google.com/store/apps/details?id=com.kharonte.food_cost_pro&amp;hl=en&amp;referrer=utm_source%3Dkharo23_site%26utm_medium%3Dlanding%26utm_campaign%3Ddirect" target="_blank" rel="noopener noreferrer" data-umami-event="store_click" data-umami-event-store="google_play" data-umami-event-app="saltworth">
+          <svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#00e5ff" d="M31.2 17.5c-4.4 4.7-7 11.8-7 20.7v435.6c0 8.9 2.6 16 7 20.7l1.1 1.1 244.1-244.1v-5.8L32.3 16.4l-1.1 1.1z"/><path fill="#ff3a44" d="M358.3 361.3l-81.9-81.9v-5.8l81.9-81.9 1.8 1 97 55.1c27.7 15.7 27.7 41.5 0 57.3l-97 55.1-1.8 1.1z"/><path fill="#00e676" d="M360.1 360.2L276.4 276.5 32.3 520.6c9.2 9.7 24.3 10.8 41.2 1.3l286.6-161.7z"/><path fill="#ffd600" d="M360.1 151.8L73.5 30.1C56.6 20.5 41.5 21.6 32.3 31.4l244.1 244.1 83.7-83.7z"/></svg>
+
+            <div class="btn-typography">
+              <span class="store-tagline">Get it on</span>
+              <span class="store-name">Google Play</span>
+            </div>
+          </a>
+        </div>
+    <!-- v2:facts -->
+    <ul class="v2-facts"><li>iOS and Android</li><li>Recipes and margins</li><li>Start for free</li></ul>
+    <!-- /v2:facts -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+        <div class="hero-visual">
+          <img class="hero-screenshot" src="../screenshot-en.webp" alt="Saltworth screenshot: average food cost dashboard with recipes and margins" width="300" height="533" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="preview" aria-label="Interactive preview">
+      <div class="product-demo">
+        <div>
+          <span class="section-label">ONE DISH, CLEAR NUMBERS</span>
+          <h2>Your next menu item</h2>
+          <p>Change values and watch the food cost update in real time.</p>
+          <label for="cost">Ingredient cost per portion (€)</label>
+          <input id="cost" type="number" min="0" step="0.10" value="3.60">
+          <label for="price">Selling price per portion (€)</label>
+          <input id="price" type="number" min="0.01" step="0.50" value="12">
+        </div>
+        <div class="demo-result" aria-live="polite">
+          <span>Food cost</span>
+          <strong id="food-percent">30.0%</strong>
+          <p id="food-margin">Price − ingredients margin: €8.40</p>
+          <small>Simplified example: does not include VAT/taxes, labor, or overhead costs. Does not represent net profit.</small>
+        </div>
+      </div>
+      <noscript><p>Enable JavaScript to use this interactive demo.</p></noscript>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- v2:gallery -->
+    <section class="section-wrapper v2-gallery" id="schermate" aria-label="Inside the app, screen by screen.">
+      <div class="container">
+        <div class="section-title-area">
+          <span class="section-label">REAL SCREENSHOTS</span>
+          <h2 class="section-title">Inside the app, screen by screen.</h2>
+        </div>
+      </div>
+      <div class="v2-shots" role="region" aria-label="Screenshot gallery" tabindex="0">
+        <ul class="v2-shots-track">
+          <li><img src="../shots/en/01.webp" alt="Saltworth: main dashboard with key figures" width="560" height="1214" loading="lazy" decoding="async"></li>
+          <li><img src="../shots/en/02.webp" alt="Saltworth: recipes and food cost" width="560" height="1214" loading="lazy" decoding="async"></li>
+          <li><img src="../shots/en/03.webp" alt="Saltworth: menu engineering" width="560" height="1214" loading="lazy" decoding="async"></li>
+          <li><img src="../shots/en/04.webp" alt="Saltworth: reports and trends" width="560" height="1214" loading="lazy" decoding="async"></li>
+          <li><img src="../shots/en/05.webp" alt="Saltworth: PDF export" width="560" height="1214" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </section>
+    <!-- /v2:gallery -->
+
+    <section class="section-wrapper" id="features">
+      <div class="container">
+        <div class="section-title-area">
+          <span class="section-label">INSIDE SALTWORTH</span>
+          <h2 class="section-title">Kitchen control and recipe margins, right in your pocket.</h2>
+        </div>
+        <div class="bento-grid">
+          <article class="bento-card col-4">
+            <span class="feature-number">01</span>
+            <h3 class="bento-title">Always updated ingredients</h3>
+            <p class="bento-text">Update raw ingredient prices once and see cost changes automatically applied across all linked recipes.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">02</span>
+            <h3 class="bento-title">Cost per portion</h3>
+            <p class="bento-text">Ingredients and quantities turn into clear metrics: recipe cost, food cost percentage, and unit margin.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">03</span>
+            <h3 class="bento-title">Menu engineering</h3>
+            <p class="bento-text">Analyze dish performance by popularity and profitability: Stars, Plowhorses, Puzzles, and Dogs.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">04</span>
+            <h3 class="bento-title">Target price suggestions</h3>
+            <p class="bento-text">Input your target food cost percentage to quickly calculate recommended menu prices.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">05</span>
+            <h3 class="bento-title">PDF reports</h3>
+            <p class="bento-text">Export your numbers from the app to share professional reports with partners and team members.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">06</span>
+            <h3 class="bento-title">Inventory valuation</h3>
+            <p class="bento-text">Keep an eye on the total real-time value of your in-stock ingredients.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- v2:steps -->
+    <section class="section-wrapper v2-steps" id="come-funziona">
+      <div class="container">
+        <div class="section-title-area">
+          <span class="section-label">IN THREE STEPS</span>
+          <h2 class="section-title">How it works.</h2>
+        </div>
+        <div class="bento-grid">
+          <article class="bento-card col-4 v2-step">
+            <span class="feature-number">01</span>
+            <h3 class="bento-title">Add your ingredients</h3>
+            <p class="bento-text">Prices and units: when a price changes, every linked recipe updates.</p>
+          </article>
+          <article class="bento-card col-4 v2-step">
+            <span class="feature-number">02</span>
+            <h3 class="bento-title">Build your recipes</h3>
+            <p class="bento-text">Cost per portion, food cost percentage and unit margin.</p>
+          </article>
+          <article class="bento-card col-4 v2-step">
+            <span class="feature-number">03</span>
+            <h3 class="bento-title">Decide the price</h3>
+            <p class="bento-text">Suggestions from your target food cost and menu engineering to see what to keep.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="container v2-who" id="per-chi">
+      <span class="section-label">WHO IT’S FOR</span>
+      <h2 class="v2-h2">For chefs, restaurateurs, pizzerias and bars who watch food cost.</h2>
+      <ul class="v2-chips"><li>Restaurants and trattorias</li><li>Pizzerias</li><li>Bars and cafés</li><li>Bakeries and pastry shops</li><li>Catering and prep kitchens</li></ul>
+    </section>
+    <section class="container" id="dati-e-privacy">
+      <div class="product-plans v2-privacy">
+        <div>
+          <span class="section-label">DATA & PRIVACY</span>
+          <h2>What stays on your device, and what doesn’t.</h2>
+          <a href="https://kharonte.dev/foodlio-legal/" class="hub-link" target="_blank" rel="noopener noreferrer">Read the privacy policy →</a>
+        </div>
+        <ul class="v2-checks"><li>Recipes, ingredients and reports are saved on your device; we do not sync them to the cloud.</li><li>Third-party services: RevenueCat (purchases), Firebase Crashlytics (technical errors) and Firebase Analytics (limited usage statistics). They do not receive the content you enter.</li></ul>
+      </div>
+    </section>
+    <!-- /v2:steps -->
+
+    <section class="container" id="plans">
+      <div class="product-plans">
+        <div>
+          <span class="section-label">START HERE</span>
+          <h2>Discover Saltworth</h2>
+          <p>Get started with your first recipes and ingredients.</p>
+        </div>
+        <div>
+          <h3>Want to unlock more?</h3>
+          <p>Unlimited recipes and ingredients, menu engineering, and PDF export.</p>
+          <a href="#download" class="hub-link">Explore the app on the stores →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrapper" id="faq">
+      <div class="container">
+        <div class="section-title-area">
+          <span class="section-label">BEFORE YOU START</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-accordion-group">
+          <details class="product-faq">
+            <summary>Who is Saltworth built for?</summary>
+            <p>Restaurants, pizzerias, cafes, catering companies, bakeries, and anyone looking to master their recipe costs.</p>
+          </details>
+          <details class="product-faq">
+            <summary>Does margin equal net profit?</summary>
+            <p>No. The difference between price and ingredient cost does not include staff wages, rent, energy, taxes, or general overhead.</p>
+          </details>
+          <details class="product-faq">
+            <summary>Can I try Saltworth before upgrading to Pro?</summary>
+            <p>Yes, you can start for free with your initial recipes and ingredients. Upgrade options are clearly shown inside the app.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+      <!-- v2:related -->
+    <section class="container v2-guide-wrap" id="guida">
+      <a class="v2-guide" href="../../guide/food-cost/en/">
+        <span class="section-label">PRACTICAL GUIDE</span>
+        <strong>How to calculate food cost (with an example)</strong>
+        <span>How to calculate the food cost of a dish: formula, a pizza example, the price you get from a target food cost, and the difference between margin and profit.</span>
+        <span class="v2-guide-go">Read the guide →</span>
+      </a>
+    </section>
+    <section class="section-wrapper v2-related" id="altre-app">
+      <div class="container">
+        <div class="section-title-area">
+          <span class="section-label">FROM THE SAME STUDIO</span>
+          <h2 class="section-title">Other apps you might need.</h2>
+        </div>
+        <div class="bento-grid">
+          <a class="bento-card col-4 v2-rel" href="../../preventivi-facili/en/">
+            <img src="../../assets/app-icons/preventivi-128.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <h3 class="bento-title">Preventivi Facili</h3>
+            <p class="bento-text">PDF quotes in 30 seconds for tradespeople, from the phone.</p>
+            <span class="v2-rel-open">Discover →</span>
+          </a>
+          <a class="bento-card col-4 v2-rel" href="../../flipeven/en/">
+            <img src="../../assets/app-icons/flipeven-128.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <h3 class="bento-title">FlipEven</h3>
+            <p class="bento-text">Break-even price and net profit for resellers.</p>
+            <span class="v2-rel-open">Discover →</span>
+          </a>
+          <a class="bento-card col-4 v2-rel" href="../../padel-match-manager/en/">
+            <img src="../../assets/app-icons/padel-128.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+            <h3 class="bento-title">Padel Match Manager</h3>
+            <p class="bento-text">Americano and Mexicano padel tournaments, no spreadsheets.</p>
+            <span class="v2-rel-open">Discover →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="container v2-cta-wrap" id="scarica-ora">
+      <div class="v2-cta">
+        <span class="section-label">TRY IT</span>
+        <h2>Download Saltworth and try it today.</h2>
+        <p>Free to download, on iOS and Android.</p>
+        <div class="store-buttons-container">
+          <a class="apple-store-btn" href="https://apps.apple.com/app/id6777711571?ct=kharo23_site" target="_blank" rel="noopener noreferrer" data-umami-event="store_click" data-umami-event-store="app_store" data-umami-event-app="saltworth"><svg viewBox="0 0 170 170" aria-hidden="true"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.7-3.04-7.6-7.7-11.73-13.97-6.03-9.12-10.74-19.14-14.13-30.04-3.39-10.9-5.09-21.36-5.09-31.39 0-14.54 3.73-26.6 11.19-36.19 7.46-9.58 17.06-14.49 28.8-14.73 4.89 0 10.5 1.25 16.84 3.76 6.34 2.51 10.37 3.82 12.1 3.93 1.83-.11 5.96-1.42 12.39-3.93 6.43-2.51 11.94-3.71 16.53-3.6 12.24.47 22.18 4.7 29.83 12.71-10.88 6.64-16.19 15.75-15.93 27.32.26 9.07 3.66 16.84 10.2 23.3 6.54 6.46 14.35 10.08 23.42 10.87-2.3 6.84-5.14 13.88-8.52 21.11zM119.22 31.84c0-7.39 2.65-14.3 7.94-20.73 5.3-6.43 11.89-10.42 19.78-11.96.22 1.3.33 2.45.33 3.44 0 7.33-2.73 14.39-8.2 21.17-5.46 6.78-12.18 10.71-20.17 11.8-.22-1.08-.34-2.32-.34-3.72z"/></svg><div class="btn-typography"><span class="store-tagline">Download on the</span><span class="store-name">App Store</span></div></a>
+          <a class="google-play-btn" href="https://play.google.com/store/apps/details?id=com.kharonte.food_cost_pro&amp;hl=en&amp;referrer=utm_source%3Dkharo23_site%26utm_medium%3Dlanding%26utm_campaign%3Ddirect" target="_blank" rel="noopener noreferrer" data-umami-event="store_click" data-umami-event-store="google_play" data-umami-event-app="saltworth"><svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#00e5ff" d="M31.2 17.5c-4.4 4.7-7 11.8-7 20.7v435.6c0 8.9 2.6 16 7 20.7l1.1 1.1 244.1-244.1v-5.8L32.3 16.4l-1.1 1.1z"/><path fill="#ff3a44" d="M358.3 361.3l-81.9-81.9v-5.8l81.9-81.9 1.8 1 97 55.1c27.7 15.7 27.7 41.5 0 57.3l-97 55.1-1.8 1.1z"/><path fill="#00e676" d="M360.1 360.2L276.4 276.5 32.3 520.6c9.2 9.7 24.3 10.8 41.2 1.3l286.6-161.7z"/><path fill="#ffd600" d="M360.1 151.8L73.5 30.1C56.6 20.5 41.5 21.6 32.3 31.4l244.1 244.1 83.7-83.7z"/></svg><div class="btn-typography"><span class="store-tagline">Get it on</span><span class="store-name">Google Play</span></div></a>
+        </div>
+      </div>
+    </section>
+    <!-- /v2:related -->
+  </main>
+
+  <footer class="global-footer">
+    <div class="container">
+      <div class="footer-columns-grid">
+        <div>
+          <a class="brand-wrapper" href="./">
+            <img src="/assets/app-icons/saltworth-128.webp" class="brand-logo-img" alt="" width="36" height="36">
+            <span class="brand-name">Saltworth</span>
+          </a>
+          <p class="footer-bio-p">An app by Kharonte Studio.</p>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Explore</h3>
+          <ul class="footer-nav-list">
+            <li><a href="#preview">Interactive preview</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#download">Download app</a></li>
+          <li><a href="/saltworth/pizzerie/en/">Saltworth for pizzerias</a></li></ul>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Our apps</h3>
+          <ul class="footer-nav-list">
+            <li><a href="../../preventivi-facili/en/">Preventivi Facili</a></li>
+            <li><a href="../../rapportini-facili/en/">Rapportini Facili</a></li>
+            <li><a href="../../manutenzioni-facili/en/">Manutenzioni Facili</a></li>
+            <li><a href="../../giustafirma/en/">Giustafirma</a></li>
+            <li><a href="../../parcella-facile/en/">Parcella Facile</a></li>
+            <li><a href="./">Saltworth</a></li>
+            <li><a href="../../padel-match-manager/en/">Padel Match Manager</a></li>
+            <li><a href="../../aegis/en/">Aegis</a></li>
+            <li><a href="../../flipeven/en/">FlipEven</a></li>
+            <li><a href="../../en/">All apps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Support</h3>
+          <ul class="footer-nav-list">
+            <li><a href="https://kharonte.dev/foodlio-legal/support">Support</a></li>
+            <li><a href="https://kharonte.dev/foodlio-legal/">Privacy</a></li>
+            <li><a href="mailto:kharonte.appdev@gmail.com">Contact me</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <div>© 2026 Kharonte Studio by <a href="../../en/" style="color:var(--text-main); font-weight:600; text-decoration:none;">@kharonteAppDev</a></div>
+        <div class="footer-social-row">
+          <a href="https://www.tiktok.com/@kharonteappdev" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <span>·</span>
+          <a href="https://www.instagram.com/kharonte.appdev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <span>·</span>
+          <a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://x.com/kharonteAppDev" target="_blank" rel="noopener noreferrer me">X</a>
+          <span>·</span>
+          <a href="https://www.fiverr.com/davide_mib" target="_blank" rel="noopener noreferrer me">Fiverr</a>
+        </div>
+      </div>
+      <div style="text-align: center; margin: 24px 0 12px;">
+        <a href="https://launchstag.com" target="_blank" rel="noopener">
+          <img src="https://launchstag.com/badge-light.svg" alt="Featured on Launchstag" width="198" height="62" />
+        </a>
+      </div>
+      <div class="footer-freelance-note">Have a project or an app idea? Tell me about it. <a href="mailto:kharonte.appdev@gmail.com?subject=Custom%20Project">Get in touch</a>.</div>
+    </div>
+  </footer>
+</body>
+</html>

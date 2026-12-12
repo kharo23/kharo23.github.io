@@ -11,7 +11,7 @@ NAMES = {  # nome breve per le card
     "manutenzioni-facili": ("Manutenzioni Facili", "Maintenance", "Mantenimiento"),
     "giustafirma": ("Giustafirma", "Giustafirma", "Giustafirma"),
     "parcella-facile": ("Parcella Facile", "Parcella Facile", "Parcella Facile"),
-    "foodlio": ("Foodlio", "Foodlio", "Foodlio"),
+    "saltworth": ("Saltworth", "Saltworth", "Saltworth"),
     "padel-match-manager": ("Padel Match Manager", "Padel Match Manager", "Padel Match Manager"),
     "aegis": ("Aegis", "Aegis", "Aegis"),
     "flipeven": ("FlipEven", "FlipEven", "FlipEven"),
@@ -22,7 +22,7 @@ TAGLINE = {  # una riga per le card "dello stesso studio"
     "manutenzioni-facili": ("Scadenzario degli impianti e promemoria WhatsApp ai clienti.", "Equipment service dates and WhatsApp reminders to clients.", "Calendario de revisiones y avisos por WhatsApp a los clientes."),
     "giustafirma": ("Dichiarazione di conformità D.M. 37/08 in PDF, in cantiere.", "Italian D.M. 37/08 declaration of conformity in PDF, on site.", "Declaración de conformidad italiana D.M. 37/08 en PDF, en la obra."),
     "parcella-facile": ("Preventivi e parcelle proforma per professionisti, su Mac e Windows.", "Quotes and pro-forma fees for professionals, on Mac and Windows.", "Presupuestos y minutas proforma para profesionales, en Mac y Windows."),
-    "foodlio": ("Food cost, margini e menu engineering per chi cucina.", "Food cost, margins and menu engineering for kitchens.", "Food cost, márgenes e ingeniería de menú para cocinas."),
+    "saltworth": ("Food cost, margini e menu engineering per chi cucina.", "Food cost, margins and menu engineering for kitchens.", "Food cost, márgenes e ingeniería de menú para cocinas."),
     "padel-match-manager": ("Tornei di padel Americano e Mexicano, senza fogli di calcolo.", "Americano and Mexicano padel tournaments, no spreadsheets.", "Torneos de pádel Americano y Mexicano, sin hojas de cálculo."),
     "aegis": ("Respirazione guidata, meditazioni e diario privato.", "Guided breathing, meditations and a private journal.", "Respiración guiada, meditaciones y diario privado."),
     "flipeven": ("Prezzo di pareggio e guadagno netto per chi rivende.", "Break-even price and net profit for resellers.", "Precio de equilibrio y beneficio neto para quien revende."),
@@ -34,7 +34,7 @@ STORES = {  # App Store, pacchetto Play, Microsoft Store, informativa privacy
     "manutenzioni-facili": dict(ios="6826640893", play="com.kharonte.manutenzionifacili", privacy="https://kharonte.dev/manutenzioni-facili/privacy.html"),
     "giustafirma": dict(ios="6828321891", play="com.kharonte.dicofacile", privacy="https://kharonte.dev/giustafirma/privacy.html"),
     "parcella-facile": dict(ios="6826645517", ms="https://apps.microsoft.com/detail/9nnxm0svls67", privacy="https://kharonte.dev/parcella-facile-legal/privacy.html"),
-    "foodlio": dict(ios="6777711571", play="com.kharonte.food_cost_pro", privacy="https://kharonte.dev/foodlio-legal/"),
+    "saltworth": dict(ios="6777711571", play="com.kharonte.food_cost_pro", privacy="https://kharonte.dev/foodlio-legal/"),
     "padel-match-manager": dict(ios="6775152321", play="it.kharonte.padel_tournament_organizer", privacy="https://kharonte.dev/padel-organizer-legal/privacy.html"),
     "aegis": dict(ios="6791089198", play="com.mindfulspace.mindful_space", privacy="https://kharonte.dev/aegis-legal/privacy.html"),
     "flipeven": dict(ios="6795444732", play="com.kharonte.flipeven", privacy="https://kharonte.dev/flipeven/privacy.html"),
@@ -117,7 +117,7 @@ FACTS = {
     "manutenzioni-facili": _f(("iOS e Android", "Funziona offline", "Nessun account"), ("iOS and Android", "Works offline", "No account"), ("iOS y Android", "Funciona sin conexión", "Sin cuenta")),
     "giustafirma": _f(("iOS e Android", "Funziona offline", "Per installatori italiani"), ("iOS and Android", "Works offline", "For Italian installers"), ("iOS y Android", "Funciona sin conexión", "Para instaladores italianos")),
     "parcella-facile": _f(("Mac e Windows", "Funziona offline", "Nessun account"), ("Mac and Windows", "Works offline", "No account"), ("Mac y Windows", "Funciona sin conexión", "Sin cuenta")),
-    "foodlio": _f(("iOS e Android", "Ricette e margini", "Parti gratis"), ("iOS and Android", "Recipes and margins", "Start for free"), ("iOS y Android", "Recetas y márgenes", "Empieza gratis")),
+    "saltworth": _f(("iOS e Android", "Ricette e margini", "Parti gratis"), ("iOS and Android", "Recipes and margins", "Start for free"), ("iOS y Android", "Recetas y márgenes", "Empieza gratis")),
     "padel-match-manager": _f(("iOS e Android", "Tornei offline", "Nessun account"), ("iOS and Android", "Offline tournaments", "No account"), ("iOS y Android", "Torneos sin conexión", "Sin cuenta")),
     "aegis": _f(("iOS e Android", "Nessuna pubblicità", "Nessun account"), ("iOS and Android", "No ads", "No account"), ("iOS y Android", "Sin publicidad", "Sin cuenta")),
     "flipeven": _f(("iOS e Android", "Offline-first", "Nessun account"), ("iOS and Android", "Offline-first", "No account"), ("iOS y Android", "Offline-first", "Sin cuenta")),
@@ -149,7 +149,7 @@ STEPS = {
         (("Crea il documento", "Preventivo o parcella proforma: cliente, voci, quantità e prezzi."), ("Controlla i totali", "Cassa, IVA, ritenuta d’acconto e bollo facoltativo fino al netto da pagare."), ("Esporta il PDF", "Ordinato, con il tuo logo e le tue condizioni, pronto da inviare.")),
         (("Create the document", "Quote or pro-forma fee statement: client, items, quantities and prices."), ("Check the totals", "Contribution, VAT, withholding tax and optional stamp duty down to the net amount payable."), ("Export the PDF", "Tidy, with your logo and your terms, ready to send.")),
         (("Crea el documento", "Presupuesto o minuta proforma: cliente, conceptos, cantidades y precios."), ("Revisa los totales", "Cotización, IVA, retención y timbre opcional hasta el neto a pagar."), ("Exporta el PDF", "Ordenado, con tu logo y tus condiciones, listo para enviar."))),
-    "foodlio": S(
+    "saltworth": S(
         (("Inserisci gli ingredienti", "Prezzi e unità: se un prezzo cambia, si aggiornano tutte le ricette collegate."), ("Costruisci le ricette", "Costo per porzione, food cost in percentuale e margine unitario."), ("Decidi il prezzo", "Suggerimenti dal food cost desiderato e menu engineering per capire cosa tenere.")),
         (("Add your ingredients", "Prices and units: when a price changes, every linked recipe updates."), ("Build your recipes", "Cost per portion, food cost percentage and unit margin."), ("Decide the price", "Suggestions from your target food cost and menu engineering to see what to keep.")),
         (("Añade tus ingredientes", "Precios y unidades: si un precio cambia, se actualizan todas las recetas vinculadas."), ("Crea tus recetas", "Coste por ración, food cost en porcentaje y margen unitario."), ("Decide el precio", "Sugerencias desde el food cost deseado e ingeniería de menú para saber qué mantener."))),
@@ -190,7 +190,7 @@ WHO = {
     "parcella-facile": W(("Geometri", "Architetti", "Ingegneri", "Periti e consulenti", "Liberi professionisti"),
                          ("Surveyors", "Architects", "Engineers", "Experts and consultants", "Freelancers"),
                          ("Agrimensores", "Arquitectos", "Ingenieros", "Peritos y consultores", "Autónomos")),
-    "foodlio": W(("Ristoranti e trattorie", "Pizzerie", "Bar e caffetterie", "Pasticcerie e panifici", "Catering e laboratori"),
+    "saltworth": W(("Ristoranti e trattorie", "Pizzerie", "Bar e caffetterie", "Pasticcerie e panifici", "Catering e laboratori"),
                  ("Restaurants and trattorias", "Pizzerias", "Bars and cafés", "Bakeries and pastry shops", "Catering and prep kitchens"),
                  ("Restaurantes y tabernas", "Pizzerías", "Bares y cafeterías", "Pastelerías y panaderías", "Catering y obradores")),
     "padel-match-manager": W(("Circoli di padel", "Gruppi di amici", "Organizzatori di tornei", "Istruttori e maestri"),
@@ -208,7 +208,7 @@ WHO = {
 SERVICES = {
     "preventivi-facili": ("RevenueCat", "Sentry", "Firebase Analytics"), "rapportini-facili": ("RevenueCat", "Sentry", "Firebase Analytics"),
     "manutenzioni-facili": ("RevenueCat", "Sentry", "Firebase Analytics"), "giustafirma": ("RevenueCat", "Sentry", "Firebase Analytics"),
-    "padel-match-manager": ("RevenueCat", "Firebase Crashlytics", "Firebase Analytics"), "foodlio": ("RevenueCat", "Firebase Crashlytics", "Firebase Analytics"),
+    "padel-match-manager": ("RevenueCat", "Firebase Crashlytics", "Firebase Analytics"), "saltworth": ("RevenueCat", "Firebase Crashlytics", "Firebase Analytics"),
     "aegis": ("RevenueCat", "Firebase Crashlytics"), "flipeven": ("RevenueCat", "Firebase Analytics"),
 }
 SERVICE_ROLE = {  # servizio -> (it, en, es)
@@ -224,7 +224,7 @@ DATA_POINT = {  # dove stanno i dati (fatti verificati)
     "manutenzioni-facili": ("Clienti e impianti restano sul tuo dispositivo; la rete serve solo per verificare gli acquisti e per la diagnostica.", "Clients and equipment stay on your device; the network is only used to verify purchases and for diagnostics.", "Clientes e instalaciones se quedan en tu dispositivo; la red solo se usa para verificar compras y para diagnóstico."),
     "giustafirma": ("Dichiarazioni e dati dell’impresa restano sul tuo dispositivo.", "Declarations and company data stay on your device.", "Declaraciones y datos de la empresa se quedan en tu dispositivo."),
     "parcella-facile": ("I documenti restano in un file sul tuo computer: nessun account e nessun server.", "Documents stay in a file on your computer: no account and no server.", "Los documentos se quedan en un archivo en tu ordenador: sin cuenta y sin servidor."),
-    "foodlio": ("Ricette, ingredienti e report sono salvati sul tuo dispositivo; non li sincronizziamo nel cloud.", "Recipes, ingredients and reports are saved on your device; we do not sync them to the cloud.", "Recetas, ingredientes e informes se guardan en tu dispositivo; no los sincronizamos en la nube."),
+    "saltworth": ("Ricette, ingredienti e report sono salvati sul tuo dispositivo; non li sincronizziamo nel cloud.", "Recipes, ingredients and reports are saved on your device; we do not sync them to the cloud.", "Recetas, ingredientes e informes se guardan en tu dispositivo; no los sincronizamos en la nube."),
     "padel-match-manager": ("La gestione dei tornei funziona offline e senza account; la rete serve per scaricare l’app, fare acquisti o inviare contenuti.", "Tournament management works offline and without an account; the network is needed to download the app, make purchases or send content.", "La gestión de torneos funciona sin conexión y sin cuenta; la red hace falta para descargar la app, comprar o enviar contenido."),
     "aegis": ("Il diario è cifrato e protetto da PIN; niente pubblicità e nessun account.", "The journal is encrypted and PIN-protected; no ads and no account.", "El diario está cifrado y protegido con PIN; sin publicidad y sin cuenta."),
     "flipeven": ("Inventario, costi e vendite restano sul tuo smartphone: nessun account e nessun cloud.", "Inventory, costs and sales stay on your smartphone: no account and no cloud.", "Inventario, costes y ventas se quedan en tu móvil: sin cuenta y sin nube."),
@@ -236,10 +236,10 @@ RELATED = {
     "manutenzioni-facili": ("preventivi-facili", "rapportini-facili", "giustafirma"),
     "giustafirma": ("preventivi-facili", "rapportini-facili", "manutenzioni-facili"),
     "parcella-facile": ("preventivi-facili", "giustafirma", "rapportini-facili"),
-    "foodlio": ("preventivi-facili", "flipeven", "padel-match-manager"),
-    "padel-match-manager": ("aegis", "flipeven", "foodlio"),
-    "aegis": ("padel-match-manager", "foodlio", "flipeven"),
-    "flipeven": ("foodlio", "padel-match-manager", "preventivi-facili"),
+    "saltworth": ("preventivi-facili", "flipeven", "padel-match-manager"),
+    "padel-match-manager": ("aegis", "flipeven", "saltworth"),
+    "aegis": ("padel-match-manager", "saltworth", "flipeven"),
+    "flipeven": ("saltworth", "padel-match-manager", "preventivi-facili"),
 }
 
 

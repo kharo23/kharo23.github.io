@@ -182,7 +182,7 @@
     draw();
   })();
 
-  /* ---------- demo: Foodlio ---------- */
+  /* ---------- demo: Saltworth ---------- */
   (function () {
     const dishes = [{ n: LX.fo.dishes[0], c: 4.2, p: 16 }, { n: LX.fo.dishes[1], c: 1.4, p: 8.5 }, { n: LX.fo.dishes[2], c: 1.1, p: 6 }, { n: LX.fo.dishes[3], c: 1.3, p: 6.5 }];
     const cost = $('#fo-cost'), price = $('#fo-price'), wrap = $('#fo-dishes');

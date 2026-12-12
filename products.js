@@ -66,7 +66,7 @@ const I18N = {
 
 const t = I18N[lang] || I18N.it;
 
-// Foodlio Demo
+// Saltworth Demo
 const cost = document.getElementById('cost');
 const price = document.getElementById('price');
 if (cost && price) {

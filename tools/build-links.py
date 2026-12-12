@@ -10,7 +10,7 @@ APPS = [  # slug, nome, riga, icona, App Store, pacchetto Play, pagina del sito
     ("manutenzioni", "Manutenzioni Facili", "Scadenzario impianti e promemoria WhatsApp ai clienti", "assets/app-icons/manutenzioni-128.webp", "https://apps.apple.com/it/app/manutenzioni-facili-scadenze/id6826640893", "com.kharonte.manutenzionifacili", "/manutenzioni-facili/"),
     ("giustafirma", "Giustafirma", "Dichiarazione di conformità D.M. 37/08 in PDF, in cantiere", "assets/app-icons/giustafirma-128.webp", "https://apps.apple.com/it/app/giustafirma-impianti-dm-37-08/id6828321891", "com.kharonte.dicofacile", "/giustafirma/"),
     ("flipeven", "FlipEven", "Guadagno netto e punto di pareggio per chi rivende", "assets/app-icons/flipeven-128.webp", "https://apps.apple.com/it/app/flipeven/id6795444732", "com.kharonte.flipeven", "/flipeven/"),
-    ("foodlio", "Foodlio", "Food cost e margini di ogni ricetta", "assets/app-icons/foodlio-128.webp", "https://apps.apple.com/it/app/id6777711571", "com.kharonte.food_cost_pro", "/foodlio/"),
+    ("saltworth", "Saltworth", "Food cost e margini di ogni ricetta", "assets/app-icons/saltworth-128.webp", "https://apps.apple.com/it/app/id6777711571", "com.kharonte.food_cost_pro", "/saltworth/"),
     ("padel", "Padel Match Manager", "Tornei di padel, punteggi e classifica", "assets/app-icons/padel-128.webp", "https://apps.apple.com/it/app/id6775152321", "it.kharonte.padel_tournament_organizer", "/padel-match-manager/"),
     ("aegis", "Aegis", "Respiro guidato e meditazioni (non è un dispositivo medico)", "assets/app-icons/aegis-128.webp", "https://apps.apple.com/it/app/id6791089198", "com.mindfulspace.mindful_space", "/aegis/"),
 ]

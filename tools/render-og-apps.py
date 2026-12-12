@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 APPS = {  # pagina: (nome, accento, icona, screenshot per lingua)
  'preventivi-facili': ('Preventivi Facili', '#3d7eff', '../assets/icon.png', lambda l: f'../assets/preventivi-facili-hub-{l}.webp'),
  'preventivi-facili/idraulici': ('Preventivi Facili', '#3d7eff', '../assets/icon.png', lambda l: f'../assets/preventivi-facili-hub-{l}.webp'),
- 'foodlio': ('Foodlio', '#10b981', '../foodlio/icon.png', lambda l: f'../foodlio/screenshot-{l}.webp'),
+ 'saltworth': ('Saltworth', '#10b981', '../saltworth/icon.png', lambda l: f'../saltworth/screenshot-{l}.webp'),
  'padel-match-manager': ('Padel Match Manager', '#ff7a1a', '../padel-match-manager/icon.png', lambda l: f'../padel-match-manager/screenshot-{l}.webp'),
  'aegis': ('Aegis', '#a78bfa', '../aegis/icon.png', lambda l: f'../aegis/screenshot-{l}.webp'),
  'flipeven': ('FlipEven', '#22d3ee', '../flipeven/icon.png', lambda l: '../assets/flipeven-preview.png'),

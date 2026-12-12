@@ -10,7 +10,7 @@ from guides_data import GUIDES, LAB, UPDATED, UPDATED_TXT, WRITING, MEDIUM_PROFI
 from guides_family import FAMILY
 e = bl.e; R = bl.R; AUTH = R + '/#author'; ORG = R + '/#org'
 ARTICLES = json.loads((HERE / 'medium-articles.json').read_text())
-APPPATH = {'preventivi-facili': 'preventivi-facili', 'foodlio': 'foodlio', 'padel-match-manager': 'padel-match-manager', 'flipeven': 'flipeven', 'aegis': 'aegis'}
+APPPATH = {'preventivi-facili': 'preventivi-facili', 'saltworth': 'saltworth', 'padel-match-manager': 'padel-match-manager', 'flipeven': 'flipeven', 'aegis': 'aegis'}
 
 
 from apps_v2 import STORES as _STORES

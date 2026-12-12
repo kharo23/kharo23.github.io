@@ -124,6 +124,7 @@ def steps_who_privacy(slug, lang):
       </div>
     </section>
 '''
+    WHO_T = {'preventivi-facili': {'it': 'Per idraulici, elettricisti e artigiani che preventivano.', 'en': 'For plumbers, electricians and tradespeople who quote jobs.', 'es': 'Para fontaneros, electricistas y autónomos que hacen presupuestos.'}, 'rapportini-facili': {'it': 'Fatta per tecnici, posatori e squadre.', 'en': 'For technicians, fitters and teams who report jobs.', 'es': 'Para técnicos, instaladores y equipos que hacen partes de trabajo.'}, 'manutenzioni-facili': {'it': 'Per termoidraulici e manutentori con molte scadenze.', 'en': 'For heating engineers and maintenance technicians with many service dates.', 'es': 'Para técnicos de calefacción y mantenimiento con muchas revisiones.'}, 'giustafirma': {'it': 'Per installatori che compilano la DiCo in cantiere.', 'en': 'For installers who fill in the declaration of conformity on site.', 'es': 'Para instaladores que rellenan la declaración de conformidad en obra.'}, 'foodlio': {'it': 'Per chef, ristoratori, pizzerie e bar che controllano il food cost.', 'en': 'For chefs, restaurateurs, pizzerias and bars who watch food cost.', 'es': 'Para chefs, restauradores, pizzerías y bares que controlan el food cost.'}, 'padel-match-manager': {'it': 'Per circoli e organizzatori di tornei di padel.', 'en': 'For padel clubs and tournament organisers.', 'es': 'Para clubes y organizadores de torneos de pádel.'}, 'aegis': {'it': 'Per chi vuole fermarsi un momento, respirare e dormire meglio.', 'en': 'For anyone who wants to pause, breathe and sleep better.', 'es': 'Para quien quiere parar un momento, respirar y dormir mejor.'}, 'flipeven': {'it': 'Per chi rivende su Vinted, eBay, Wallapop e Subito.', 'en': 'For anyone reselling on Vinted, eBay, Wallapop and Subito.', 'es': 'Para quien revende en Vinted, eBay, Wallapop y Subito.'}, 'parcella-facile': {'it': 'Per geometri, architetti, ingegneri e freelance.', 'en': 'For surveyors, architects, engineers and freelancers.', 'es': 'Para aparejadores, arquitectos, ingenieros y autónomos.'}}
     PREV_VERTICALS = {0: "idraulici", 1: "elettricisti"}
     def _chip(i, x):
         if slug == "preventivi-facili" and i in PREV_VERTICALS:
@@ -132,7 +133,7 @@ def steps_who_privacy(slug, lang):
     chips = "".join(_chip(i, x) for i, x in enumerate(WHO[slug][lang]))
     who = f'''    <section class="container v2-who" id="per-chi">
       <span class="section-label">{u["who_l"]}</span>
-      <h2 class="v2-h2">{E(u["who_t"])}</h2>
+      <h2 class="v2-h2">{E(WHO_T.get(slug, {}).get(lang) or u["who_t"])}</h2>
       <ul class="v2-chips">{chips}</ul>
     </section>
 '''

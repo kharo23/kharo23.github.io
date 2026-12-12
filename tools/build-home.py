@@ -262,7 +262,7 @@ TR = [
  ('>Leggi gli scritti tecnici</a>', '>Read the technical writing</a>', '>Lee los escritos técnicos</a>'),
  # ---- contatti / footer ----
  ('>Progetti</a>', '>Projects</a>', '>Proyectos</a>'),
- ('>Progetti e collaborazioni</a><a class="btn ghost" href="./contatti.html">Contatti</a>', '>Projects and collaborations</a><a class="btn ghost" href="./contact.html">Contact</a>', '>Proyectos y colaboraciones</a><a class="btn ghost" href="./contacto.html">Contacto</a>'),
+ ('>Progetti e collaborazioni</a><a class="btn ghost" href="./contatti.html">Contatti</a>', '>Projects and collaborations</a><a class="btn ghost" href="/en/contact.html">Contact</a>', '>Proyectos y colaboraciones</a><a class="btn ghost" href="/es/contacto.html">Contacto</a>'),
  ('aria-label="Contatti"', 'aria-label="Contact"', 'aria-label="Contacto"'),
  ('>Progetti e collaborazioni</p>', '>Projects and collaborations</p>', '>Proyectos y colaboraciones</p>'),
  ("Hai un'idea?<br><em>Parliamone</em>", "Got an idea?<br><em>Let's talk</em>", '¿Tienes una idea?<br><em>Hablemos</em>'),

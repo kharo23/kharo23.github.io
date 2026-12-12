@@ -45,6 +45,10 @@ def shell(lang, ld_blocks, title, desc, canon, urlf, ls):
     for pat, val in ((r'(name="description" content=")[^"]*', desc), (r'(property="og:description" content=")[^"]*', desc), (r'(name="twitter:description" content=")[^"]*', desc), (r'(property="og:title" content=")[^"]*', title), (r'(name="twitter:title" content=")[^"]*', title), (r'(property="og:url" content=")[^"]*', canon)):
         s = re.sub(pat, lambda m, v=val: m.group(1) + E(v, quote=True), s, count=1)
     s = s.replace('content="en_US"', f'content="{u["locale"]}"').replace("assets/og/wynd-en.jpg", "assets/og-card-en.jpg")
+    s = s.replace('property="og:site_name" content="Wynd"', 'property="og:site_name" content="Kharonte Studio"')
+    s = re.sub(r'(og:image:alt" content=")[^"]*', lambda m: m.group(1) + E(title, quote=True), s)
+    s = re.sub(r'(twitter:image:alt" content=")[^"]*', lambda m: m.group(1) + E(title, quote=True), s)
+    s = s.replace('"name": "Home"', '"name": "%s"' % bi.HOME_LABEL[lang])
     s = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", s, flags=re.S)
     s = s.replace("</head>", "".join('  <script type="application/ld+json">\n%s\n  </script>\n' % json.dumps(x, ensure_ascii=False, indent=2) for x in ld_blocks) + "</head>", 1)
     s = re.sub(r'(<div class="lang-switch"[^>]*>)(.*?)(</div>)', lambda m: m.group(1) + switcher(urlf, ls, lang) + m.group(3), s, flags=re.S)
@@ -123,6 +127,7 @@ def guide_page(slug, lang):
     {'<script src="/guide-calculator.js?v=20261009" defer></script>' if any(b[0] == "calc" for _, bs in g["secs"] for b in bs) else ""}
   </main>'''
     s = re.sub(r'<main id="main">.*?</main>', lambda m: main, s, count=1, flags=re.S)
+    if lang == "fr": s = bi.nbsp_fr(s)
     out = ROOT / "guide" / slug / lang / "index.html"; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(s, encoding="utf-8"); return out
 
 
@@ -131,7 +136,7 @@ def hub_page(lang):
     title = f"{L['hub_label']} — Kharonte Studio"; desc = L["hub_sub"]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": canon + "#webpage", "url": canon, "name": title, "description": desc, "inLanguage": lang, "isPartOf": {"@id": BASE + "/#website"}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{BASE}/{lang}/"}, {"@type": "ListItem", "position": 2, "name": L["guides"], "item": canon}]}]
-    s = shell(lang, ld, title, desc, canon, urlf, ls)
+    s = shell(lang, ld, title, desc, canon, urlf, ls).replace('"../../../', '"../../')  # indice a profondità 2
     cards = "".join(f'          <article class="bento-card col-6"><h2 class="bento-title">{E(IG.G[k]["slug_title"])}</h2><p class="bento-text">{E(IG.G[k]["desc"])}</p><a class="hub-link" href="/guide/{k[0]}/{lang}/">{E(L["read"])} →</a></article>\n' for k in IG.G if k[1] == lang)
     main = f'''<main id="main">
     <section class="hero">
@@ -149,6 +154,7 @@ def hub_page(lang):
     </section>
   </main>'''
     s = re.sub(r'<main id="main">.*?</main>', lambda m: main, s, count=1, flags=re.S)
+    if lang == "fr": s = bi.nbsp_fr(s)
     out = ROOT / "guide" / lang / "index.html"; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(s, encoding="utf-8"); return out
 
 

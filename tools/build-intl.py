@@ -16,6 +16,7 @@ NAMES = {"preventivi-facili": "Preventivi Facili", "rapportini-facili": "Work Or
 ICONS = {"preventivi-facili": "preventivi-128.webp", "rapportini-facili": "rapportini-128.webp", "manutenzioni-facili": "manutenzioni-128.webp", "giustafirma": "giustafirma-128.webp", "foodlio": "foodlio-128.webp",
          "padel-match-manager": "padel-128.webp", "aegis": "aegis-128.webp", "flipeven": "flipeven-128.webp", "wynd": "wynd-128.webp", "parcella-facile": "parcella-128.webp"}
 BASE_LANGS = ["it", "en", "es"]
+HOME_LABEL = {"fr": "Accueil", "de": "Startseite", "pt": "Início"}
 GL = {"fr": "Guides pratiques : food cost et tournois de padel", "de": "Praktische Ratgeber: Wareneinsatz und Padel-Turniere", "pt": "Guias práticos: custo dos pratos"}
 
 
@@ -62,6 +63,15 @@ def extend(path, slug, cur):
     if s != o: path.write_text(s, encoding="utf-8")
 
 
+def nbsp_fr(s):
+    """Tipografia francese: spazio non separabile prima di : ; ! ? e dentro « » (solo nei nodi di testo)."""
+    def fix(m):
+        t = re.sub(r"(?<=\S) ([:;!?])", "\u00a0\\1", m.group(2))
+        t = t.replace("« ", "«\u00a0").replace(" »", "\u00a0»")
+        return m.group(1) + t + m.group(3)
+    return re.sub(r"(>)([^<>]*)(<)", fix, s)
+
+
 def preload(s, hero):
     if 'rel="preload"' in s: return s
     pre = '  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>\n  <link rel="preload" href="/assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>\n'
@@ -97,7 +107,9 @@ def app_page(slug, lang):
         s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, s, flags=re.S)
     m = re.search(r'class="hero-screenshot[^"]*" src="([^"]+)"', s)
     s = preload(s, m.group(1) if m else None)
+    s = s.replace('"name": "Home"', f'"name": "{HOME_LABEL[lang]}"')
     s = s.replace("products.css?v=20261201g", "products.css?v=20261212w")
+    if lang == "fr": s = nbsp_fr(s)
     out = ROOT / slug / lang / "index.html"; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(s, encoding="utf-8"); return out
 
 
@@ -117,6 +129,9 @@ def home_page(lang):
                      (r'(property="og:title" content=")[^"]*', h["title"]), (r'(name="twitter:title" content=")[^"]*', h["title"])):
         s = re.sub(pat, lambda m, v=val: m.group(1) + E(v, quote=True), s, count=1)
     s = s.replace('content="en_US"', f'content="{u["locale"]}"').replace("assets/og/wynd-en.jpg", "assets/og-card-en.jpg")
+    s = s.replace('property="og:site_name" content="Wynd"', 'property="og:site_name" content="Kharonte Studio"')
+    s = re.sub(r'(og:image:alt" content=")[^"]*', lambda m: m.group(1) + E(h["h1a"] + " " + h["h1b"], quote=True), s)
+    s = re.sub(r'(twitter:image:alt" content=")[^"]*', lambda m: m.group(1) + E(h["h1a"] + " " + h["h1b"], quote=True), s)
     s = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", s, flags=re.S)
     ld = {"@context": "https://schema.org", "@type": "WebPage", "@id": url(None, lang) + "#webpage", "url": url(None, lang), "name": h["title"], "description": h["desc"], "inLanguage": lang,
           "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + "/#org"}}
@@ -169,6 +184,7 @@ def home_page(lang):
   </main>'''
     s = re.sub(r'<main id="main">.*?</main>', lambda m: main, s, count=1, flags=re.S)
     s = re.sub(r'<link rel="preload" as="image"[^>]*>\n', "", s)
+    if lang == "fr": s = nbsp_fr(s)
     out = ROOT / lang / "index.html"; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(s, encoding="utf-8"); return out
 
 

@@ -82,7 +82,7 @@ for lang in ("it","en","es"):
             d["operatingSystem"]="iOS";d.pop("installUrl",None)
         return '<script type="application/ld+json">\n'+json.dumps(d,ensure_ascii=False,indent=2)+'\n  </script>'
     s=re.sub(r'<script type="application/ld\+json">(.*?)</script>',ld,s,flags=re.S)
-    s=s.replace("products.css?v=20261201g","products.css?v=20261212w")
+    s=s.replace("products.css?v=20261212x","products.css?v=20261212x")
     s=re.sub(r'src="((?:\.\./)*)icon\.png"',lambda m:'src="/assets/app-icons/wynd-128.webp"',s)
     out=R/"wynd"/("index.html" if lang=="it" else f"{lang}/index.html");out.parent.mkdir(exist_ok=True)
     out.write_text(s,encoding="utf-8");print("ok",out.relative_to(R),len(s))

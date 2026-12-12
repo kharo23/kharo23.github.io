@@ -108,7 +108,7 @@ def app_page(slug, lang):
     m = re.search(r'class="hero-screenshot[^"]*" src="([^"]+)"', s)
     s = preload(s, m.group(1) if m else None)
     s = s.replace('"name": "Home"', f'"name": "{HOME_LABEL[lang]}"')
-    s = s.replace("products.css?v=20261201g", "products.css?v=20261212w")
+    s = s.replace("products.css?v=20261212x", "products.css?v=20261212x")
     if lang == "fr": s = nbsp_fr(s)
     out = ROOT / slug / lang / "index.html"; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(s, encoding="utf-8"); return out
 

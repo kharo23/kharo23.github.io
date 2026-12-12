@@ -2211,3 +2211,4 @@
 
 .guide-body a:not(.guide-dl):not(.cta-btn-secondary){color:var(--primary-light,#7aa2ff);text-decoration:underline;text-underline-offset:3px}
 .guide-body a:not(.guide-dl):not(.cta-btn-secondary):hover{color:#fff}
+.product-demo input[type=number]{-moz-appearance:textfield;appearance:textfield}.product-demo input[type=number]::-webkit-inner-spin-button,.product-demo input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;appearance:none;margin:0}

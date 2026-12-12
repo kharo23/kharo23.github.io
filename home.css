@@ -155,7 +155,8 @@ input[type=text],input[type=number],select{width:100%;min-width:0;padding:11px 1
 input:focus,select:focus{border-color:var(--accent);background:rgba(236,230,216,.07)}
 input:focus-visible,select:focus-visible{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 38%,transparent)}
 select option{background:#111}
-input[type=number]{-moz-appearance:textfield}
+input[type=number]{-moz-appearance:textfield;appearance:textfield;font-variant-numeric:tabular-nums}
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;appearance:none;margin:0}
 input[type=range]{width:100%;accent-color:var(--accent);height:28px}
 .row3{display:grid;grid-template-columns:1fr 64px 92px;gap:8px;margin-bottom:8px}
 .pills{display:flex;flex-wrap:wrap;gap:6px}

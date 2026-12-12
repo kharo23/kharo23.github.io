@@ -14,6 +14,7 @@ For the complete, detailed description of every app (features, pricing model, av
 - [Foodlio](https://kharonte.dev/foodlio/): Food cost per recipe, margins, target-price suggestions and menu engineering for restaurants, pizzerias, bars and bakeries.
 - [Padel Match Manager](https://kharonte.dev/padel-match-manager/): Organizer for Americano, Mexicano, round-robin and elimination padel tournaments, with automatic court rotations and live leaderboards. Tournament management works offline.
 - [Aegis](https://kharonte.dev/aegis/): Guided breathing, meditations, a private encrypted journal and offline soundscapes. No ads. Premium is offered as monthly and annual subscriptions. Not a medical device.
+- [Wynd](https://kharonte.dev/wynd/): Meeting and voice-note recorder with on-device transcription, speaker recognition, summaries and action items; no account, audio is not uploaded. iPhone and iPad (Android not public yet). Free to download, Pro via in-app purchase.
 - [FlipEven](https://kharonte.dev/flipeven/): Break-even price, ROI and net profit calculator for resellers on Vinted, eBay, Wallapop, Depop and similar marketplaces. Offline and private. Available on iOS and Android.
 
 Each app has localized pages: Italian at the app URL, English at `/en/` and Spanish at `/es/` below it (for example `/foodlio/en/`, `/foodlio/es/`).

@@ -2153,7 +2153,7 @@
   }
 }
 
-.product-page.rapportini{--primary:#0f766e;--primary-light:#14b8a6;--primary-glow:#14b8a633;--cyan-accent:#5eead4}.product-page.manutenzioni{--primary:#d97706;--primary-light:#f59e0b;--primary-glow:#f59e0b33;--cyan-accent:#fcd34d}.product-page.giustafirma{--primary:#2563eb;--primary-light:#60a5fa;--primary-glow:#60a5fa33;--cyan-accent:#93c5fd}.hero-screenshot{height:auto}
+.product-page.wynd{--primary:#e8480f;--primary-light:#ff5a1f;--primary-glow:#ff5a1f33;--cyan-accent:#ffb08a}.product-page.rapportini{--primary:#0f766e;--primary-light:#14b8a6;--primary-glow:#14b8a633;--cyan-accent:#5eead4}.product-page.manutenzioni{--primary:#d97706;--primary-light:#f59e0b;--primary-glow:#f59e0b33;--cyan-accent:#fcd34d}.product-page.giustafirma{--primary:#2563eb;--primary-light:#60a5fa;--primary-glow:#60a5fa33;--cyan-accent:#93c5fd}.hero-screenshot{height:auto}
 .product-page.parcella{--primary:#ea580c;--primary-light:#fb923c;--primary-glow:#fb923c33;--cyan-accent:#fdba74}.hero-screenshot.wide{width:100%;max-width:640px;height:auto;border-radius:14px}
 /* ---- v2: fatti, galleria, passi, per chi e', privacy, correlate, CTA ---- */
 .v2-facts{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;padding:0;margin:22px 0 0}

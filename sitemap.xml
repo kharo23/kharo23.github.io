@@ -983,4 +983,34 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://kharonte.dev/wynd/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/wynd/en/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/wynd/es/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

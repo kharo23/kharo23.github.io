@@ -70,6 +70,14 @@ Contact: kharonte.appdev@gmail.com
 - Pricing model: Pro functions and options are shown inside the app.
 - Stores: App Store (https://apps.apple.com/it/app/id6775152321) and Google Play (package it.kharonte.padel_tournament_organizer).
 
+### Wynd (meeting and voice-note recorder)
+- Page: https://kharonte.dev/wynd/ (EN: /wynd/en/, ES: /wynd/es/).
+- Purpose: record meetings, lectures and voice notes (also with the screen off) and get a transcript, speakers, summary, decisions and action items, with transcription and AI running on the device.
+- Features: speaker recognition, topic chapters and mind map, questions across the archive, comparison of two meetings, export to PDF, Markdown, SRT and calendar (.ics), biometric lock, interface in 5 languages.
+- Data: audio, transcripts and summaries stay on the device; AI models are downloaded once from huggingface.co. The app can send anonymous crash reports (Sentry) and a few Pro purchase events (Firebase Analytics), switchable off. AI output can contain mistakes.
+- Pricing model: free to download with one transcription model included; Pro via in-app purchase; prices are shown in the app.
+- Availability: App Store (https://apps.apple.com/it/app/id6841507800); Android not public yet.
+
 ### Aegis (mindfulness and breathing)
 - Page: https://kharonte.dev/aegis/ (EN: /aegis/en/, ES: /aegis/es/)
 - Purpose: a private space for guided breathing, meditation and a journal, to relax and sleep better.

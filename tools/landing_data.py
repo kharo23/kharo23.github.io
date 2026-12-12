@@ -290,3 +290,71 @@ NICHES = {
    ctat="Prueba Padel Match Manager", ctad="Descarga la app y organiza tu próximo torneo."),
  ),
 }
+
+
+# Fase 1 (nessuna Partita IVA): pagina Servizi riformulata in «Progetti e collaborazioni», senza offerta di prestazioni.
+_P1 = {'it': {'title': 'Progetti e collaborazioni — Kharonte Studio', 'desc': 'Kharonte Studio è il progetto indipendente di Davide: app iOS e Android pubblicate sugli store, guide pratiche e scritti tecnici. Scrivimi per le app o per un progetto.', 'eyebrow': 'Progetti e collaborazioni', 'h1a': 'Costruisco app', 'h1b': 'per chi lavora sul campo.', 'sub': 'Sono Davide, sviluppatore indipendente. Progetto, sviluppo e pubblico le app di Kharonte Studio: preventivi, rapportini, dichiarazioni di conformità e altri strumenti per artigiani e piccole attività, offline e senza account.', 'cta': 'Raccontami il tuo progetto', 'ctat': 'Hai un progetto in mente?', 'ctad': 'Raccontami il problema: ti rispondo io, senza intermediari. Nessun impegno: è una prima conversazione, non un preventivo.', 'faq': [('Come si inizia?', 'Scrivimi a {MAIL} con poche righe: il problema, chi userebbe lo strumento e le scadenze che hai in mente. Ti rispondo entro 2 giorni lavorativi.'), ('Fai anche progetti su richiesta?', 'Valuto volentieri progetti e collaborazioni coerenti con le app che pubblico. Se il progetto è nelle mie corde te lo dico subito, altrimenti ti indico volentieri una strada alternativa.'), ('Posso usare Rapportini Facili in azienda, con più tecnici?', 'Sì: ogni tecnico installa l’app sul proprio telefono e produce PDF con il logo dell’azienda. I dati restano sul dispositivo di ciascuno: non c’è un archivio condiviso né la sincronizzazione tra dispositivi. Scrivimi per esigenze aziendali.'), ('Lavori da solo?', 'Sì. Kharonte Studio è uno studio indipendente di una sola persona: progettazione, sviluppo e pubblicazione passano da un unico referente.')]}, 'en': {'title': 'Projects and collaborations — Kharonte Studio', 'desc': 'Kharonte Studio is Davide’s independent project: iOS and Android apps on the stores, practical guides and technical writing. Write to me about the apps or a project.', 'eyebrow': 'Projects and collaborations', 'h1a': 'I build apps', 'h1b': 'for people who work in the field.', 'sub': 'I’m Davide, an independent developer. I design, build and publish the Kharonte Studio apps: quotes, job reports, declarations of conformity and other tools for tradespeople and small businesses, offline and with no account.', 'cta': 'Tell me about your project', 'ctat': 'Have a project in mind?', 'ctad': 'Tell me the problem: I answer personally, no intermediaries. No commitment: it’s a first conversation, not a quote.', 'faq': [('How do we start?', 'Write to {MAIL} with a few lines: the problem, who would use the tool and the deadlines you have in mind. I reply within 2 working days.'), ('Do you take on custom projects?', 'I’m happy to consider projects and collaborations consistent with the apps I publish. If it suits me I’ll say so right away, otherwise I’ll point you to an alternative.'), ('Can I use Work Orders in a company with several technicians?', 'Yes: each technician installs the app on their own phone and produces PDFs with the company logo. Data stays on each person’s device: there is no shared archive and no sync between devices. Write to me for company needs.'), ('Do you work alone?', 'Yes. Kharonte Studio is an independent one-person studio: design, development and publishing go through a single contact.')]}, 'es': {'title': 'Proyectos y colaboraciones — Kharonte Studio', 'desc': 'Kharonte Studio es el proyecto independiente de Davide: apps iOS y Android en las tiendas, guías prácticas y escritos técnicos. Escríbeme sobre las apps o un proyecto.', 'eyebrow': 'Proyectos y colaboraciones', 'h1a': 'Construyo apps', 'h1b': 'para quien trabaja sobre el terreno.', 'sub': 'Soy Davide, desarrollador independiente. Diseño, desarrollo y publico las apps de Kharonte Studio: presupuestos, partes de trabajo, declaraciones de conformidad y otras herramientas para autónomos y pequeños negocios, sin conexión y sin cuenta.', 'cta': 'Cuéntame tu proyecto', 'ctat': '¿Tienes un proyecto en mente?', 'ctad': 'Cuéntame el problema: te respondo yo, sin intermediarios. Sin compromiso: es una primera conversación, no un presupuesto.', 'faq': [('¿Cómo se empieza?', 'Escríbeme a {MAIL} con unas líneas: el problema, quién usaría la herramienta y los plazos que tienes en mente. Respondo en 2 días laborables.'), ('¿Haces también proyectos a medida?', 'Valoro con gusto proyectos y colaboraciones coherentes con las apps que publico. Si encaja te lo digo enseguida; si no, te indico una alternativa.'), ('¿Puedo usar Partes de Trabajo en una empresa con varios técnicos?', 'Sí: cada técnico instala la app en su móvil y genera PDF con el logo de la empresa. Los datos se quedan en el dispositivo de cada uno: no hay archivo compartido ni sincronización entre dispositivos. Escríbeme para necesidades de empresa.'), ('¿Trabajas solo?', 'Sí. Kharonte Studio es un estudio independiente de una sola persona: diseño, desarrollo y publicación pasan por un único contacto.')]}}
+for _l, _t in _P1.items():
+    _t = dict(_t); _t['faq'] = [(q, a.replace('{MAIL}', MAIL)) for q, a in _t['faq']]
+    SERVICES[_l].update(_t)
+
+
+# Pagina per mestiere: posatori (Rapportini Facili)
+NICHES['posatori'] = dict(parent='rapportini-facili', sub='posatori', name='Rapportini Facili', icon='rapportini-facili/icon.png',
+ it=dict(title="Schede intervento per posatori — Rapportini Facili", desc="Schede intervento e ordini di lavoro in PDF per posatori e installatori: ore, materiali, foto prima/dopo e firma del cliente sullo schermo. Anche offline.",
+  eyebrow="PER POSATORI • SCHEDE INTERVENTO IN PDF", h1a="La scheda intervento del posatore,", h1b="firmata prima di lasciare il cantiere.",
+  sub="Pavimenti, rivestimenti, serramenti, cartongesso: compili ore e materiali, scatti le foto prima e dopo e fai firmare il cliente sullo schermo. Il PDF parte da WhatsApp o email, anche senza rete.",
+  s1=("Pensata per chi posa", "Meno carta in furgone, meno discussioni a fine lavoro.", [
+     ("Foto prima e dopo", "Documenti lo stato del supporto e il risultato finito: le foto finiscono nel PDF."),
+     ("Ore e materiali", "Ore di posa, pause e viaggio, più materiali e spese, con i totali calcolati."),
+     ("Firma del cliente", "Il cliente firma sullo schermo al termine della posa: niente fogli da riportare in ufficio."),
+     ("Ordini di lavoro e schede", "Un unico modo di compilare ogni intervento, uguale per tutti i tecnici della squadra."),
+     ("PDF con il tuo logo", "Intestazione aziendale, note e condizioni: lo invii dal menu del telefono."),
+     ("Funziona senza rete", "Nei locali interrati o nei cantieri senza segnale compili e generi il PDF comunque.")]),
+  ex=("Esempio di scheda di posa", "Esempio illustrativo con dati e importi di fantasia, non un listino.", ["Voce", "Quantità", "Importo"],
+      [("Posa pavimento in gres (manodopera)", "18 m²", "540,00 €"), ("Colla e fughe", "1 kit", "62,00 €"), ("Battiscopa", "16 m", "48,00 €")],
+      [("Imponibile", "650,00 €")]),
+  faq=[("Posso usarla con una squadra di posatori?", "Sì: ogni posatore installa l'app sul proprio telefono e compila le proprie schede, con il logo dell'azienda nel PDF. I dati restano sul dispositivo di ciascuno: non c'è un archivio condiviso né la sincronizzazione tra dispositivi."),
+       ("Serve una connessione per compilare la scheda?", "No: ore, materiali, foto e firma si registrano anche senza connessione; il PDF si genera sul telefono."),
+       ("Devo creare un account?", "No, nessun login e nessun gestionale cloud."),
+       ("Quanto costa?", "L'app si scarica gratis; le funzioni Pro si sbloccano con un acquisto in-app, i cui prezzi sono indicati nello store.")],
+  links=("Altre pagine", [("Rapportini Facili: tutte le funzioni", "/rapportini-facili/"), ("Modello di scheda intervento (PDF gratuito)", "/guide/modello-scheda-intervento/")]),
+  ctat="Prova Rapportini Facili", ctad="Scaricala gratis e compila la prima scheda intervento."),
+ en=dict(title="Job sheets for fitters — Work Orders", desc="Job sheets and work orders in PDF for floor and tile fitters and installers: hours, materials, before/after photos and the client's on-screen signature. Works offline.",
+  eyebrow="FOR FITTERS • JOB SHEETS IN PDF", h1a="The fitter's job sheet,", h1b="signed before you leave the site.",
+  sub="Floors, tiles, windows, plasterboard: fill in hours and materials, take before and after photos and have the client sign on the screen. The PDF goes out by WhatsApp or email, even without a signal.",
+  s1=("Made for people who fit", "Less paper in the van, fewer arguments at the end of a job.", [
+     ("Before and after photos", "Document the substrate and the finished result: photos end up in the PDF."),
+     ("Hours and materials", "Fitting hours, breaks and travel, plus materials and expenses, with totals calculated."),
+     ("Client signature", "The client signs on screen when the job is done: no sheets to carry back to the office."),
+     ("Work orders and job sheets", "One way of filling in every job, the same for every technician in the team."),
+     ("PDF with your logo", "Company header, notes and terms: send it from the phone's share menu."),
+     ("Works without a signal", "In basements or sites with no coverage you can still fill in and generate the PDF.")]),
+  ex=("A fitting job sheet", "Illustrative example with made-up data and amounts, not a price list.", ["Item", "Quantity", "Amount"],
+      [("Porcelain floor fitting (labour)", "18 m²", "€540.00"), ("Adhesive and grout", "1 kit", "€62.00"), ("Skirting board", "16 m", "€48.00")],
+      [("Subtotal", "€650.00")]),
+  faq=[("Can I use it with a team of fitters?", "Yes: each fitter installs the app on their own phone and fills in their own sheets, with the company logo on the PDF. Data stays on each person's device: there is no shared archive and no sync between devices."),
+       ("Do I need a connection to fill in the sheet?", "No: hours, materials, photos and signature are recorded offline too; the PDF is generated on the phone."),
+       ("Do I need an account?", "No login and no cloud management system."),
+       ("How much does it cost?", "The app is free to download; Pro features unlock with an in-app purchase, with prices shown in the store.")],
+  links=("Other pages", [("Work Orders: all features", "/rapportini-facili/en/"), ("Job sheet template (free PDF)", "/guide/modello-scheda-intervento/en/")]),
+  ctat="Try Work Orders", ctad="Download it free and fill in your first job sheet."),
+ es=dict(title="Partes de trabajo para instaladores — Partes de Trabajo", desc="Partes y órdenes de trabajo en PDF para instaladores y colocadores: horas, materiales, fotos antes/después y firma del cliente en pantalla. Sin conexión.",
+  eyebrow="PARA INSTALADORES • PARTES EN PDF", h1a="El parte del instalador,", h1b="firmado antes de irte de la obra.",
+  sub="Suelos, revestimientos, ventanas, pladur: rellenas horas y materiales, haces fotos antes y después y el cliente firma en la pantalla. El PDF sale por WhatsApp o correo, incluso sin cobertura.",
+  s1=("Pensada para quien instala", "Menos papel en la furgoneta, menos discusiones al terminar.", [
+     ("Fotos antes y después", "Documenta el soporte y el resultado final: las fotos acaban en el PDF."),
+     ("Horas y materiales", "Horas de colocación, pausas y viaje, más materiales y gastos, con totales calculados."),
+     ("Firma del cliente", "El cliente firma en pantalla al terminar: sin hojas que llevar a la oficina."),
+     ("Órdenes de trabajo y partes", "Una sola forma de rellenar cada trabajo, igual para todo el equipo."),
+     ("PDF con tu logo", "Cabecera de empresa, notas y condiciones: lo envías desde el menú del teléfono."),
+     ("Funciona sin conexión", "En sótanos u obras sin cobertura puedes rellenar y generar el PDF igualmente.")]),
+  ex=("Un parte de colocación", "Ejemplo ilustrativo con datos e importes inventados, no una tarifa.", ["Concepto", "Cantidad", "Importe"],
+      [("Colocación de suelo de gres (mano de obra)", "18 m²", "540,00 €"), ("Cola y juntas", "1 kit", "62,00 €"), ("Rodapié", "16 m", "48,00 €")],
+      [("Base imponible", "650,00 €")]),
+  faq=[("¿Puedo usarla con un equipo de instaladores?", "Sí: cada instalador instala la app en su móvil y rellena sus propios partes, con el logo de la empresa en el PDF. Los datos se quedan en el dispositivo de cada uno: no hay archivo compartido ni sincronización entre dispositivos."),
+       ("¿Necesito conexión para rellenar el parte?", "No: horas, materiales, fotos y firma se registran también sin conexión; el PDF se genera en el móvil."),
+       ("¿Tengo que crear una cuenta?", "No hay inicio de sesión ni sistema de gestión en la nube."),
+       ("¿Cuánto cuesta?", "La app se descarga gratis; las funciones Pro se desbloquean con una compra en la app, con los precios indicados en la tienda.")],
+  links=("Otras páginas", [("Partes de Trabajo: todas las funciones", "/rapportini-facili/es/"), ("Modelo de parte de trabajo (PDF gratis)", "/guide/modello-scheda-intervento/es/")]),
+  ctat="Prueba Partes de Trabajo", ctad="Descárgala gratis y rellena tu primer parte."))

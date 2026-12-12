@@ -31,6 +31,9 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#06080e">
+  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="screenshot-it.webp">
   <link rel="stylesheet" href="../style.css?v=20260924e">
   <link rel="stylesheet" href="../products.css?v=20261201g">
   <link rel="stylesheet" href="../site.css?v=1">
@@ -104,7 +107,7 @@
       "name": "Serve una connessione a internet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file o iCloud parte solo se lo scegli tu."
+        "text": "No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file (Android) o su iCloud (iOS) parte solo se lo scegli tu."
       }
     },
     {
@@ -335,7 +338,7 @@
     <section class="container v2-who" id="per-chi">
       <span class="section-label">PER CHI È</span>
       <h2 class="v2-h2">Fatta per tecnici, posatori e squadre.</h2>
-      <ul class="v2-chips"><li>Elettricisti e impiantisti</li><li>Idraulici e installatori caldaie/clima</li><li>Edilizia e ristrutturazioni</li><li>Manutentori di ascensori e impianti</li><li>Serramentisti, falegnami e fabbri</li><li>Posatori e installatori</li><li>Giardinieri e manutenzione del verde</li><li>Capicantiere e liberi professionisti</li></ul>
+      <ul class="v2-chips"><li>Elettricisti e impiantisti</li><li>Idraulici e installatori caldaie/clima</li><li>Edilizia e ristrutturazioni</li><li>Manutentori di ascensori e impianti</li><li>Serramentisti, falegnami e fabbri</li><li><a href="/rapportini-facili/posatori/">Posatori e installatori</a></li><li>Giardinieri e manutenzione del verde</li><li>Capicantiere e liberi professionisti</li></ul>
     </section>
     <section class="container" id="aziende">
       <div class="product-plans v2-privacy">
@@ -355,7 +358,7 @@
           <h2>Cosa resta sul tuo dispositivo, cosa no.</h2>
           <a href="https://kharonte.dev/rapportini-facili-legal/privacy.html" class="hub-link" target="_blank" rel="noopener noreferrer">Leggi l’informativa sulla privacy →</a>
         </div>
-        <ul class="v2-checks"><li>Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file o iCloud parte solo se lo scegli tu.</li><li>Servizi di terze parti: RevenueCat (acquisti), Sentry (errori tecnici) e Firebase Analytics (statistiche d’uso limitate). Non ricevono il contenuto che inserisci.</li><li>Le statistiche d’uso si disattivano nell’app con l’interruttore «Statistiche di utilizzo».</li></ul>
+        <ul class="v2-checks"><li>Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file (Android) o su iCloud (iOS) parte solo se lo scegli tu.</li><li>Servizi di terze parti: RevenueCat (acquisti), Sentry (errori tecnici) e Firebase Analytics (statistiche d’uso limitate). Non ricevono il contenuto che inserisci.</li><li>Le statistiche d’uso si disattivano nell’app con l’interruttore «Statistiche di utilizzo».</li></ul>
       </div>
     </section>
     <!-- /v2:steps -->
@@ -388,7 +391,7 @@
           </details>
           <details class="product-faq">
             <summary>Serve una connessione a internet?</summary>
-            <p>No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file o iCloud parte solo se lo scegli tu.</p>
+            <p>No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file (Android) o su iCloud (iOS) parte solo se lo scegli tu.</p>
           </details>
           <details class="product-faq">
             <summary>Devo creare un account?</summary>
@@ -506,9 +509,13 @@
           <a href="https://www.instagram.com/kharonte.appdev/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <span>·</span>
           <a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://x.com/kharonteAppDev" target="_blank" rel="noopener noreferrer me">X</a>
+          <span>·</span>
+          <a href="https://www.fiverr.com/davide_mib" target="_blank" rel="noopener noreferrer me">Fiverr</a>
         </div>
       </div>
-      <div class="footer-freelance-note">Cerchi sviluppo software su misura o un progetto custom? <a href="mailto:kharonte.appdev@gmail.com?subject=Progetto%20Custom">Scrivimi</a>.</div>
+      <div class="footer-freelance-note">Hai un progetto o un’idea per un’app? Raccontamela. <a href="mailto:kharonte.appdev@gmail.com?subject=Progetto%20Custom">Scrivimi</a>.</div>
     </div>
   </footer>
 </body>

@@ -12,9 +12,9 @@ R = 'https://kharonte.dev'
 LOC = {'it': 'it_IT', 'en': 'en_US', 'es': 'es_ES'}
 OGALT = {'it': 'Kharonte Studio: dieci app, una sola mano', 'en': 'Kharonte Studio: ten apps, one maker', 'es': 'Kharonte Studio: diez apps, una sola mano'}
 L = {  # etichette fisse
- 'it': dict(allapps='← Tutte le app', skip='Vai al contenuto', nav='Navigazione principale', lang='Lingua', apps='Applicazioni', info='Supporto & Info', about='Chi sono', services='Servizi', support='Assistenza e FAQ', privacy='Informativa Privacy', contact='Contattami', bio="Applicazioni native indipendenti per iOS e Android. Prodotti veloci, curati nel dettaglio e senza abbonamenti nascosti.", freelance='Cerchi sviluppo software su misura o un progetto custom?', write='Scrivimi', home='Home'),
- 'en': dict(allapps='← All apps', skip='Skip to content', nav='Main navigation', lang='Language', apps='Applications', info='Support & Info', about='About', services='Services', support='Support & FAQ', privacy='Privacy Policy', contact='Contact me', bio="Independent native apps for iOS and Android. Fast, carefully crafted products with no hidden subscriptions.", freelance='Looking for custom software development or a bespoke project?', write='Get in touch', home='Home'),
- 'es': dict(allapps='← Todas las apps', skip='Ir al contenido', nav='Navegación principal', lang='Idioma', apps='Aplicaciones', info='Soporte e Info', about='Sobre mí', services='Servicios', support='Soporte y FAQ', privacy='Política de privacidad', contact='Contáctame', bio="Aplicaciones nativas independientes para iOS y Android. Productos rápidos, cuidados al detalle y sin suscripciones ocultas.", freelance='¿Buscas desarrollo de software a medida o un proyecto personalizado?', write='Escríbeme', home='Inicio'),
+ 'it': dict(allapps='← Tutte le app', skip='Vai al contenuto', nav='Navigazione principale', lang='Lingua', apps='Applicazioni', info='Supporto & Info', about='Chi sono', services='Servizi', support='Assistenza e FAQ', privacy='Informativa Privacy', contact='Contattami', bio="Applicazioni native indipendenti per iOS e Android. Prodotti veloci, curati nel dettaglio e senza abbonamenti nascosti.", freelance='Hai un progetto o un’idea per un’app? Raccontamela.', write='Scrivimi', home='Home'),
+ 'en': dict(allapps='← All apps', skip='Skip to content', nav='Main navigation', lang='Language', apps='Applications', info='Support & Info', about='About', services='Services', support='Support & FAQ', privacy='Privacy Policy', contact='Contact me', bio="Independent native apps for iOS and Android. Fast, carefully crafted products with no hidden subscriptions.", freelance='Have a project or an app idea? Tell me about it.', write='Get in touch', home='Home'),
+ 'es': dict(allapps='← Todas las apps', skip='Ir al contenido', nav='Navegación principal', lang='Idioma', apps='Aplicaciones', info='Soporte e Info', about='Sobre mí', services='Servicios', support='Soporte y FAQ', privacy='Política de privacidad', contact='Contáctame', bio="Aplicaciones nativas independientes para iOS y Android. Productos rápidos, cuidados al detalle y sin suscripciones ocultas.", freelance='¿Tienes un proyecto o una idea para una app? Cuéntamela.', write='Escríbeme', home='Inicio'),
 }
 GL = {'it': 'Guide', 'en': 'Guides', 'es': 'Guías'}
 WL = {'it': 'Scritti', 'en': 'Writing', 'es': 'Escritos'}
@@ -136,7 +136,11 @@ def footer(lang, up):
       </div>
       <div class="footer-bottom-row">
         <div>&copy; 2026 Kharonte Studio by <a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer" style="color:var(--text-main); font-weight:600; text-decoration:none;">@kharonteAppDev</a></div>
-        <div class="footer-social-row"><a href="https://www.tiktok.com/@kharonteappdev" target="_blank" rel="noopener noreferrer">TikTok</a><span>·</span><a href="https://www.instagram.com/kharonte.appdev/" target="_blank" rel="noopener noreferrer">Instagram</a><span>·</span><a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <div class="footer-social-row"><a href="https://www.tiktok.com/@kharonteappdev" target="_blank" rel="noopener noreferrer">TikTok</a><span>·</span><a href="https://www.instagram.com/kharonte.appdev/" target="_blank" rel="noopener noreferrer">Instagram</a><span>·</span><a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://x.com/kharonteAppDev" target="_blank" rel="noopener noreferrer me">X</a>
+          <span>·</span>
+          <a href="https://www.fiverr.com/davide_mib" target="_blank" rel="noopener noreferrer me">Fiverr</a></div>
       </div>
       <div class="footer-freelance-note">{t["freelance"]} <a href="mailto:{MAIL}?subject={SUBJ[lang]}">{t["write"]}</a>.</div>
     </div>
@@ -182,7 +186,6 @@ def build_services(lang):
     d = SERVICES[lang]; can = url_for('services', lang); sub = '' if lang == 'it' else lang + '/'
     ld = [
      {"@context": "https://schema.org", "@type": "WebPage", "@id": can + "#webpage", "url": can, "name": d['title'], "description": d['desc'], "inLanguage": lang, "isPartOf": {"@id": R + "/#website"}, "about": {"@id": R + "/#org"}, "primaryImageOfPage": {"@type": "ImageObject", "url": f"{R}/assets/og-card-{lang}.jpg"}},
-     {"@context": "https://schema.org", "@type": "Service", "@id": can + "#service", "name": d['h1a'] + ' ' + d['h1b'], "serviceType": ["Mobile app development", "Full-stack web development", "AI integration"], "description": d['desc'], "provider": {"@id": R + "/#org"}, "availableChannel": {"@type": "ServiceChannel", "serviceUrl": f"mailto:{MAIL}"}, "inLanguage": lang},
      faq_ld(d['faq']), crumbs(lang, d['breadcrumb'], can)]
     h, up = head('services', lang, None, d['title'], d['desc'], f'assets/og-card-{lang}.jpg', ld)
     s3 = d['s3']

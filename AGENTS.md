@@ -42,7 +42,7 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 4. Dopo 1–2 settimane: controllare indicizzazione e query in Search Console e Bing; segnalare cosa è cambiato.
 
 ## File per crawler e assistenti (tutti nella radice, da tenere allineati)
-`robots.txt` (un solo gruppo condiviso), `sitemap.xml`, `llms.txt`, `llms-full.txt`, chiave IndexNow `*.txt`, `.well-known/security.txt` (rinnovare `Expires` ogni anno).
+`robots.txt` (ricerca consentita, addestramento modelli escluso), `sitemap.xml`, `llms.txt`, `llms-full.txt`, chiave IndexNow `*.txt`, `.well-known/security.txt` (rinnovare `Expires` ogni anno).
 
 ## Cosa non fare
 - `tools/`, `docs/`, `AGENTS.md`, `CLAUDE.md`, `README-HOME.md` e `sentry-diagnostics.md` sono esclusi dalla pubblicazione tramite `_config.yml`: non toglierli dall'elenco `exclude`, e aggiungere lì ogni nuovo file interno.

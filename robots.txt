@@ -1,20 +1,25 @@
 # Kharonte Studio — contenuti pensati per essere letti da motori di ricerca e assistenti AI.
-# Un solo gruppo condiviso: tutti i crawler elencati ricevono le stesse regole.
-# (Per escludere solo l'addestramento dei modelli: dare a GPTBot, ClaudeBot, Google-Extended e
-#  Applebot-Extended un gruppo proprio con "Disallow: /" e lasciare gli altri qui sotto.)
+# Ricerca e citazione: consentite. Addestramento dei modelli: escluso (decisione 2026-12-12).
 User-agent: *
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
-User-agent: GPTBot
 User-agent: Claude-SearchBot
 User-agent: Claude-User
-User-agent: ClaudeBot
 User-agent: PerplexityBot
 User-agent: Perplexity-User
-User-agent: Google-Extended
-User-agent: Applebot-Extended
+User-agent: Applebot
 Allow: /
 Disallow: /tools/
 Disallow: /output/
+
+# Training / raccolta dataset: esclusi. Non influisce su ChatGPT Search, Claude search,
+# Perplexity, Google Search, AI Overviews o AI Mode.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+Disallow: /
 
 Sitemap: https://kharonte.dev/sitemap.xml

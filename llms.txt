@@ -1,6 +1,6 @@
 # Kharonte Studio
 
-> Kharonte Studio is an independent one-person software studio (@kharonteAppDev) with 10+ years of development experience, that designs, builds and publishes native apps for iOS and Android, and also takes on custom software projects (mobile, full-stack web, AI integrations). The apps are built to keep content on-device and work offline-first. The website is available in Italian, English and Spanish and sets no cookies; its home page and guides load no third-party resources (a few app pages show a small directory badge hosted by launchstag.com or launchbuff.com).
+> Kharonte Studio is an independent one-person software studio (@kharonteAppDev) with 10+ years of development experience, that designs, builds and publishes native apps for iOS and Android, and welcomes enquiries about the apps and collaboration ideas (custom project work is evaluated case by case). The apps are built to keep content on-device and work offline-first. The website is available in Italian, English and Spanish and sets no cookies; its home page and guides load no third-party resources (a few app pages show a small directory badge hosted by launchstag.com or launchbuff.com).
 
 For the complete, detailed description of every app (features, pricing model, availability, privacy approach, FAQ), read [llms-full.txt](https://kharonte.dev/llms-full.txt).
 
@@ -21,7 +21,7 @@ Each app has localized pages: Italian at the app URL, English at `/en/` and Span
 
 ## Services and trade pages
 
-- [Custom development services](https://kharonte.dev/en/services.html): native mobile apps, full-stack web platforms and practical AI integrations from an independent developer ([IT](https://kharonte.dev/servizi.html), [ES](https://kharonte.dev/es/servicios.html)).
+- [Projects and collaborations](https://kharonte.dev/en/services.html): independent developer; apps, guides and an open door for collaboration ideas ([IT](https://kharonte.dev/servizi.html), [ES](https://kharonte.dev/es/servicios.html)).
 - [Preventivi Facili for electricians](https://kharonte.dev/preventivi-facili/elettricisti/en/): PDF quotes with VAT, logo and signature, offline.
 - [Foodlio for pizzerias](https://kharonte.dev/foodlio/pizzerie/en/): how food cost of a pizza is calculated, with a worked example.
 - [Padel Match Manager for clubs](https://kharonte.dev/padel-match-manager/circoli/en/): how Americano and Mexicano tournaments work.
@@ -37,7 +37,7 @@ Each app has localized pages: Italian at the app URL, English at `/en/` and Span
 
 - [Home (Italian)](https://kharonte.dev/): Overview of all the apps, interactive demos of five of them, FAQ and contacts.
 - [Home (English)](https://kharonte.dev/en/) · [Home (Spanish)](https://kharonte.dev/es/)
-- [About](https://kharonte.dev/about.html): Who builds the apps and what custom work is offered ([EN](https://kharonte.dev/en/about.html), [ES](https://kharonte.dev/es/about.html)).
+- [About](https://kharonte.dev/about.html): Who builds the apps ([EN](https://kharonte.dev/en/about.html), [ES](https://kharonte.dev/es/about.html)).
 - [Support](https://kharonte.dev/support.html): Support and FAQ for Preventivi Facili ([EN](https://kharonte.dev/en/support.html), [ES](https://kharonte.dev/es/support.html)).
 - [Privacy Policy](https://kharonte.dev/privacy.html) ([EN](https://kharonte.dev/en/privacy.html), [ES](https://kharonte.dev/es/privacy.html))
 - Contact: kharonte.appdev@gmail.com

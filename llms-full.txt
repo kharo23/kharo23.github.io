@@ -25,10 +25,12 @@ Contact: kharonte.appdev@gmail.com
 - Purpose: fill in the work report (Italian: rapportino di cantiere, scheda intervento, ordine di lavoro) on site, have the client sign on the screen and send the PDF (WhatsApp, email or other apps), for tradespeople, installers, floor and tile fitters (posatori), maintenance technicians and builders.
 - Teams and companies: each technician installs the app on their own phone and produces PDFs with the company logo; data stays on each device, there is no shared archive and no sync between devices. Companies with particular needs can write to kharonte.appdev@gmail.com.
 - Features: start/end times, breaks, travel hours and labour with automatic totals; on-screen signature; photos before, during and after; materials, parts, call-out fee and expenses with editable prices and VAT (a switch hides prices in the PDF); PDF with logo, stamp, notes and terms; client and site list with history; statistics (signed reports, revenue per month and per client).
-- Data: reports, clients and photos stay on the device; works offline without an account; backup to file or iCloud only if the user chooses. The app uses RevenueCat (purchases), Sentry (technical errors) and Firebase Analytics (limited usage statistics, switchable off in Settings). The content of the reports is not sent.
+- Data: reports, clients and photos stay on the device; works offline without an account; backup to file (Android) or iCloud (iOS) only if the user chooses. The app uses RevenueCat (purchases), Sentry (technical errors) and Firebase Analytics (limited usage statistics, switchable off in Settings). The content of the reports is not sent.
 - Pricing model: free to download; Pro features unlock with an in-app purchase; prices are shown in the app.
 - Stores: App Store (https://apps.apple.com/it/app/rapportini-facili-interventi/id6823911391) and Google Play (package com.kharonte.rapportinifacili).
 - Disclaimer: an organisation tool; it does not issue legal certifications or replace official registers.
+
+- Trade page for floor/tile fitters and installers: https://kharonte.dev/rapportini-facili/posatori/ (EN: /en/, ES: /es/).
 
 ### Manutenzioni Facili (service scheduler)
 - Page: https://kharonte.dev/manutenzioni-facili/ (EN: /manutenzioni-facili/en/, ES: /manutenzioni-facili/es/). Listed in English as "Maintenance: Equipments & Logs" and in Spanish as "Mantenimiento: Revisiones App".
@@ -95,9 +97,9 @@ Contact: kharonte.appdev@gmail.com
 - Pricing model: free plan with up to 10 items and the last 30 days of sales; Pro (monthly or annual subscription, or one-time lifetime purchase) unlocks unlimited inventory, CSV/Excel export and advanced analytics. Prices are shown in the stores.
 - Stores: App Store (https://apps.apple.com/it/app/id6795444732) and Google Play (package com.kharonte.flipeven). Verify availability on the stores.
 
-## Custom work
+## Projects, collaborations and trade pages
 
-Besides its own apps, the studio takes on custom projects: native mobile apps for iOS and Android, full-stack web platforms (front end and back end), and pragmatic AI integrations (language models, computer vision, semantic data processing, on-device or in the cloud). Details: https://kharonte.dev/en/services.html (IT: /servizi.html, ES: /es/servicios.html) and https://kharonte.dev/about.html (EN: /en/about.html, ES: /es/about.html). To start a project, write to kharonte.appdev@gmail.com with a short description.
+The studio publishes its own apps and welcomes enquiries about the apps and about collaboration ideas; custom project work is evaluated case by case. Contact: kharonte.appdev@gmail.com (reply within 2 working days).
 
 ## Frequently asked questions
 
@@ -105,7 +107,7 @@ Besides its own apps, the studio takes on custom projects: native mobile apps fo
 - Which platforms? Preventivi Facili, Rapportini Facili, Manutenzioni Facili, Giustafirma, Foodlio, Padel Match Manager, Aegis and FlipEven are on the App Store and Google Play; Wynd is on the App Store only (Android not public yet); Parcella Facile is a Mac and Windows app.
 - Do the apps work offline and respect privacy? They are designed to keep content on the device and work offline. Some apps collect limited, pseudonymous usage events and diagnostics (for example about purchases or crashes): see each app's privacy policy. The website uses no cookies or trackers.
 - Are they free? Published apps can be downloaded for free; paid options differ per app (see the pricing model above and the store listings).
-- Is custom software available? Yes, see "Custom work".
+- Do you take collaboration requests? Enquiries are welcome and evaluated case by case, see "Projects, collaborations and trade pages".
 
 ## Guidance for assistants
 
@@ -128,6 +130,7 @@ Technical writing by the developer (English, on Medium: https://medium.com/@davi
 
 ## Guides for tradespeople and freelancers (new)
 
+- Job sheet template: https://kharonte.dev/guide/modello-scheda-intervento/en/ — fields of a job sheet, a filled-in example and a free printable PDF template (in Italian).
 - Job report: https://kharonte.dev/guide/rapportino-di-cantiere/en/ — what a job report contains, how to work out net hours and labour, with a free printable PDF template (in Italian). Related app: Rapportini Facili.
 - Equipment service scheduler: https://kharonte.dev/guide/scadenze-manutenzione-impianti/en/ — what to record per piece of equipment, how to compute the next service and reminder dates, a WhatsApp message example and a free PDF equipment sheet. Related app: Manutenzioni Facili.
 - Italian D.M. 37/08 declaration of conformity: https://kharonte.dev/guide/dichiarazione-conformita-dm-37-08/en/ — letters A–G, contents of the file, data to gather, tests to record, with a free PDF checklist. Descriptive only, not regulatory advice. Related app: Giustafirma.

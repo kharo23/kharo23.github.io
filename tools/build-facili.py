@@ -27,21 +27,21 @@ UI = {
                inside="DENTRO", before="PRIMA DI INIZIARE", faq_t="Domande frequenti", start="INIZIA DA QUI",
                plans="Piani e Prezzi", dl="Scarica l’app", explore="Esplora", ours="Le nostre app", support="Supporto",
                assist="Assistenza", priv="Privacy", contact="Contattami", by="Un’app di Kharonte Studio.",
-               custom='Cerchi sviluppo software su misura o un progetto custom? <a href="mailto:kharonte.appdev@gmail.com?subject=Progetto%20Custom">Scrivimi</a>.',
+               custom='Hai un progetto o un’idea per un’app? Raccontamela. <a href="mailto:kharonte.appdev@gmail.com?subject=Progetto%20Custom">Scrivimi</a>.',
                stores="Scopri l’app sugli store →", lang="Lingua / Language / Idioma", more="Vuoi fare di più?", ms_get="Scarica da"),
     "en": dict(locale="en_US", skip="Skip to content", nav="Main navigation", feat="Features", faq="FAQ",
                menu="Open menu", all="All apps ↗", all_foot="All apps", get="Download on the", play="Get it on",
                inside="INSIDE", before="BEFORE YOU START", faq_t="Frequently asked questions", start="START HERE",
                plans="Plans & pricing", dl="Get the app", explore="Explore", ours="Our apps", support="Support",
                assist="Support", priv="Privacy", contact="Contact me", by="An app by Kharonte Studio.",
-               custom='Looking for custom software development? <a href="mailto:kharonte.appdev@gmail.com?subject=Custom%20Project">Write to me</a>.',
+               custom='Have a project or an app idea? Tell me about it. <a href="mailto:kharonte.appdev@gmail.com?subject=Custom%20Project">Write to me</a>.',
                stores="See the app on the stores →", lang="Lingua / Language / Idioma", more="Want more?", ms_get="Get it from"),
     "es": dict(locale="es_ES", skip="Ir al contenido", nav="Navegación principal", feat="Funciones", faq="FAQ",
                menu="Abrir el menú", all="Todas las apps ↗", all_foot="Todas las apps", get="Descarga en", play="Disponible en",
                inside="DENTRO DE", before="ANTES DE EMPEZAR", faq_t="Preguntas frecuentes", start="EMPIEZA AQUÍ",
                plans="Planes y precios", dl="Descarga la app", explore="Explorar", ours="Nuestras apps", support="Soporte",
                assist="Soporte", priv="Privacidad", contact="Contáctame", by="Una app de Kharonte Studio.",
-               custom='¿Buscas desarrollo de software a medida? <a href="mailto:kharonte.appdev@gmail.com?subject=Proyecto%20a%20medida">Escríbeme</a>.',
+               custom='¿Tienes un proyecto o una idea para una app? Cuéntamela. <a href="mailto:kharonte.appdev@gmail.com?subject=Proyecto%20a%20medida">Escríbeme</a>.',
                stores="Descubre la app en las tiendas →", lang="Lingua / Language / Idioma", more="¿Quieres más?", ms_get="Consíguela en"),
 }
 
@@ -70,7 +70,7 @@ APPS = {
              ("Clienti, cantieri e statistiche", "Rubrica con storico, rapportini firmati, ricavo per mese e per cliente.")],
       plans_h="Scopri Rapportini Facili", plans_p="Compila il primo rapportino e guarda il PDF prima di inviarlo.",
       plans_more="Scaricabile gratis. Le funzioni Pro si sbloccano con un acquisto in-app: prezzi e contenuti sono indicati nell’app prima dell’acquisto.",
-      faqs=[("Serve una connessione a internet?", "No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file o iCloud parte solo se lo scegli tu."),
+      faqs=[("Serve una connessione a internet?", "No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file (Android) o su iCloud (iOS) parte solo se lo scegli tu."),
             ("Devo creare un account?", "No, nessun login e nessun gestionale cloud."),
             ("Quali dati raccoglie l’app?", "Il contenuto dei rapportini non viene inviato. L’app usa RevenueCat per gli acquisti, Sentry per gli errori tecnici e Firebase Analytics per statistiche d’uso limitate; puoi disattivare le statistiche da Impostazioni con l’interruttore «Statistiche di utilizzo»."),
             ("Per chi è pensata?", "Elettricisti, idraulici, termoidraulici, muratori, serramentisti, manutentori, giardinieri, capicantiere e liberi professionisti che lavorano sul campo.")]),
@@ -92,7 +92,7 @@ APPS = {
              ("Clients, sites and statistics", "Client list with history, signed reports, revenue per month and per client.")],
       plans_h="Discover Work Orders", plans_p="Fill in a first report and preview the PDF before you send it.",
       plans_more="Free to download. Pro features unlock with an in-app purchase: prices and contents are shown in the app before you buy.",
-      faqs=[("Do I need an internet connection?", "No: you can fill in, sign and generate the PDF in a basement or on sites with no signal. Reports, clients and photos stay on your device; backup to a file or iCloud only happens if you choose it."),
+      faqs=[("Do I need an internet connection?", "No: you can fill in, sign and generate the PDF in a basement or on sites with no signal. Reports, clients and photos stay on your device; backup to a file (Android) or iCloud (iOS) only happens if you choose it."),
             ("Do I need an account?", "No login and no cloud management system."),
             ("What data does the app collect?", "The content of your reports is not sent anywhere. The app uses RevenueCat for purchases, Sentry for technical errors and Firebase Analytics for limited usage statistics; you can turn statistics off in Settings with the “Usage statistics” switch."),
             ("Who is it for?", "Electricians, plumbers, heating engineers, builders, joiners, maintenance technicians, gardeners, site managers and freelancers working in the field.")]),
@@ -114,7 +114,7 @@ APPS = {
              ("Clientes, obras y estadísticas", "Agenda de clientes con historial, partes firmados e ingresos por mes y por cliente.")],
       plans_h="Descubre Partes de Trabajo", plans_p="Rellena un primer parte y mira el PDF antes de enviarlo.",
       plans_more="Descarga gratuita. Las funciones Pro se desbloquean con una compra en la app: los precios y contenidos se indican en la app antes de comprar.",
-      faqs=[("¿Necesito conexión a internet?", "No: rellenas, firmas y generas el PDF también en un sótano o en obras sin cobertura. Partes, clientes y fotos se quedan en tu dispositivo; la copia de seguridad en archivo o iCloud solo se hace si tú lo eliges."),
+      faqs=[("¿Necesito conexión a internet?", "No: rellenas, firmas y generas el PDF también en un sótano o en obras sin cobertura. Partes, clientes y fotos se quedan en tu dispositivo; la copia de seguridad en archivo (Android) o iCloud (iOS) solo se hace si tú lo eliges."),
             ("¿Tengo que crear una cuenta?", "No hay inicio de sesión ni sistema de gestión en la nube."),
             ("¿Qué datos recoge la app?", "El contenido de tus partes no se envía. La app usa RevenueCat para las compras, Sentry para errores técnicos y Firebase Analytics para estadísticas de uso limitadas; puedes desactivarlas en Ajustes con el interruptor «Estadísticas de uso»."),
             ("¿Para quién es?", "Electricistas, fontaneros, instaladores de calefacción, albañiles, carpinteros, técnicos de mantenimiento, jardineros, jefes de obra y autónomos que trabajan en campo.")]),
@@ -599,6 +599,10 @@ def page(slug, lang):
           <a href="https://www.instagram.com/kharonte.appdev/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <span>·</span>
           <a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://x.com/kharonteAppDev" target="_blank" rel="noopener noreferrer me">X</a>
+          <span>·</span>
+          <a href="https://www.fiverr.com/davide_mib" target="_blank" rel="noopener noreferrer me">Fiverr</a>
         </div>
       </div>
       <div class="footer-freelance-note">{u["custom"]}</div>

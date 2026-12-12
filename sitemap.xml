@@ -1013,4 +1013,106 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://kharonte.dev/contatti.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/contatti.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/contacto.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/contatti.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/en/contact.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/contatti.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/contacto.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/contatti.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/es/contacto.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/contatti.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/contacto.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/contatti.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/flipeven/support.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/padel-match-manager/support.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/modello-scheda-intervento/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/modello-scheda-intervento/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/modello-scheda-intervento/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/modello-scheda-intervento/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/modello-scheda-intervento/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/modello-scheda-intervento/en/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/modello-scheda-intervento/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/modello-scheda-intervento/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/modello-scheda-intervento/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/modello-scheda-intervento/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/guide/modello-scheda-intervento/es/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/modello-scheda-intervento/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/modello-scheda-intervento/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/modello-scheda-intervento/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/modello-scheda-intervento/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/rapportini-facili/posatori/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/posatori/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/posatori/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/rapportini-facili/posatori/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/posatori/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/rapportini-facili/posatori/en/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/posatori/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/posatori/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/rapportini-facili/posatori/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/posatori/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/rapportini-facili/posatori/es/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/posatori/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/posatori/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/rapportini-facili/posatori/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/posatori/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

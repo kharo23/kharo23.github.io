@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-  <title>Work Orders: Field Reports — Job reports in PDF</title>
-  <meta name="description" content="Job reports in PDF for tradespeople and technicians: hours, materials, photos and the client’s on-screen signature. Works offline.">
+  <title>Work Orders: Field Reports — Job sheets with signature</title>
+  <meta name="description" content="Job sheets and work orders in PDF for tradespeople and technicians: hours, materials, before/after photos and the client’s on-screen signature. Works offline.">
   <link rel="canonical" href="https://kharonte.dev/rapportini-facili/en/">
   <link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/">
   <link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/en/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Work Orders: Field Reports">
   <meta property="og:title" content="Work Orders: Field Reports — Job reports with signature and photos">
-  <meta property="og:description" content="Job reports in PDF for tradespeople and technicians: hours, materials, photos and the client’s on-screen signature. Works offline.">
+  <meta property="og:description" content="Job sheets and work orders in PDF for tradespeople and technicians: hours, materials, before/after photos and the client’s on-screen signature. Works offline.">
   <meta property="og:url" content="https://kharonte.dev/rapportini-facili/en/">
   <meta property="og:image" content="https://kharonte.dev/assets/og/rapportini-facili-en.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -24,7 +24,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Work Orders: Field Reports — Hours, photos and signatures in PDF">
-  <meta name="twitter:description" content="Job reports in PDF for tradespeople and technicians: hours, materials, photos and the client’s on-screen signature. Works offline.">
+  <meta name="twitter:description" content="Job sheets and work orders in PDF for tradespeople and technicians: hours, materials, before/after photos and the client’s on-screen signature. Works offline.">
   <meta name="twitter:image" content="https://kharonte.dev/assets/og/rapportini-facili-en.jpg">
   <meta name="twitter:image:alt" content="The signed report, before you leave the job site.">
   <link rel="icon" href="../icon.png">
@@ -91,6 +91,14 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I use it with several technicians in my company?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes: each technician installs the app on their own phone and fills in their own job sheets, with the company logo on the PDF. Data stays on each person’s device: there is no shared archive and no sync between devices. For particular company needs, write to me."
+      }
+    },
     {
       "@type": "Question",
       "name": "Do I need an internet connection?",
@@ -166,7 +174,7 @@
   <header class="site-nav">
     <nav class="container nav-inner" aria-label="Main navigation">
       <a class="brand-wrapper" href="./">
-        <img class="brand-logo-img" src="../icon.png" width="36" height="36" alt="">
+        <img class="brand-logo-img" src="/assets/app-icons/rapportini-128.webp" width="36" height="36" alt="">
         <span class="brand-name">Work Orders: Field Reports</span>
       </a>
       <ul class="nav-links" id="primary-nav-links">
@@ -211,7 +219,7 @@
     <ul class="v2-facts"><li>iOS and Android</li><li>Works offline</li><li>No account</li><li>Free to download, Pro in-app</li></ul>
     <!-- /v2:facts -->
 
-        <p class="wellness-note">Work Orders is a personal organisation tool: it does not issue legal certifications or replace official registers or documents.</p>
+        <p class="wellness-note">Work Orders is an organisation tool: it does not issue legal certifications or replace official registers or documents.</p>
         </div>
         <div class="hero-visual">
           <img class="hero-screenshot" src="../screenshot-en.webp" alt="Work Orders screenshot: hours worked, reports to sign and recent jobs" width="300" height="650" loading="eager">
@@ -271,7 +279,7 @@
           </article>
           <article class="bento-card col-4">
             <span class="feature-number">02</span>
-            <h3 class="bento-title">On-screen signature</h3>
+            <h3 class="bento-title">Client’s on-screen signature</h3>
             <p class="bento-text">The client or site manager signs directly on your phone or tablet.</p>
           </article>
           <article class="bento-card col-4">
@@ -329,6 +337,17 @@
       <h2 class="v2-h2">Built for people who work like this.</h2>
       <ul class="v2-chips"><li>Electricians and installers</li><li>Plumbers and boiler/HVAC installers</li><li>Builders and renovators</li><li>Lift and plant maintenance technicians</li><li>Joiners, carpenters and locksmiths</li><li>Gardeners and grounds maintenance</li><li>Site managers and freelancers</li></ul>
     </section>
+    <section class="container" id="aziende">
+      <div class="product-plans v2-privacy">
+        <div>
+          <span class="section-label">FOR COMPANIES AND TEAMS</span>
+          <h2>For companies and teams of technicians</h2>
+          <p>Several technicians or fitters? Each one installs the app from their own store and fills in their own job sheets and work orders: the PDF carries your company logo and the client’s signature, ready to send from the job site.</p>
+          <a href="mailto:kharonte.appdev@gmail.com?subject=Work%20Orders%20for%20my%20company" class="hub-link">Write to me about a company need →</a>
+        </div>
+        <ul class="v2-checks"><li>Each technician uses their own copy of the app: data stays on their phone. There is no shared archive and no sync between devices.</li><li>Company logo and details are set on each technician’s app, so every PDF looks the same.</li><li>Client signature on screen and a PDF ready at once, even without a connection.</li></ul>
+      </div>
+    </section>
     <section class="container" id="dati-e-privacy">
       <div class="product-plans v2-privacy">
         <div>
@@ -363,6 +382,10 @@
           <h2 class="section-title">Frequently asked questions</h2>
         </div>
         <div class="faq-accordion-group">
+          <details class="product-faq">
+            <summary>Can I use it with several technicians in my company?</summary>
+            <p>Yes: each technician installs the app on their own phone and fills in their own job sheets, with the company logo on the PDF. Data stays on each person’s device: there is no shared archive and no sync between devices. For particular company needs, write to me.</p>
+          </details>
           <details class="product-faq">
             <summary>Do I need an internet connection?</summary>
             <p>No: you can fill in, sign and generate the PDF in a basement or on sites with no signal. Reports, clients and photos stay on your device; backup to a file or iCloud only happens if you choose it.</p>
@@ -438,7 +461,7 @@
       <div class="footer-columns-grid">
         <div>
           <a class="brand-wrapper" href="./">
-            <img src="../icon.png" class="brand-logo-img" alt="" width="36" height="36">
+            <img src="/assets/app-icons/rapportini-128.webp" class="brand-logo-img" alt="" width="36" height="36">
             <span class="brand-name">Work Orders: Field Reports</span>
           </a>
           <p class="footer-bio-p">An app by Kharonte Studio.</p>

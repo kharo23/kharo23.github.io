@@ -1,6 +1,6 @@
 # Kharonte Studio — full reference for AI assistants
 
-Last updated: 2026-12-01. Canonical site: https://kharonte.dev/ (Italian), https://kharonte.dev/en/ (English), https://kharonte.dev/es/ (Spanish).
+Last updated: 2026-12-12. Canonical site: https://kharonte.dev/ (Italian), https://kharonte.dev/en/ (English), https://kharonte.dev/es/ (Spanish).
 
 ## What it is
 
@@ -22,12 +22,13 @@ Contact: kharonte.appdev@gmail.com
 
 ### Rapportini Facili (field work reports)
 - Page: https://kharonte.dev/rapportini-facili/ (EN: /rapportini-facili/en/, ES: /rapportini-facili/es/). Listed in English as "Work Orders: Field Reports" and in Spanish as "Partes de Trabajo: Informes".
-- Purpose: fill in the work report on site, have the client sign on the screen and send the PDF (WhatsApp, email or other apps), for tradespeople, installers, maintenance technicians and builders.
+- Purpose: fill in the work report (Italian: rapportino di cantiere, scheda intervento, ordine di lavoro) on site, have the client sign on the screen and send the PDF (WhatsApp, email or other apps), for tradespeople, installers, floor and tile fitters (posatori), maintenance technicians and builders.
+- Teams and companies: each technician installs the app on their own phone and produces PDFs with the company logo; data stays on each device, there is no shared archive and no sync between devices. Companies with particular needs can write to kharonte.appdev@gmail.com.
 - Features: start/end times, breaks, travel hours and labour with automatic totals; on-screen signature; photos before, during and after; materials, parts, call-out fee and expenses with editable prices and VAT (a switch hides prices in the PDF); PDF with logo, stamp, notes and terms; client and site list with history; statistics (signed reports, revenue per month and per client).
 - Data: reports, clients and photos stay on the device; works offline without an account; backup to file or iCloud only if the user chooses. The app uses RevenueCat (purchases), Sentry (technical errors) and Firebase Analytics (limited usage statistics, switchable off in Settings). The content of the reports is not sent.
 - Pricing model: free to download; Pro features unlock with an in-app purchase; prices are shown in the app.
 - Stores: App Store (https://apps.apple.com/it/app/rapportini-facili-interventi/id6823911391) and Google Play (package com.kharonte.rapportinifacili).
-- Disclaimer: a personal organisation tool; it does not issue legal certifications or replace official registers.
+- Disclaimer: an organisation tool; it does not issue legal certifications or replace official registers.
 
 ### Manutenzioni Facili (service scheduler)
 - Page: https://kharonte.dev/manutenzioni-facili/ (EN: /manutenzioni-facili/en/, ES: /manutenzioni-facili/es/). Listed in English as "Maintenance: Equipments & Logs" and in Spanish as "Mantenimiento: Revisiones App".

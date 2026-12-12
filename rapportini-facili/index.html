@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-  <title>Rapportini Facili — Rapportini di cantiere in PDF</title>
-  <meta name="description" content="Rapportini di cantiere in PDF per artigiani e tecnici: ore, materiali, foto e firma del cliente sullo schermo. Funziona anche offline.">
+  <title>Rapportini Facili — Schede intervento con firma in PDF</title>
+  <meta name="description" content="Schede intervento e rapportini di cantiere in PDF: ore, materiali, foto prima/dopo e firma del cliente sullo schermo. Funziona anche offline.">
   <link rel="canonical" href="https://kharonte.dev/rapportini-facili/">
   <link rel="alternate" hreflang="it" href="https://kharonte.dev/rapportini-facili/">
   <link rel="alternate" hreflang="en" href="https://kharonte.dev/rapportini-facili/en/">
@@ -13,8 +13,8 @@
   <link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rapportini Facili">
-  <meta property="og:title" content="Rapportini Facili — Rapportini di Cantiere con Firma e Foto">
-  <meta property="og:description" content="Rapportini di cantiere in PDF per artigiani e tecnici: ore, materiali, foto e firma del cliente sullo schermo. Funziona anche offline.">
+  <meta property="og:title" content="Rapportini Facili — Schede intervento e rapportini di cantiere con firma">
+  <meta property="og:description" content="Schede intervento e rapportini di cantiere in PDF: ore, materiali, foto prima/dopo e firma del cliente sullo schermo. Funziona anche offline.">
   <meta property="og:url" content="https://kharonte.dev/rapportini-facili/">
   <meta property="og:image" content="https://kharonte.dev/assets/og/rapportini-facili-it.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -24,7 +24,7 @@
   <meta property="og:locale" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Rapportini Facili — Interventi, ore e firme in PDF">
-  <meta name="twitter:description" content="Rapportini di cantiere in PDF per artigiani e tecnici: ore, materiali, foto e firma del cliente sullo schermo. Funziona anche offline.">
+  <meta name="twitter:description" content="Schede intervento e rapportini di cantiere in PDF: ore, materiali, foto prima/dopo e firma del cliente sullo schermo. Funziona anche offline.">
   <meta name="twitter:image" content="https://kharonte.dev/assets/og/rapportini-facili-it.jpg">
   <meta name="twitter:image:alt" content="Il rapportino firmato, prima di lasciare il cantiere.">
   <link rel="icon" href="icon.png">
@@ -91,6 +91,14 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Posso usarla con più tecnici della mia azienda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sì: ogni tecnico installa l’app sul proprio telefono e compila le proprie schede intervento, con il logo dell’azienda nel PDF. I dati restano sul dispositivo di ciascuno: non c’è un archivio condiviso né la sincronizzazione tra dispositivi. Per esigenze aziendali particolari scrivimi."
+      }
+    },
     {
       "@type": "Question",
       "name": "Serve una connessione a internet?",
@@ -166,7 +174,7 @@
   <header class="site-nav">
     <nav class="container nav-inner" aria-label="Navigazione principale">
       <a class="brand-wrapper" href="./">
-        <img class="brand-logo-img" src="icon.png" width="36" height="36" alt="">
+        <img class="brand-logo-img" src="/assets/app-icons/rapportini-128.webp" width="36" height="36" alt="">
         <span class="brand-name">Rapportini Facili</span>
       </a>
       <ul class="nav-links" id="primary-nav-links">
@@ -194,9 +202,9 @@
     <section class="hero" id="scarica">
       <div class="container hero-split">
         <div class="hero-copy">
-        <div class="pill-badge"><span class="pill-dot"></span>RAPPORTINI DI CANTIERE • FUNZIONA ANCHE SENZA RETE</div>
+        <div class="pill-badge"><span class="pill-dot"></span>SCHEDE INTERVENTO E RAPPORTINI DI CANTIERE • ANCHE SENZA RETE</div>
         <h1 class="hero-heading">Il rapportino firmato,<br><span class="hero-gradient-text">prima di lasciare il cantiere.</span></h1>
-        <p class="hero-subtext">Pensata per artigiani, impiantisti, manutentori e imprese edili: compili il rapportino di intervento in cantiere, il cliente firma sullo schermo e invii il PDF con WhatsApp, email o altre app.</p>
+        <p class="hero-subtext">Schede intervento e ordini di lavoro in PDF per artigiani, impiantisti, posatori, manutentori e imprese edili: compili in cantiere, il cliente firma sullo schermo e invii il PDF con WhatsApp, email o altre app.</p>
         <div class="store-buttons-container">
           <a class="apple-store-btn" href="https://apps.apple.com/it/app/id6823911391?ct=kharo23_site" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 170 170" aria-hidden="true"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.7-3.04-7.6-7.7-11.73-13.97-6.03-9.12-10.74-19.14-14.13-30.04-3.39-10.9-5.09-21.36-5.09-31.39 0-14.54 3.73-26.6 11.19-36.19 7.46-9.58 17.06-14.49 28.8-14.73 4.89 0 10.5 1.25 16.84 3.76 6.34 2.51 10.37 3.82 12.1 3.93 1.83-.11 5.96-1.42 12.39-3.93 6.43-2.51 11.94-3.71 16.53-3.6 12.24.47 22.18 4.7 29.83 12.71-10.88 6.64-16.19 15.75-15.93 27.32.26 9.07 3.66 16.84 10.2 23.3 6.54 6.46 14.35 10.08 23.42 10.87-2.3 6.84-5.14 13.88-8.52 21.11zM119.22 31.84c0-7.39 2.65-14.3 7.94-20.73 5.3-6.43 11.89-10.42 19.78-11.96.22 1.3.33 2.45.33 3.44 0 7.33-2.73 14.39-8.2 21.17-5.46 6.78-12.18 10.71-20.17 11.8-.22-1.08-.34-2.32-.34-3.72z"/></svg>
@@ -211,7 +219,7 @@
     <ul class="v2-facts"><li>iOS e Android</li><li>Funziona offline</li><li>Nessun account</li><li>Gratis da scaricare, Pro in-app</li></ul>
     <!-- /v2:facts -->
 
-        <p class="wellness-note">Rapportini Facili è uno strumento organizzativo personale: non emette certificazioni legali né sostituisce registri o documenti ufficiali.</p>
+        <p class="wellness-note">Rapportini Facili è uno strumento organizzativo: non emette certificazioni legali né sostituisce registri o documenti ufficiali.</p>
         </div>
         <div class="hero-visual">
           <img class="hero-screenshot" src="screenshot-it.webp" alt="Schermata di Rapportini Facili: ore lavorate, rapportini da firmare e interventi recenti" width="300" height="650" loading="eager">
@@ -261,7 +269,7 @@
       <div class="container">
         <div class="section-title-area">
           <span class="section-label">DENTRO RAPPORTINI FACILI</span>
-          <h2 class="section-title">Tutto il rapportino, dal telefono.</h2>
+          <h2 class="section-title">Scheda intervento e rapportino, tutto dal telefono.</h2>
         </div>
         <div class="bento-grid">
           <article class="bento-card col-4">
@@ -271,7 +279,7 @@
           </article>
           <article class="bento-card col-4">
             <span class="feature-number">02</span>
-            <h3 class="bento-title">Firma sullo schermo</h3>
+            <h3 class="bento-title">Firma del cliente sullo schermo</h3>
             <p class="bento-text">Il cliente o il responsabile di cantiere firma direttamente sul tuo smartphone o tablet.</p>
           </article>
           <article class="bento-card col-4">
@@ -326,8 +334,19 @@
     </section>
     <section class="container v2-who" id="per-chi">
       <span class="section-label">PER CHI È</span>
-      <h2 class="v2-h2">Fatta per chi lavora così.</h2>
-      <ul class="v2-chips"><li>Elettricisti e impiantisti</li><li>Idraulici e installatori caldaie/clima</li><li>Edilizia e ristrutturazioni</li><li>Manutentori di ascensori e impianti</li><li>Serramentisti, falegnami e fabbri</li><li>Giardinieri e manutenzione del verde</li><li>Capicantiere e liberi professionisti</li></ul>
+      <h2 class="v2-h2">Fatta per tecnici, posatori e squadre.</h2>
+      <ul class="v2-chips"><li>Elettricisti e impiantisti</li><li>Idraulici e installatori caldaie/clima</li><li>Edilizia e ristrutturazioni</li><li>Manutentori di ascensori e impianti</li><li>Serramentisti, falegnami e fabbri</li><li>Posatori e installatori</li><li>Giardinieri e manutenzione del verde</li><li>Capicantiere e liberi professionisti</li></ul>
+    </section>
+    <section class="container" id="aziende">
+      <div class="product-plans v2-privacy">
+        <div>
+          <span class="section-label">PER AZIENDE E SQUADRE</span>
+          <h2>Per aziende e squadre di tecnici</h2>
+          <p>Hai più tecnici o posatori? Ognuno installa l’app dal proprio store e compila le proprie schede intervento e ordini di lavoro: il PDF esce con il logo dell’azienda e la firma del cliente, pronto da inviare dal cantiere.</p>
+          <a href="mailto:kharonte.appdev@gmail.com?subject=Rapportini%20Facili%20per%20la%20mia%20azienda" class="hub-link">Scrivimi per un’esigenza aziendale →</a>
+        </div>
+        <ul class="v2-checks"><li>Ogni tecnico usa la propria copia dell’app: i dati restano sul suo telefono. Non c’è un archivio condiviso né la sincronizzazione tra dispositivi.</li><li>Logo e dati dell’azienda si impostano sull’app di ciascun tecnico, così tutti i PDF hanno lo stesso aspetto.</li><li>Firma del cliente sullo schermo e PDF subito pronto, anche senza rete.</li></ul>
+      </div>
     </section>
     <section class="container" id="dati-e-privacy">
       <div class="product-plans v2-privacy">
@@ -363,6 +382,10 @@
           <h2 class="section-title">Domande frequenti</h2>
         </div>
         <div class="faq-accordion-group">
+          <details class="product-faq">
+            <summary>Posso usarla con più tecnici della mia azienda?</summary>
+            <p>Sì: ogni tecnico installa l’app sul proprio telefono e compila le proprie schede intervento, con il logo dell’azienda nel PDF. I dati restano sul dispositivo di ciascuno: non c’è un archivio condiviso né la sincronizzazione tra dispositivi. Per esigenze aziendali particolari scrivimi.</p>
+          </details>
           <details class="product-faq">
             <summary>Serve una connessione a internet?</summary>
             <p>No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file o iCloud parte solo se lo scegli tu.</p>
@@ -438,7 +461,7 @@
       <div class="footer-columns-grid">
         <div>
           <a class="brand-wrapper" href="./">
-            <img src="icon.png" class="brand-logo-img" alt="" width="36" height="36">
+            <img src="/assets/app-icons/rapportini-128.webp" class="brand-logo-img" alt="" width="36" height="36">
             <span class="brand-name">Rapportini Facili</span>
           </a>
           <p class="footer-bio-p">Un’app di Kharonte Studio.</p>

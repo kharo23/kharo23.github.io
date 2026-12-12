@@ -45,7 +45,7 @@
   "description": "Cosa deve contenere un preventivo per lavori e servizi: dati, voci, imponibile, IVA, validità e accettazione, con un esempio di struttura.",
   "inLanguage": "it",
   "datePublished": "2026-10-04",
-  "dateModified": "2026-10-04",
+  "dateModified": "2026-12-12",
   "mainEntityOfPage": "https://kharonte.dev/guide/come-fare-un-preventivo/",
   "author": {
     "@id": "https://kharonte.dev/#author"
@@ -88,6 +88,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Un PDF è il formato più comune: si legge su ogni dispositivo e non si modifica per errore."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual è la differenza tra ricarico e margine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il ricarico si applica al costo, il margine si calcola sul prezzo di vendita: un ricarico del 25% dà un margine del 20%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto deve essere valido un preventivo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non c'è un numero fisso: spesso si indicano 15 o 30 giorni, tenendo conto di quanto cambiano i prezzi dei materiali."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Come gestisco i lavori non previsti?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Scrivi nel preventivo che i lavori extra verranno concordati prima di eseguirli, così il prezzo resta riferito al lavoro descritto."
       }
     }
   ]
@@ -133,7 +157,7 @@
       <div class="container">
         <div class="pill-badge"><span class="pill-dot"></span>Guide pratiche</div>
         <h1 class="hero-heading">Come fare un preventivo: cosa scrivere</h1>
-        <p class="hero-subtext">Un buon preventivo è chiaro, completo e facile da accettare. In sintesi: <strong>dati di chi lo emette e del cliente, numero e data, voci con quantità e prezzi, imponibile, IVA, totale, validità e modalità di accettazione</strong>.</p><p class="minor">Aggiornato il 4 ottobre 2026 · di Davide, Kharonte Studio</p>
+        <p class="hero-subtext">Un buon preventivo è chiaro, completo e facile da accettare. In sintesi: <strong>dati di chi lo emette e del cliente, numero e data, voci con quantità e prezzi, imponibile, IVA, totale, validità e modalità di accettazione</strong>.</p><p class="minor">Aggiornato il 12 dicembre 2026 · di Davide, Kharonte Studio</p>
       </div>
     </section>
     <section class="section-wrapper">
@@ -150,6 +174,36 @@
           <p>Se lavori nell'impiantistica, puoi anche <a href="/preventivi-facili/idraulici/esempio-preventivo-impianto-idraulico.pdf">scaricare un esempio di preventivo per intervento idraulico in PDF</a>, con dati e importi dichiarati illustrativi.</p>
         </section>
         <section class="guide-sec">
+          <h2>Quanto dettaglio mettere nelle voci</h2>
+          <p>Troppo poco dettaglio («lavori di sistemazione impianto: 1.200 €») fa nascere dubbi e richieste di sconto; troppo ne rende il preventivo illeggibile. Una regola pratica: <strong>una riga per ogni lavorazione che il cliente può riconoscere</strong> (per esempio «sostituzione miscelatore lavabo», «punto luce aggiuntivo in cucina») e una riga per i materiali più importanti, con quantità e prezzo unitario.</p>
+          <p>Le piccole voci di consumo (viti, nastri, fascette) possono stare in una riga di «materiale di consumo»; i pezzi costosi vanno sempre elencati a parte, così il cliente vede dove vanno i soldi.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Dal costo al prezzo: ricarico e margine</h2>
+          <p>Per i materiali si parte dal costo d'acquisto e si aggiunge un <strong>ricarico</strong>: prezzo = costo × (1 + ricarico). Il <strong>margine</strong> invece si calcola sul prezzo di vendita: margine = (prezzo − costo) ÷ prezzo. Sono due numeri diversi e confonderli è un errore frequente.</p>
+          <div class="landing-table-wrap" tabindex="0" role="region" aria-label="Importi e percentuali d&#x27;esempio, non indicazioni di prezzo: ogni attività fissa le proprie."><table class="landing-table"><thead><tr><th>Voce</th><th>Valore</th></tr></thead><tbody><tr><td>Costo del materiale</td><td>480,00 €</td></tr><tr><td>Ricarico del 25%</td><td>+ 120,00 €</td></tr><tr><td>Prezzo al cliente</td><td>600,00 €</td></tr><tr><td>Margine sul prezzo</td><td>20%</td></tr></tbody></table></div>
+          <p class="minor guide-note">Importi e percentuali d&#x27;esempio, non indicazioni di prezzo: ogni attività fissa le proprie.</p>
+          <p>Un ricarico del 25% corrisponde a un margine del 20%, non del 25%: chi ragiona sul margine e applica il ricarico sbagliato rischia di guadagnare meno del previsto.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Manodopera: ore, tariffa e imprevisti</h2>
+          <p>Per la manodopera stima le ore, moltiplica per la tariffa oraria e aggiungi, se li addebiti, spostamenti e diritto di chiamata. Se il lavoro ha incognite (muri da aprire, impianti non a vista), scrivilo nel preventivo e indica come verranno trattati gli imprevisti: per esempio «eventuali lavori non previsti verranno concordati prima di eseguirli».</p>
+          <p>Così il cliente sa che il prezzo vale per il lavoro descritto, e tu non devi rinegoziare a cantiere aperto.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Validità, tempi e pagamento</h2>
+          <ul><li><strong>Validità</strong>: indica una data o un numero di giorni (spesso si usano 15 o 30): i prezzi dei materiali cambiano e il preventivo non può valere per sempre.</li><li><strong>Tempi</strong>: dai una stima onesta e dichiara da che cosa dipendono (disponibilità dei materiali, accesso al cantiere).</li><li><strong>Pagamento</strong>: scrivi come e quando (acconto, saldo a fine lavori) e con quali mezzi.</li></ul>
+          <p>Per gli aspetti fiscali o contrattuali di queste condizioni rivolgiti al tuo commercialista o a un professionista.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Dopo l&#x27;invio: come seguirlo</h2>
+          <p>Un preventivo inviato e dimenticato è un'occasione persa. Scrivi al cliente il giorno dopo per sapere se lo ha ricevuto e se ha domande; se non risponde, un secondo messaggio dopo qualche giorno è normale. Tieni un elenco dei preventivi aperti, con la data di invio e la scadenza: così sai a chi scrivere e quali non valgono più.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Gli errori che fanno perdere il lavoro</h2>
+          <ul><li>Preventivo consegnato tardi, quando il cliente ha già scelto.</li><li>Voci vaghe o senza quantità, che spingono a chiedere sconti.</li><li>Nessuna indicazione di cosa è escluso, con discussioni a lavori iniziati.</li><li>Totali sbagliati o IVA dimenticata, che costringono a rifare il documento.</li><li>Nessuna scadenza, con prezzi che restano validi per sempre.</li></ul>
+        </section>
+        <section class="guide-sec">
           <h2>Consigli per farlo accettare</h2>
           <ul><li>Consegnalo il prima possibile, idealmente subito dopo il sopralluogo.</li><li>Usa un PDF ordinato con il tuo logo: dà un'immagine professionale.</li><li>Scrivi cosa è incluso e cosa no, per evitare discussioni a lavori iniziati.</li></ul>
         </section>
@@ -159,6 +213,9 @@
         <details class="product-faq"><summary>Cosa deve contenere un preventivo?</summary><p>Dati delle parti, numero e data, voci con quantità e prezzi, imponibile, IVA, totale, validità e accettazione.</p></details>
         <details class="product-faq"><summary>Il preventivo è vincolante?</summary><p>Dipende dal contenuto e dal caso: per le conseguenze legali rivolgiti a un professionista.</p></details>
         <details class="product-faq"><summary>In che formato inviarlo?</summary><p>Un PDF è il formato più comune: si legge su ogni dispositivo e non si modifica per errore.</p></details>
+        <details class="product-faq"><summary>Qual è la differenza tra ricarico e margine?</summary><p>Il ricarico si applica al costo, il margine si calcola sul prezzo di vendita: un ricarico del 25% dà un margine del 20%.</p></details>
+        <details class="product-faq"><summary>Quanto deve essere valido un preventivo?</summary><p>Non c&#x27;è un numero fisso: spesso si indicano 15 o 30 giorni, tenendo conto di quanto cambiano i prezzi dei materiali.</p></details>
+        <details class="product-faq"><summary>Come gestisco i lavori non previsti?</summary><p>Scrivi nel preventivo che i lavori extra verranno concordati prima di eseguirli, così il prezzo resta riferito al lavoro descritto.</p></details>
           </div>
         </section>
       </div>

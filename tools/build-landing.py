@@ -10,7 +10,7 @@ from guides_data import WRITING
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 R = 'https://kharonte.dev'
 LOC = {'it': 'it_IT', 'en': 'en_US', 'es': 'es_ES'}
-OGALT = {'it': 'Kharonte Studio: nove app, una sola mano', 'en': 'Kharonte Studio: nine apps, one maker', 'es': 'Kharonte Studio: nueve apps, una sola mano'}
+OGALT = {'it': 'Kharonte Studio: dieci app, una sola mano', 'en': 'Kharonte Studio: ten apps, one maker', 'es': 'Kharonte Studio: diez apps, una sola mano'}
 L = {  # etichette fisse
  'it': dict(allapps='← Tutte le app', skip='Vai al contenuto', nav='Navigazione principale', lang='Lingua', apps='Applicazioni', info='Supporto & Info', about='Chi sono', services='Servizi', support='Assistenza e FAQ', privacy='Informativa Privacy', contact='Contattami', bio="Applicazioni native indipendenti per iOS e Android. Prodotti veloci, curati nel dettaglio e senza abbonamenti nascosti.", freelance='Cerchi sviluppo software su misura o un progetto custom?', write='Scrivimi', home='Home'),
  'en': dict(allapps='← All apps', skip='Skip to content', nav='Main navigation', lang='Language', apps='Applications', info='Support & Info', about='About', services='Services', support='Support & FAQ', privacy='Privacy Policy', contact='Contact me', bio="Independent native apps for iOS and Android. Fast, carefully crafted products with no hidden subscriptions.", freelance='Looking for custom software development or a bespoke project?', write='Get in touch', home='Home'),

@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <title>Wynd — Transcrire réunions et notes vocales, sur le téléphone</title>
+  <meta name="description" content="Enregistrez réunions, cours et notes vocales : transcription, interlocuteurs, résumés et actions par IA sur votre téléphone. Sans compte, l’audio ne va pas dans le cloud.">
+  <link rel="canonical" href="https://kharonte.dev/wynd/fr/">
+  <link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/">
+  <link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/">
+  <link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/">
+  <link rel="alternate" hreflang="fr" href="https://kharonte.dev/wynd/fr/">
+  <link rel="alternate" hreflang="de" href="https://kharonte.dev/wynd/de/">
+  <link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wynd">
+  <meta property="og:title" content="Wynd — Enregistreur avec transcription et résumés IA sur le téléphone">
+  <meta property="og:description" content="Enregistrez réunions, cours et notes vocales : transcription, interlocuteurs, résumés et actions par IA sur votre téléphone. Sans compte, l’audio ne va pas dans le cloud.">
+  <meta property="og:url" content="https://kharonte.dev/wynd/fr/">
+  <meta property="og:image" content="https://kharonte.dev/assets/og/wynd-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Réunions et notes vocales, transcrites sur votre téléphone.">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wynd — Réunions et notes vocales transcrites sur votre téléphone">
+  <meta name="twitter:description" content="Enregistrez réunions, cours et notes vocales : transcription, interlocuteurs, résumés et actions par IA sur votre téléphone. Sans compte, l’audio ne va pas dans le cloud.">
+  <meta name="twitter:image" content="https://kharonte.dev/assets/og/wynd-en.jpg">
+  <meta name="twitter:image:alt" content="Réunions et notes vocales, transcrites sur votre téléphone.">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#06080e">
+  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="../screenshot-en.webp">
+  <link rel="stylesheet" href="../../style.css?v=20260924e">
+  <link rel="stylesheet" href="../../products.css?v=20261212w">
+  <link rel="stylesheet" href="../../site.css?v=1">
+  <script src="../../products.js?v=20260924e" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://kharonte.dev/wynd/fr/#app",
+  "name": "Wynd",
+  "url": "https://kharonte.dev/wynd/fr/",
+  "description": "Enregistrez réunions, cours et notes vocales : transcription, interlocuteurs, résumés et actions par IA sur votre téléphone. Sans compte, l’audio ne va pas dans le cloud.",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "inLanguage": "fr",
+  "image": "https://kharonte.dev/wynd/icon.png",
+  "screenshot": "https://kharonte.dev/wynd/screenshot-en.webp",
+  "featureList": [
+    "Enregistrement écran éteint",
+    "Transcription sur votre téléphone",
+    "Reconnaissance des interlocuteurs",
+    "Résumé, décisions et actions",
+    "Carte mentale et chapitres",
+    "Interrogez vos archives et comparez"
+  ],
+  "downloadUrl": "https://apps.apple.com/app/id6841507800",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://kharonte.dev/#org",
+    "name": "Kharonte Studio",
+    "url": "https://kharonte.dev/",
+    "sameAs": [
+      "https://www.tiktok.com/@kharonteappdev",
+      "https://www.instagram.com/kharonte.appdev/",
+      "https://github.com/kharo23"
+    ]
+  },
+  "publisher": {
+    "@id": "https://kharonte.dev/#org"
+  }
+}
+  </script>
+  <meta name="apple-itunes-app" content="app-id=6841507800">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Faut-il une connexion internet ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Seulement la première fois, pour télécharger les modèles d’IA (quelques centaines de Mo, depuis huggingface.co). Ensuite, transcription et résumés fonctionnent hors ligne."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mon audio part-il sur un serveur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : enregistrements, transcriptions et résumés restent sur l’appareil, sauf si vous choisissez de les exporter ou de les partager. L’app peut envoyer de façon anonyme des rapports d’erreurs (Sentry) et quelques événements liés à l’achat Pro (Firebase Analytics) ; vous pouvez les désactiver dans les réglages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il créer un compte ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : ni connexion ni cloud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dans quelles langues fonctionne-t-elle ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’interface est en italien, anglais, espagnol, français et allemand ; résumés et réponses de l’IA sont rédigés dans la langue de l’enregistrement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sur quels appareils est-elle disponible ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sur iPhone et iPad, depuis l’App Store. La version Android est en test et n’est pas encore publique."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="../../hub-interactions.js?v=20260924e" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://kharonte.dev/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wynd",
+      "item": "https://kharonte.dev/wynd/fr/"
+    }
+  ]
+}
+  </script>
+  <script src="../../site.js?v=1" defer></script>
+  <script src="/lang-auto.js"></script>
+</head>
+<body class="product-page wynd">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <div class="hero-mesh" aria-hidden="true">
+    <div class="hero-mesh-blob b1"></div>
+    <div class="hero-mesh-blob b2"></div>
+    <div class="hero-mesh-blob b3"></div>
+    <div class="hero-mesh-blob b4"></div>
+    <div class="hero-mesh-blob b5"></div>
+    <div class="hero-mesh-blob b6"></div>
+  </div>
+  <div class="hero-spotlight" aria-hidden="true"></div>
+
+  <header class="site-nav">
+    <nav class="container nav-inner" aria-label="Navigation principale">
+      <a class="brand-wrapper" href="./">
+        <img class="brand-logo-img" src="/assets/app-icons/wynd-128.webp" width="36" height="36" alt="">
+        <span class="brand-name">Wynd</span>
+      </a>
+      <ul class="nav-links" id="primary-nav-links">
+        <li><a class="nav-item-link" href="#funzionalita">Fonctionnalités</a></li>
+        <li><a class="nav-item-link" href="#faq">FAQ</a></li>
+      <li class="nav-links-lang-item"><div class="lang-switch" aria-label="Lingua / Language / Idioma">
+          <a href="../" class="lang-link">IT</a>
+          <a href="../en/" class="lang-link">EN</a>
+          <a href="../es/" class="lang-link">ES</a>
+          <a href="./" class="lang-link active" aria-current="page">FR</a>
+          <a href="../de/" class="lang-link">DE</a>
+        </div></li>
+      </ul>
+      <button class="nav-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links" aria-label="Ouvrir le menu">
+        <span class="nav-menu-toggle-bar"></span>
+        <span class="nav-menu-toggle-bar"></span>
+        <span class="nav-menu-toggle-bar"></span>
+      </button>
+      <div class="nav-right-group">
+        <div class="lang-switch" aria-label="Lingua / Language / Idioma">
+          <a href="../" class="lang-link">IT</a>
+          <a href="../en/" class="lang-link">EN</a>
+          <a href="../es/" class="lang-link">ES</a>
+          <a href="./" class="lang-link active" aria-current="page">FR</a>
+          <a href="../de/" class="lang-link">DE</a>
+        </div>
+        <a class="hub-link" href="../../fr/">Toutes les apps ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="scarica">
+      <div class="container hero-split">
+        <div class="hero-copy">
+        <div class="pill-badge"><span class="pill-dot"></span>TRANSCRIPTION ET IA SUR LE TÉLÉPHONE • SANS COMPTE</div>
+        <h1 class="hero-heading">Réunions et notes vocales,<br><span class="hero-gradient-text">transcrites sur votre téléphone.</span></h1>
+        <p class="hero-subtext">Enregistrez même écran éteint et obtenez transcription, interlocuteurs, résumé et actions à faire. La transcription et l’IA s’exécutent sur l’appareil : votre audio n’est envoyé à aucun serveur.</p>
+        <div class="store-buttons-container">
+          <a class="apple-store-btn" href="https://apps.apple.com/app/id6841507800?ct=kharo23_site" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 170 170" aria-hidden="true"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.7-3.04-7.6-7.7-11.73-13.97-6.03-9.12-10.74-19.14-14.13-30.04-3.39-10.9-5.09-21.36-5.09-31.39 0-14.54 3.73-26.6 11.19-36.19 7.46-9.58 17.06-14.49 28.8-14.73 4.89 0 10.5 1.25 16.84 3.76 6.34 2.51 10.37 3.82 12.1 3.93 1.83-.11 5.96-1.42 12.39-3.93 6.43-2.51 11.94-3.71 16.53-3.6 12.24.47 22.18 4.7 29.83 12.71-10.88 6.64-16.19 15.75-15.93 27.32.26 9.07 3.66 16.84 10.2 23.3 6.54 6.46 14.35 10.08 23.42 10.87-2.3 6.84-5.14 13.88-8.52 21.11zM119.22 31.84c0-7.39 2.65-14.3 7.94-20.73 5.3-6.43 11.89-10.42 19.78-11.96.22 1.3.33 2.45.33 3.44 0 7.33-2.73 14.39-8.2 21.17-5.46 6.78-12.18 10.71-20.17 11.8-.22-1.08-.34-2.32-.34-3.72z"/></svg>
+            <div class="btn-typography">
+              <span class="store-tagline">Télécharger dans l’</span>
+              <span class="store-name">App Store</span>
+            </div>
+          </a>
+          </div>
+        <p class="wellness-note">Wynd est un outil de prise de notes : les transcriptions et résumés générés par l’IA peuvent contenir des erreurs, relisez-les avant de vous y fier.</p>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-screenshot" src="../screenshot-en.webp" alt="Capture de Wynd : liste des enregistrements avec réunions, notes vocales et cours" width="300" height="650" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrapper" id="funzionalita">
+      <div class="container">
+        <div class="section-title-area">
+          <span class="section-label">DANS WYND</span>
+          <h2 class="section-title">De l’enregistrement au compte rendu.</h2>
+        </div>
+        <div class="bento-grid">
+          <article class="bento-card col-4">
+            <span class="feature-number">01</span>
+            <h3 class="bento-title">Enregistrement écran éteint</h3>
+            <p class="bento-text">Enregistrez des heures en arrière-plan avec une notification d’état ; si le téléphone s’éteint brutalement, les fichiers sont récupérés.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">02</span>
+            <h3 class="bento-title">Transcription sur votre téléphone</h3>
+            <p class="bento-text">Un modèle de reconnaissance vocale téléchargé sur l’appareil transcrit vos enregistrements sans les envoyer à un serveur.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">03</span>
+            <h3 class="bento-title">Reconnaissance des interlocuteurs</h3>
+            <p class="bento-text">Distingue qui parle, avec des couleurs et des noms modifiables, et découpe le texte en paragraphes lisibles.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">04</span>
+            <h3 class="bento-title">Résumé, décisions et actions</h3>
+            <p class="bento-text">Une IA locale extrait points clés, décisions et actions à faire, exportables vers votre calendrier (.ics) ou partageables.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">05</span>
+            <h3 class="bento-title">Carte mentale et chapitres</h3>
+            <p class="bento-text">Parcourez les longs enregistrements grâce aux chapitres par sujet et à une carte mentale de la conversation.</p>
+          </article>
+          <article class="bento-card col-4">
+            <span class="feature-number">06</span>
+            <h3 class="bento-title">Interrogez vos archives et comparez</h3>
+            <p class="bento-text">Posez des questions sur vos enregistrements ou comparez deux réunions pour voir ce qui a changé.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="piani">
+      <div class="product-plans">
+        <div>
+          <span class="section-label">PAR ICI</span>
+          <h2>Découvrir Wynd</h2>
+          <p>Enregistrez un court extrait et voyez la transcription sur votre propre téléphone.</p>
+        </div>
+        <div>
+          <h3>Envie d’aller plus loin ?</h3>
+          <p>Téléchargement gratuit, avec un modèle de transcription inclus. Les fonctions Pro se débloquent par achat intégré : prix et contenus sont indiqués dans l’app avant l’achat.</p>
+          <a href="#scarica" class="hub-link">Voir l’app sur les stores →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrapper" id="faq">
+      <div class="container">
+        <div class="section-title-area">
+          <span class="section-label">AVANT DE COMMENCER</span>
+          <h2 class="section-title">Questions fréquentes</h2>
+        </div>
+        <div class="faq-accordion-group">
+          <details class="product-faq">
+            <summary>Faut-il une connexion internet ?</summary>
+            <p>Seulement la première fois, pour télécharger les modèles d’IA (quelques centaines de Mo, depuis huggingface.co). Ensuite, transcription et résumés fonctionnent hors ligne.</p>
+          </details>
+          <details class="product-faq">
+            <summary>Mon audio part-il sur un serveur ?</summary>
+            <p>Non : enregistrements, transcriptions et résumés restent sur l’appareil, sauf si vous choisissez de les exporter ou de les partager. L’app peut envoyer de façon anonyme des rapports d’erreurs (Sentry) et quelques événements liés à l’achat Pro (Firebase Analytics) ; vous pouvez les désactiver dans les réglages.</p>
+          </details>
+          <details class="product-faq">
+            <summary>Faut-il créer un compte ?</summary>
+            <p>Non : ni connexion ni cloud.</p>
+          </details>
+          <details class="product-faq">
+            <summary>Dans quelles langues fonctionne-t-elle ?</summary>
+            <p>L’interface est en italien, anglais, espagnol, français et allemand ; résumés et réponses de l’IA sont rédigés dans la langue de l’enregistrement.</p>
+          </details>
+          <details class="product-faq">
+            <summary>Sur quels appareils est-elle disponible ?</summary>
+            <p>Sur iPhone et iPad, depuis l’App Store. La version Android est en test et n’est pas encore publique.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="global-footer">
+    <div class="container">
+      <div class="footer-columns-grid">
+        <div>
+          <a class="brand-wrapper" href="./">
+            <img src="/assets/app-icons/wynd-128.webp" class="brand-logo-img" alt="" width="36" height="36">
+            <span class="brand-name">Wynd</span>
+          </a>
+          <p class="footer-bio-p">Une app de Kharonte Studio.</p>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Explorer</h3>
+          <ul class="footer-nav-list">
+            <li><a href="#funzionalita">Fonctionnalités</a></li>
+            <li><a href="#piani">Offres et tarifs</a></li>
+            <li><a href="#scarica">Télécharger l’app</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Nos apps</h3>
+          <ul class="footer-nav-list">
+            <li><a href="../../preventivi-facili/en/">Preventivi Facili</a></li>
+            <li><a href="../../rapportini-facili/en/">Rapportini Facili</a></li>
+            <li><a href="../../manutenzioni-facili/en/">Manutenzioni Facili</a></li>
+            <li><a href="../../giustafirma/en/">Giustafirma</a></li>
+            <li><a href="../../parcella-facile/en/">Parcella Facile</a></li>
+            <li><a href="../../foodlio/fr/">Foodlio</a></li>
+            <li><a href="../../padel-match-manager/fr/">Padel Match Manager</a></li>
+            <li><a href="../../aegis/en/">Aegis</a></li>
+            <li><a href="../../flipeven/en/">FlipEven</a></li>
+            <li><a href="./">Wynd</a></li>
+            <li><a href="../../fr/">Toutes les apps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Assistance</h3>
+          <ul class="footer-nav-list">
+            <li><a href="https://kharonte.dev/wynd/privacy.html">Assistance</a></li>
+            <li><a href="https://kharonte.dev/wynd/privacy.html">Confidentialité</a></li>
+            <li><a href="mailto:kharonte.appdev@gmail.com">Me contacter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <div>© 2026 Kharonte Studio by <a href="../../fr/" style="color:var(--text-main); font-weight:600; text-decoration:none;">@kharonteAppDev</a></div>
+        <div class="footer-social-row">
+          <a href="https://www.tiktok.com/@kharonteappdev" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <span>·</span>
+          <a href="https://www.instagram.com/kharonte.appdev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <span>·</span>
+          <a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://x.com/kharonteAppDev" target="_blank" rel="noopener noreferrer me">X</a>
+          <span>·</span>
+          <a href="https://www.fiverr.com/davide_mib" target="_blank" rel="noopener noreferrer me">Fiverr</a>
+        </div>
+      </div>
+      <div class="footer-freelance-note">Un projet ou une idée d’app ? Parlez-m’en. <a href="mailto:kharonte.appdev@gmail.com?subject=Projet">Écrivez-moi</a>.</div>
+    </div>
+  </footer>
+</body>
+</html>

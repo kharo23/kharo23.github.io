@@ -33,7 +33,7 @@ TR = [
  ('<span class="w">Dieci app.</span>', '<span class="w">Ten apps.</span>', '<span class="w">Diez apps.</span>'),
  ('<span class="w">Una sola <em>mano.</em></span>', '<span class="w">One <em>maker.</em></span>', '<span class="w">Una sola <em>mano.</em></span>'),
  ('<strong>Design, codice, store. Tutto da solo.</strong> Dieci prodotti reali per lavoro, sport e benessere. Non ti chiedo di crederci: qui sotto ne puoi provare cinque dal vivo.',
-  '<strong>Design, code, store. All by myself.</strong> Nine real products for work, sport and wellbeing. I won\'t ask you to take my word for it: down below, you can try five of them live.',
+  '<strong>Design, code, store. All by myself.</strong> Ten real products for work, sport and wellbeing. I won\'t ask you to take my word for it: down below, you can try five of them live.',
   '<strong>Diseño, código, tiendas. Todo en solitario.</strong> Diez productos reales para trabajo, deporte y bienestar. No te pido que me creas: aquí abajo puedes probar cinco en directo.'),
  ('Prova le app <span', 'Try the apps <span', 'Prueba las apps <span'),
  ('Il codice su GitHub ↗', 'Code on GitHub ↗', 'El código en GitHub ↗'),
@@ -315,12 +315,12 @@ def build(lang, cfg):
     s = s.replace('<meta property="og:url" content="https://kharonte.dev/">', f'<meta property="og:url" content="{cfg["canon"]}">')
     s = s.replace('<meta property="og:locale" content="it_IT">', f'<meta property="og:locale" content="{cfg["locale"]}">')
     # selettore lingua
-    old = '<a href="./" class="on" aria-current="page">IT</a><a href="./en/">EN</a><a href="./es/">ES</a>'
+    old = '<a href="./" class="on" aria-current="page">IT</a><a href="./en/">EN</a><a href="./es/">ES</a><a href="./fr/">FR</a><a href="./de/">DE</a><a href="./pt/">PT</a>'
     assert old in s
     def lk(code, label):
-        href = {'it': '../', 'en': './' if lang == 'en' else '../en/', 'es': './' if lang == 'es' else '../es/'}[code]
+        href = {'it': '../', 'en': './' if lang == 'en' else '../en/', 'es': './' if lang == 'es' else '../es/', 'fr': '../fr/', 'de': '../de/', 'pt': '../pt/'}[code]
         return f'<a href="{href}"' + (' class="on" aria-current="page"' if code == lang else '') + f'>{label}</a>'
-    s = s.replace(old, lk('it', 'IT') + lk('en', 'EN') + lk('es', 'ES'))
+    s = s.replace(old, ''.join(lk(c, c.upper()) for c in ('it', 'en', 'es', 'fr', 'de', 'pt')))
     # protezione delle pagine di servizio che vivono dentro en/ e es/
     for p in ('about.html', 'support.html', 'privacy.html'):
         s = s.replace(f'href="./{p}"', f'href="@@KEEP@@{p}"')

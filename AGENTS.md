@@ -44,6 +44,12 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 ## File per crawler e assistenti (tutti nella radice, da tenere allineati)
 `robots.txt` (ricerca consentita, addestramento modelli escluso), `sitemap.xml`, `llms.txt`, `llms-full.txt`, chiave IndexNow `*.txt`, `.well-known/security.txt` (rinnovare `Expires` ogni anno).
 
+## Lingue (it, en, es + fr, de, pt)
+- Lingue base: it/en/es su tutte le pagine. Lingue aggiuntive **fr, de, pt** solo dove l'app esiste davvero in quella lingua (Foodlio fr/de/pt, Padel fr/de, Wynd fr/de) più una home per lingua (`/fr/`, `/de/`, `/pt/`). Le altre app dalle home di queste lingue rimandano alla scheda inglese. Testi in `tools/intl_data.py`.
+- Ordine dei generatori dopo una modifica: `build-home.py` → `build-wynd.py` → `build-intl.py` → `add-lang-auto.py` (poi `update-lastmod.py`, sitemap, IndexNow).
+- `lang-auto.js`: sceglie la lingua dal browser (non dall'IP: nessuna richiesta a terzi), una redirezione per sessione, solo se esiste la versione in quella lingua (link hreflang); il selettore manuale vince e viene ricordato (`localStorage kh-lang`); ignora i crawler; `?nolang` la disattiva. Non reintrodurre redirezioni lato server né geolocalizzazione tramite servizi esterni.
+- Prima di aggiungere una lingua a un'app verificare che l'app la supporti (file di localizzazione).
+
 ## Cosa non fare
 - `tools/`, `docs/`, `AGENTS.md`, `CLAUDE.md`, `README-HOME.md` e `sentry-diagnostics.md` sono esclusi dalla pubblicazione tramite `_config.yml`: non toglierli dall'elenco `exclude`, e aggiungere lì ogni nuovo file interno.
 - Non inviare form, iscrizioni o richieste a servizi esterni oltre a quelli elencati sopra senza conferma.

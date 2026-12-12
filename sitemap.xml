@@ -9,6 +9,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -19,6 +22,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -29,6 +35,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -227,6 +236,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -237,6 +249,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -247,6 +262,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -259,6 +277,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/padel-match-manager/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/padel-match-manager/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/padel-match-manager/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/padel-match-manager/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/padel-match-manager/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/padel-match-manager/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -269,6 +289,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/padel-match-manager/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/padel-match-manager/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/padel-match-manager/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/padel-match-manager/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/padel-match-manager/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/padel-match-manager/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -279,6 +301,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/padel-match-manager/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/padel-match-manager/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/padel-match-manager/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/padel-match-manager/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/padel-match-manager/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/padel-match-manager/" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -401,7 +425,7 @@
   </url>
   <url>
     <loc>https://kharonte.dev/es/privacy.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/privacy.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/privacy.html" />
@@ -989,6 +1013,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/wynd/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/wynd/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -999,6 +1025,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/wynd/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/wynd/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1009,6 +1037,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/wynd/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/wynd/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1113,6 +1143,132 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/rapportini-facili/posatori/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/rapportini-facili/posatori/" />
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/fr/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/de/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/pt/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/foodlio/fr/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/foodlio/de/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/foodlio/pt/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/foodlio/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/foodlio/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/foodlio/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/foodlio/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/foodlio/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kharonte.dev/foodlio/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/foodlio/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/padel-match-manager/fr/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/padel-match-manager/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/padel-match-manager/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/padel-match-manager/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/padel-match-manager/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/padel-match-manager/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/padel-match-manager/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/padel-match-manager/de/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/padel-match-manager/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/padel-match-manager/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/padel-match-manager/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/padel-match-manager/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/padel-match-manager/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/padel-match-manager/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/wynd/fr/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/wynd/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/wynd/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kharonte.dev/wynd/de/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kharonte.dev/wynd/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kharonte.dev/wynd/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://kharonte.dev/wynd/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kharonte.dev/wynd/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kharonte.dev/wynd/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kharonte.dev/wynd/" />
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 </urlset>

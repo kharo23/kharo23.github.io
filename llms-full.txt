@@ -130,6 +130,7 @@ Technical writing by the developer (English, on Medium: https://medium.com/@davi
 
 ## Guides for tradespeople and freelancers (new)
 
+- Guides in French, German and Portuguese: https://kharonte.dev/guide/fr/, /guide/de/, /guide/pt/ (food cost calculation; Americano padel tournament in French and German).
 - Job sheet template: https://kharonte.dev/guide/modello-scheda-intervento/en/ — fields of a job sheet, a filled-in example and a free printable PDF template (in Italian).
 - Job report: https://kharonte.dev/guide/rapportino-di-cantiere/en/ — what a job report contains, how to work out net hours and labour, with a free printable PDF template (in Italian). Related app: Rapportini Facili.
 - Equipment service scheduler: https://kharonte.dev/guide/scadenze-manutenzione-impianti/en/ — what to record per piece of equipment, how to compute the next service and reminder dates, a WhatsApp message example and a free PDF equipment sheet. Related app: Manutenzioni Facili.

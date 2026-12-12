@@ -16,6 +16,7 @@ NAMES = {"preventivi-facili": "Preventivi Facili", "rapportini-facili": "Work Or
 ICONS = {"preventivi-facili": "preventivi-128.webp", "rapportini-facili": "rapportini-128.webp", "manutenzioni-facili": "manutenzioni-128.webp", "giustafirma": "giustafirma-128.webp", "foodlio": "foodlio-128.webp",
          "padel-match-manager": "padel-128.webp", "aegis": "aegis-128.webp", "flipeven": "flipeven-128.webp", "wynd": "wynd-128.webp", "parcella-facile": "parcella-128.webp"}
 BASE_LANGS = ["it", "en", "es"]
+GL = {"fr": "Guides pratiques : food cost et tournois de padel", "de": "Praktische Ratgeber: Wareneinsatz und Padel-Turniere", "pt": "Guias práticos: custo dos pratos"}
 
 
 def langs_for(slug):  # lingue esistenti per un gruppo (slug None = home)
@@ -153,6 +154,7 @@ def home_page(lang):
         </div>
         <div class="bento-grid">
 {cards}        </div>
+        <p style="text-align:center;margin-top:28px"><a class="hub-link" href="/guide/{lang}/">{E(GL[lang])} →</a></p>
       </div>
     </section>
     <section class="section-wrapper" id="contact">

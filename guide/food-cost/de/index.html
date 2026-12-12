@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <title>Wareneinsatz berechnen: Formel und Praxisbeispiel</title>
+  <meta name="description" content="So berechnest du den Wareneinsatz eines Gerichts: Formel, Pizza-Beispiel, der Preis aus einem Ziel-Wareneinsatz und der Unterschied zwischen Marge und Gewinn.">
+  <link rel="canonical" href="https://kharonte.dev/guide/food-cost/de/">
+  <link rel="alternate" hreflang="it" href="https://kharonte.dev/guide/food-cost/">
+  <link rel="alternate" hreflang="en" href="https://kharonte.dev/guide/food-cost/en/">
+  <link rel="alternate" hreflang="es" href="https://kharonte.dev/guide/food-cost/es/">
+  <link rel="alternate" hreflang="fr" href="https://kharonte.dev/guide/food-cost/fr/">
+  <link rel="alternate" hreflang="de" href="https://kharonte.dev/guide/food-cost/de/">
+  <link rel="alternate" hreflang="pt" href="https://kharonte.dev/guide/food-cost/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://kharonte.dev/guide/food-cost/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wynd">
+  <meta property="og:title" content="Wareneinsatz berechnen: Formel und Praxisbeispiel">
+  <meta property="og:description" content="So berechnest du den Wareneinsatz eines Gerichts: Formel, Pizza-Beispiel, der Preis aus einem Ziel-Wareneinsatz und der Unterschied zwischen Marge und Gewinn.">
+  <meta property="og:url" content="https://kharonte.dev/guide/food-cost/de/">
+  <meta property="og:image" content="https://kharonte.dev/assets/og-card-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Meetings und Sprachnotizen, auf deinem Handy transkribiert.">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wareneinsatz berechnen: Formel und Praxisbeispiel">
+  <meta name="twitter:description" content="So berechnest du den Wareneinsatz eines Gerichts: Formel, Pizza-Beispiel, der Preis aus einem Ziel-Wareneinsatz und der Unterschied zwischen Marge und Gewinn.">
+  <meta name="twitter:image" content="https://kharonte.dev/assets/og-card-en.jpg">
+  <meta name="twitter:image:alt" content="Meetings und Sprachnotizen, auf deinem Handy transkribiert.">
+  <link rel="icon" href="/assets/studio-icon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#06080e">
+  <link rel="stylesheet" href="../../../style.css?v=20260924e">
+  <link rel="stylesheet" href="../../../products.css?v=20261201g">
+  <link rel="stylesheet" href="../../../site.css?v=1">
+  <script src="../../../products.js?v=20260924e" defer></script>
+  <meta name="apple-itunes-app" content="app-id=6841507800">
+  <script src="../../../hub-interactions.js?v=20260924e" defer></script>
+  <script src="../../../site.js?v=1" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://kharonte.dev/guide/food-cost/de/#article",
+  "headline": "Wareneinsatz berechnen (mit Beispiel)",
+  "description": "So berechnest du den Wareneinsatz eines Gerichts: Formel, Pizza-Beispiel, der Preis aus einem Ziel-Wareneinsatz und der Unterschied zwischen Marge und Gewinn.",
+  "inLanguage": "de",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "mainEntityOfPage": "https://kharonte.dev/guide/food-cost/de/",
+  "author": {
+    "@id": "https://kharonte.dev/#author"
+  },
+  "publisher": {
+    "@id": "https://kharonte.dev/#org"
+  },
+  "image": "https://kharonte.dev/assets/og-card-en.jpg",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Foodlio",
+    "url": "https://kharonte.dev/foodlio/de/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie lautet die Formel für den Wareneinsatz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zutatenkosten pro Portion geteilt durch den Verkaufspreis ohne Steuer, mal 100."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wird der Wareneinsatz mit oder ohne Steuer berechnet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Auf den Preis ohne Steuer, denn die Steuer bleibt nicht beim Betrieb."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wann sollte ich ihn neu berechnen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Immer wenn sich der Preis einer wichtigen Zutat oder das Rezept ändert."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Startseite",
+      "item": "https://kharonte.dev/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ratgeber",
+      "item": "https://kharonte.dev/guide/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Wareneinsatz berechnen (mit Beispiel)",
+      "item": "https://kharonte.dev/guide/food-cost/de/"
+    }
+  ]
+}
+  </script>
+  <script src="/lang-auto.js"></script>
+</head>
+<body class="product-page wynd">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <div class="hero-mesh" aria-hidden="true">
+    <div class="hero-mesh-blob b1"></div>
+    <div class="hero-mesh-blob b2"></div>
+    <div class="hero-mesh-blob b3"></div>
+    <div class="hero-mesh-blob b4"></div>
+    <div class="hero-mesh-blob b5"></div>
+    <div class="hero-mesh-blob b6"></div>
+  </div>
+  <div class="hero-spotlight" aria-hidden="true"></div>
+
+  <header class="site-nav">
+    <nav class="container nav-inner" aria-label="Hauptnavigation">
+      <a class="brand-wrapper" href="/de/">
+        <img class="brand-logo-img" src="/assets/studio-icon.png" width="36" height="36" alt="">
+        <span class="brand-name">Kharonte <span>Studio</span></span>
+      </a>
+      <ul class="nav-links" id="primary-nav-links">
+        <li><a class="nav-item-link" href="/guide/de/">Ratgeber</a></li>
+      <li class="nav-links-lang-item"><div class="lang-switch" aria-label="Lingua / Language / Idioma">
+          <a href="/guide/food-cost/" class="lang-link">IT</a>
+          <a href="/guide/food-cost/en/" class="lang-link">EN</a>
+          <a href="/guide/food-cost/es/" class="lang-link">ES</a>
+          <a href="/guide/food-cost/fr/" class="lang-link">FR</a>
+          <a href="/guide/food-cost/de/" class="lang-link active" aria-current="page">DE</a>
+          <a href="/guide/food-cost/pt/" class="lang-link">PT</a>
+        </div></li>
+      </ul>
+      <button class="nav-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links" aria-label="Menü öffnen">
+        <span class="nav-menu-toggle-bar"></span>
+        <span class="nav-menu-toggle-bar"></span>
+        <span class="nav-menu-toggle-bar"></span>
+      </button>
+      <div class="nav-right-group">
+        <div class="lang-switch" aria-label="Lingua / Language / Idioma">
+          <a href="/guide/food-cost/" class="lang-link">IT</a>
+          <a href="/guide/food-cost/en/" class="lang-link">EN</a>
+          <a href="/guide/food-cost/es/" class="lang-link">ES</a>
+          <a href="/guide/food-cost/fr/" class="lang-link">FR</a>
+          <a href="/guide/food-cost/de/" class="lang-link active" aria-current="page">DE</a>
+          <a href="/guide/food-cost/pt/" class="lang-link">PT</a>
+        </div>
+        <a class="hub-link" href="../../../en/">Alle Apps ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="pill-badge"><span class="pill-dot"></span>Praktische Ratgeber</div>
+        <h1 class="hero-heading">So berechnest du den Wareneinsatz, mit Beispiel</h1>
+        <p class="hero-subtext">Der Wareneinsatz ist der Anteil des Verkaufspreises (ohne Steuer), der auf die Zutaten entfällt. Die Formel: <strong>Wareneinsatz % = Zutatenkosten pro Portion ÷ Verkaufspreis ohne Steuer × 100</strong>.</p><p class="minor">Aktualisiert am 12. Dezember 2026 · von Davide, Kharonte Studio</p>
+      </div>
+    </section>
+    <section class="section-wrapper">
+      <div class="container guide-body">
+        <section class="guide-sec">
+          <h2>Die drei Schritte</h2>
+          <ol><li><strong>Portionskosten.</strong> Multipliziere bei jeder Zutat die verwendete Menge mit dem Einzelpreis und addiere alles. Gibt es Verluste (z. B. beim Putzen von Gemüse), teile den Preis durch die Ausbeute: Ein Kilo mit 80 % Ausbeute kostet pro verwertbarem Kilo 25 % mehr.</li><li><strong>Preis ohne Steuer.</strong> Teile den Kartenpreis durch 1 plus Steuersatz (bei 10 %: Preis ÷ 1,10). Der geltende Satz hängt von deinem Land und deinem Fall ab: Frag deinen Steuerberater. Die Beispiele verwenden 10 %.</li><li><strong>Teilen und mit 100 multiplizieren.</strong> Das Ergebnis ist der Wareneinsatz in Prozent.</li></ol>
+        </section>
+        <section class="guide-sec">
+          <h2>Wareneinsatz-Rechner</h2>
+          <div class="food-cost-calculator" data-locale="de-DE">
+            <div class="food-calc-inputs">
+              <label>Zutatenkosten pro Portion<input type="text" inputmode="decimal" name="ingredient-cost" autocomplete="off" value="1,40" data-food-cost aria-describedby="food-calc-help"></label>
+              <label>Verkaufspreis ohne Steuer<input type="text" inputmode="decimal" name="selling-price" autocomplete="off" value="7,73" data-food-price aria-describedby="food-calc-help"></label>
+              <label>Ziel-Wareneinsatz<span class="food-calc-suffix"><input type="text" inputmode="decimal" name="target-food-cost" autocomplete="off" value="30" data-food-target aria-describedby="food-calc-help"><span aria-hidden="true">%</span></span></label>
+            </div>
+            <p class="food-calc-help" id="food-calc-help">Komma oder Punkt sind möglich. Die Werte werden in deinem Browser berechnet und weder gesendet noch gespeichert.</p>
+            <div class="food-calc-results" aria-live="polite">
+              <p><span>Berechneter Wareneinsatz</span><strong data-food-result>18,1%</strong></p>
+              <p><span>Preis ohne Steuer für das Ziel</span><strong data-food-suggested>4,67 EUR</strong></p>
+            </div>
+            <noscript><p class="minor">Ohne JavaScript nutze die oben gezeigten Formeln.</p></noscript>
+          </div>
+        </section>
+        <section class="guide-sec">
+          <h2>Beispiel: eine Pizza</h2>
+          <div class="landing-table-wrap" tabindex="0" role="region" aria-label="Erfundene Beträge zur Veranschaulichung, keine Preisliste."><table class="landing-table"><thead><tr><th>Position</th><th>Wert</th></tr></thead><tbody><tr><td>Mehl</td><td>0,25 €</td></tr><tr><td>Mozzarella</td><td>0,70 €</td></tr><tr><td>Tomate</td><td>0,25 €</td></tr><tr><td>Weitere Zutaten</td><td>0,20 €</td></tr><tr><td>Zutatenkosten</td><td>1,40 €</td></tr><tr><td>Kartenpreis (inkl. 10 % Steuer)</td><td>8,50 €</td></tr><tr><td>Preis ohne Steuer</td><td>7,73 €</td></tr><tr><td>Wareneinsatz</td><td>18,1 %</td></tr></tbody></table></div>
+          <p class="minor guide-note">Erfundene Beträge zur Veranschaulichung, keine Preisliste.</p>
+          <p>Rechnung: 1,40 ÷ 7,73 × 100 = 18,1 %.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Vom Ziel-Wareneinsatz zum Preis</h2>
+          <p>Du kannst auch vom Ziel ausgehen. <strong>Preis ohne Steuer = Zutatenkosten ÷ Ziel-Wareneinsatz.</strong> Bei 1,40 € Zutaten und 30 % Ziel: 1,40 ÷ 0,30 = 4,67 €, mit 10 % Steuer etwa 5,13 €.</p>
+          <p>Es gibt keinen einheitlichen Wert für alle Betriebe: Viele nehmen etwa 30 % als Ausgangspunkt und passen ihn an ihr Modell an.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Vorsicht: Marge ist nicht Gewinn</h2>
+          <p>Die Differenz zwischen Preis und Zutatenkosten enthält weder Personal noch Miete, Energie, Steuern oder andere Betriebskosten. Ein niedriger Wareneinsatz allein garantiert keinen rentablen Betrieb.</p>
+        </section>
+        <section class="guide-sec">
+          <h2>Häufige Fragen</h2>
+          <div class="product-faq-list">
+        <details class="product-faq"><summary>Wie lautet die Formel für den Wareneinsatz?</summary><p>Zutatenkosten pro Portion geteilt durch den Verkaufspreis ohne Steuer, mal 100.</p></details>
+        <details class="product-faq"><summary>Wird der Wareneinsatz mit oder ohne Steuer berechnet?</summary><p>Auf den Preis ohne Steuer, denn die Steuer bleibt nicht beim Betrieb.</p></details>
+        <details class="product-faq"><summary>Wann sollte ich ihn neu berechnen?</summary><p>Immer wenn sich der Preis einer wichtigen Zutat oder das Rezept ändert.</p></details>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section class="section-wrapper"><div class="container"><article class="bento-card col-12 about-cta-banner" style="text-align:center;"><h2 class="about-cta-title">In der App ausprobieren: Foodlio</h2><p class="guide-stores"><a class="cta-btn-secondary" href="https://apps.apple.com/app/idhttps://apps.apple.com/app/id6777711571?ct=kharo23_guide" target="_blank" rel="noopener noreferrer">App Store</a><a class="cta-btn-secondary" href="https://play.google.com/store/apps/details?id=com.kharonte.food_cost_pro&amp;hl=de&amp;referrer=utm_source%3Dkharo23_site%26utm_medium%3Dguide%26utm_campaign%3Dfood-cost" target="_blank" rel="noopener noreferrer">Google Play</a></p><p class="minor">Mehr erfahren:</p><ul class="landing-links"><li><a href="/foodlio/de/">Foodlio</a></li><li><a href="/guide/torneo-americano-padel/de/">Padel-Turnier im Americano-Modus: Regeln und Runden</a></li><li><a href="/guide/de/">Alle Ratgeber</a></li></ul></article></div></section>
+    <script src="/guide-calculator.js?v=20261009" defer></script>
+  </main>
+
+  <footer class="global-footer">
+    <div class="container">
+      <div class="footer-columns-grid">
+        <div>
+          <a class="brand-wrapper" href="/de/">
+            <img src="/assets/studio-icon.png" class="brand-logo-img" alt="" width="36" height="36">
+            <span class="brand-name">Kharonte <span>Studio</span></span>
+          </a>
+          <p class="footer-bio-p">Eine App von Kharonte Studio.</p>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Entdecken</h3>
+          <ul class="footer-nav-list">
+            <li><a href="#funzionalita">Funktionen</a></li>
+            <li><a href="#piani">Preise und Pläne</a></li>
+            <li><a href="#scarica">App laden</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Unsere Apps</h3>
+          <ul class="footer-nav-list">
+            <li><a href="../../../preventivi-facili/en/">Preventivi Facili</a></li>
+            <li><a href="../../../rapportini-facili/en/">Rapportini Facili</a></li>
+            <li><a href="../../../manutenzioni-facili/en/">Manutenzioni Facili</a></li>
+            <li><a href="../../../giustafirma/en/">Giustafirma</a></li>
+            <li><a href="../../../parcella-facile/en/">Parcella Facile</a></li>
+            <li><a href="../../../foodlio/en/">Foodlio</a></li>
+            <li><a href="../../../padel-match-manager/en/">Padel Match Manager</a></li>
+            <li><a href="../../../aegis/en/">Aegis</a></li>
+            <li><a href="../../../flipeven/en/">FlipEven</a></li>
+            <li><a href="../../../en/">Alle Apps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-nav-header">Support</h3>
+          <ul class="footer-nav-list">
+            <li><a href="https://kharonte.dev/wynd/privacy.html">Support</a></li>
+            <li><a href="https://kharonte.dev/wynd/privacy.html">Datenschutz</a></li>
+            <li><a href="mailto:kharonte.appdev@gmail.com">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <div>© 2026 Kharonte Studio by <a href="../../../en/" style="color:var(--text-main); font-weight:600; text-decoration:none;">@kharonteAppDev</a></div>
+        <div class="footer-social-row">
+          <a href="https://www.tiktok.com/@kharonteappdev" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <span>·</span>
+          <a href="https://www.instagram.com/kharonte.appdev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <span>·</span>
+          <a href="https://github.com/kharo23" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://x.com/kharonteAppDev" target="_blank" rel="noopener noreferrer me">X</a>
+          <span>·</span>
+          <a href="https://www.fiverr.com/davide_mib" target="_blank" rel="noopener noreferrer me">Fiverr</a>
+        </div>
+      </div>
+      <div class="footer-freelance-note">Ein Projekt oder eine App-Idee? Erzähl mir davon. <a href="mailto:kharonte.appdev@gmail.com?subject=Projekt">Schreib mir</a>.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -13,6 +13,7 @@ APPS = [  # slug, nome, riga, icona, App Store, pacchetto Play, pagina del sito
     ("saltworth", "Saltworth", "Food cost e margini di ogni ricetta", "assets/app-icons/saltworth-128.webp", "https://apps.apple.com/it/app/id6777711571", "com.kharonte.food_cost_pro", "/saltworth/"),
     ("padel", "Padel Match Manager", "Tornei di padel, punteggi e classifica", "assets/app-icons/padel-128.webp", "https://apps.apple.com/it/app/id6775152321", "it.kharonte.padel_tournament_organizer", "/padel-match-manager/"),
     ("aegis", "Aegis", "Respiro guidato e meditazioni (non è un dispositivo medico)", "assets/app-icons/aegis-128.webp", "https://apps.apple.com/it/app/id6791089198", "com.mindfulspace.mindful_space", "/aegis/"),
+    ("wynd", "Wynd", "Riunioni e vocali trascritti sul telefono (solo iPhone e iPad)", "assets/app-icons/wynd-128.webp", "https://apps.apple.com/it/app/id6841507800", None, "/wynd/"),
 ]
 CHANNELS = {"ig": "instagram", "tiktok": "tiktok"}
 CSS = """*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:#06080e;color:#eef1f7;font:16px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
@@ -25,10 +26,11 @@ footer{margin-top:24px;color:#8a92a8;font-size:.82rem}footer a{color:#aab2c5}"""
 def page(slug, label):
     cards = []
     for s, name, line, icon, ios, pkg, site in APPS:
-        ct = f"{label[:2]}_{s}"
-        play = f"https://play.google.com/store/apps/details?id={pkg}&hl=it&referrer=utm_source%3D{label}%26utm_medium%3Dbio%26utm_campaign%3D{s}"
+        k = "foodlio" if s == "saltworth" else s  # etichetta di tracciamento invariata dopo il cambio nome
+        ct = f"{label[:2]}_{k}"
+        play = f"https://play.google.com/store/apps/details?id={pkg}&hl=it&referrer=utm_source%3D{label}%26utm_medium%3Dbio%26utm_campaign%3D{k}"
         cards.append(f'<section class="app"><img src="/{icon}" alt="" width="64" height="64"><div><h2>{html.escape(name)}</h2><p>{html.escape(line)}</p>'
-                     f'<div class="b"><a href="{html.escape(ios)}?ct={ct}">App Store</a><a href="{html.escape(play)}">Google Play</a><a class="s" href="{site}">Scopri l&rsquo;app</a></div></div></section>')
+                     f'<div class="b"><a href="{html.escape(ios)}?ct={ct}">App Store</a>{f'<a href="{html.escape(play)}">Google Play</a>' if pkg else ''}<a class="s" href="{site}">Scopri l&rsquo;app</a></div></div></section>')
     return f"""<!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>Le app di Kharonte Studio</title>

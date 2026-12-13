@@ -89,6 +89,7 @@ APPS = [
  ('aegis', 'Aegis', {'it': "Respirazione guidata, meditazioni e diario privato.", 'en': "Guided breathing, meditation and a private journal.", 'es': "Respiración guiada, meditaciones y diario privado."}, True),
  ('flipeven', 'FlipEven', {'it': "Punto di pareggio e guadagno netto per chi rivende.", 'en': "Break-even and net profit for resellers.", 'es': "Punto de equilibrio y ganancia neta para quien revende."}, True),
  ('parcella-facile', 'Parcella Facile', {'it': "Preventivi e parcelle proforma per professionisti, su Mac e Windows.", 'en': "Quotes and pro-forma fees for professionals, on Mac and Windows.", 'es': "Presupuestos y minutas proforma para profesionales, en Mac y Windows."}, True),
+ ('wynd', 'Wynd', {'it': "Riunioni e vocali trascritti e riassunti sul telefono, su iPhone e iPad.", 'en': "Meetings and voice notes transcribed and summarised on your phone, on iPhone and iPad.", 'es': "Reuniones y notas de voz transcritas y resumidas en el móvil, en iPhone y iPad."}, True),
 ]
 
 # ---------------------------------------------------------------- PAGINE PER MESTIERE

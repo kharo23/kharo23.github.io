@@ -461,7 +461,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 40px;color:var(--mute);fo
 .fam-stores a:hover,.fam-stores a:focus-visible{color:var(--bone);border-color:var(--line-2)}
 .fam-extra{margin-top:22px;color:var(--mute)}
 .fam-extra a{color:var(--bone);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.app-catalog{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.app-catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:1020px){.fam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.fam-grid,.app-catalog{grid-template-columns:1fr}.fam-shot{height:220px}}
 

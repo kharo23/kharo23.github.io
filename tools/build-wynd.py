@@ -3,7 +3,7 @@ Uso: python3 tools/build-wynd.py (poi tools/build-intl.py per fr/de)."""
 import importlib.util,json,re,sys,pathlib
 R=pathlib.Path(__file__).resolve().parent.parent
 spec=importlib.util.spec_from_file_location("bf",R/"tools/build-facili.py");bf=importlib.util.module_from_spec(spec);spec.loader.exec_module(bf)
-bf.OTHERS.append(("wynd","Wynd"))
+if ("wynd","Wynd") not in bf.OTHERS: bf.OTHERS.append(("wynd","Wynd"))
 PRIV="https://kharonte.dev/wynd/privacy.html"
 bf.APPS["wynd"]=dict(name="Wynd",cls="wynd",accent="#ff5a1f",category="BusinessApplication",
  ios="https://apps.apple.com/it/app/id6841507800",appid="6841507800",play="com.kharonte.wynd",privacy=PRIV,support=PRIV,

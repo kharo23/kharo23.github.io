@@ -155,7 +155,7 @@ TR = [
  ('Anche per i liberi professionisti: <a href="./parcella-facile/">Parcella Facile</a>, preventivi e parcelle proforma su Mac e Windows →', 'Also for freelancers: <a href="./parcella-facile/">Parcella Facile</a>, quotes and pro-forma fees on Mac and Windows →', 'También para autónomos: <a href="./parcella-facile/">Parcella Facile</a>, presupuestos y minutas proforma en Mac y Windows →'),
  ('Le app per artigiani <span', 'Apps for tradespeople <span', 'Apps para profesionales <span'),
  ('Le altre app <em>dello studio.</em>', 'The studio\'s <em>other apps.</em>', 'Las <em>otras apps</em> del estudio.'),
- ('Per professionisti, cucina, sport, respiro e rivendita. Ognuna ha la sua scheda.', 'For professionals, kitchens, sport, breathing and resale. Each one has its own page.', 'Para profesionales, cocina, deporte, respiración y reventa. Cada una tiene su propia ficha.'),
+ ('Per professionisti, cucina, sport, respiro, rivendita e riunioni. Ognuna ha la sua scheda.', 'For professionals, kitchens, sport, breathing and resale. Each one has its own page.', 'Para profesionales, cocina, deporte, respiración, reventa y reuniones. Cada una tiene su propia ficha.'),
  ('aria-label="Le altre app"', 'aria-label="The other apps"', 'aria-label="Las otras apps"'),
  ('1 · Prima del lavoro', '1 · Before the job', '1 · Antes del trabajo'),
  ('Preventivi PDF in 30 secondi, con logo, IVA e firma.', 'PDF quotes in 30 seconds, with logo, VAT and signature.', 'Presupuestos PDF en 30 segundos, con logo, IVA y firma.'),
@@ -225,6 +225,10 @@ TR = [
  ('<span>Pubblicata</span>', '<span>Published</span>', '<span>Publicada</span>'),
  ('<span>Food cost, margini e menu engineering</span>', '<span>Food cost, margins and menu engineering</span>', '<span>Food cost, márgenes e ingeniería de menú</span>'),
  ('class="get" href="./saltworth/">Scheda</a>', 'class="get" href="./saltworth/">Details</a>', 'class="get" href="./saltworth/">Ficha</a>'),
+ ('alt="Wynd: elenco delle registrazioni trascritte"', 'alt="Wynd: list of transcribed recordings"', 'alt="Wynd: lista de grabaciones transcritas"'),
+ ('Wynd <span class="mono">Appunti</span>', 'Wynd <span class="mono">Notes</span>', 'Wynd <span class="mono">Notas</span>'),
+ ('<span class="mono">Appunti · iOS</span>', '<span class="mono">Notes · iOS</span>', '<span class="mono">Notas · iOS</span>'),
+ ('Riunioni e vocali trascritti e riassunti sul telefono.', 'Meetings and voice notes transcribed and summarised on your phone.', 'Reuniones y notas de voz transcritas y resumidas en el móvil.'),
  # ---- FAQ e social ----
  ('Domande <em>frequenti.</em>', 'Frequently asked <em>questions.</em>', 'Preguntas <em>frecuentes.</em>'),
  ('Le risposte brevi a quello che mi chiedono più spesso.', 'Short answers to what people ask me most.', 'Respuestas breves a lo que más me preguntan.'),
@@ -268,7 +272,7 @@ TR = [
  ("Hai un'idea?<br><em>Parliamone</em>", "Got an idea?<br><em>Let's talk</em>", '¿Tienes una idea?<br><em>Hablemos</em>'),
  ('>Scrivimi</a>', '>Write to me</a>', '>Escríbeme</a>'),
  ('>Assistenza e FAQ</a>', '>Support &amp; FAQ</a>', '>Soporte y FAQ</a>'),
- ('Applicazioni native indipendenti per iOS e Android. Prodotti veloci, curati nel dettaglio e senza abbonamenti nascosti.', 'Independent native apps for iOS and Android. Fast, carefully crafted products with no hidden subscriptions.', 'Aplicaciones nativas independientes para iOS y Android. Productos rápidos, cuidados al detalle y sin suscripciones ocultas.'),
+ ('Applicazioni indipendenti per iOS, Android, Mac e Windows. Prodotti veloci, curati nel dettaglio e senza abbonamenti nascosti.', 'Independent apps for iOS, Android, Mac and Windows. Fast, carefully crafted products with no hidden subscriptions.', 'Aplicaciones independientes para iOS, Android, Mac y Windows. Productos rápidos, cuidados al detalle y sin suscripciones ocultas.'),
  ('<h3>Applicazioni</h3>', '<h3>Applications</h3>', '<h3>Aplicaciones</h3>'),
  ('<h3>Supporto &amp; Info</h3>', '<h3>Support &amp; Info</h3>', '<h3>Soporte e Info</h3>'),
  ('>Contattami</a>', '>Contact me</a>', '>Contáctame</a>'),
@@ -282,7 +286,7 @@ LANGS = {
     'es': dict(idx=2, htmllang='es', locale='es_ES', canon='https://kharonte.dev/es/', screens='es', ct='kharo23_hub_es', hl='es'),
 }
 
-PRODUCTS = ['preventivi-facili', 'rapportini-facili', 'manutenzioni-facili', 'giustafirma', 'parcella-facile', 'saltworth', 'padel-match-manager', 'aegis', 'flipeven']
+PRODUCTS = ['preventivi-facili', 'rapportini-facili', 'manutenzioni-facili', 'giustafirma', 'parcella-facile', 'saltworth', 'padel-match-manager', 'aegis', 'flipeven', 'wynd']
 
 
 def fix_webpage(s, lang, cfg):

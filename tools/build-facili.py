@@ -53,71 +53,74 @@ APPS = {
     privacy="https://kharonte.dev/rapportini-facili-legal/privacy.html",
     support="https://kharonte.dev/rapportini-facili-legal/support.html",
     it=dict(
-      title="Rapportini Facili — Rapportini di cantiere in PDF",
-      desc="Rapportini di cantiere in PDF per artigiani e tecnici: ore, materiali, foto e firma del cliente sullo schermo. Funziona anche offline.",
-      og_t="Rapportini Facili — Rapportini di Cantiere con Firma e Foto", tw_t="Rapportini Facili — Interventi, ore e firme in PDF",
-      pill="RAPPORTINI DI CANTIERE • FUNZIONA ANCHE SENZA RETE",
+      title="Rapportini Facili — Schede intervento con firma in PDF",
+      desc="Schede intervento e rapportini di cantiere in PDF: ore, materiali, foto prima/dopo e firma del cliente sullo schermo. Funziona anche offline.",
+      og_t="Rapportini Facili — Schede intervento e rapportini di cantiere con firma", tw_t="Rapportini Facili — Interventi, ore e firme in PDF",
+      pill="SCHEDE INTERVENTO E RAPPORTINI DI CANTIERE • ANCHE SENZA RETE",
       h1a="Il rapportino firmato,", h1b="prima di lasciare il cantiere.",
-      sub="Pensata per artigiani, impiantisti, manutentori e imprese edili: compili il rapportino di intervento in cantiere, il cliente firma sullo schermo e invii il PDF con WhatsApp, email o altre app.",
-      note="Rapportini Facili è uno strumento organizzativo personale: non emette certificazioni legali né sostituisce registri o documenti ufficiali.",
+      sub="Schede intervento e ordini di lavoro in PDF per artigiani, impiantisti, posatori, manutentori e imprese edili: compili in cantiere, il cliente firma sullo schermo e invii il PDF con WhatsApp, email o altre app.",
+      note="Rapportini Facili è uno strumento organizzativo: non emette certificazioni legali né sostituisce registri o documenti ufficiali.",
       alt="Schermata di Rapportini Facili: ore lavorate, rapportini da firmare e interventi recenti",
-      feat_t="Tutto il rapportino, dal telefono.",
+      feat_t="Scheda intervento e rapportino, tutto dal telefono.",
       feats=[("Ore e manodopera", "Orari di inizio e fine, pausa, ore di viaggio e manodopera, con totali calcolati in automatico."),
-             ("Firma sullo schermo", "Il cliente o il responsabile di cantiere firma direttamente sul tuo smartphone o tablet."),
+             ("Firma del cliente sullo schermo", "Il cliente o il responsabile di cantiere firma direttamente sul tuo smartphone o tablet."),
              ("Foto prima, durante e dopo", "Scatti e alleghi le foto dei lavori: finiscono nel PDF."),
              ("Materiali e spese", "Ricambi, materiali, diritto di chiamata e spese con prezzi e IVA modificabili; un interruttore nasconde i prezzi nel PDF."),
              ("PDF con il tuo logo", "Intestazione aziendale, timbro, note e condizioni; lo condividi dal menu del telefono."),
              ("Clienti, cantieri e statistiche", "Rubrica con storico, rapportini firmati, ricavo per mese e per cliente.")],
       plans_h="Scopri Rapportini Facili", plans_p="Compila il primo rapportino e guarda il PDF prima di inviarlo.",
       plans_more="Scaricabile gratis. Le funzioni Pro si sbloccano con un acquisto in-app: prezzi e contenuti sono indicati nell’app prima dell’acquisto.",
-      faqs=[("Serve una connessione a internet?", "No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file (Android) o su iCloud (iOS) parte solo se lo scegli tu."),
-            ("Devo creare un account?", "No, nessun login e nessun gestionale cloud."),
-            ("Quali dati raccoglie l’app?", "Il contenuto dei rapportini non viene inviato. L’app usa RevenueCat per gli acquisti, Sentry per gli errori tecnici e Firebase Analytics per statistiche d’uso limitate; puoi disattivare le statistiche da Impostazioni con l’interruttore «Statistiche di utilizzo»."),
-            ("Per chi è pensata?", "Elettricisti, idraulici, termoidraulici, muratori, serramentisti, manutentori, giardinieri, capicantiere e liberi professionisti che lavorano sul campo.")]),
+      faqs=[("Posso usarla con più tecnici della mia azienda?", "Sì: ogni tecnico installa l’app sul proprio telefono e compila le proprie schede intervento, con il logo dell’azienda nel PDF. I dati restano sul dispositivo di ciascuno: non c’è un archivio condiviso né la sincronizzazione tra dispositivi. Per esigenze aziendali particolari scrivimi."),
+             ("Serve una connessione a internet?", "No: compili, firmi e generi il PDF anche in cantina o in cantieri senza rete. Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file (Android) o su iCloud (iOS) parte solo se lo scegli tu."),
+             ("Devo creare un account?", "No, nessun login e nessun gestionale cloud."),
+             ("Quali dati raccoglie l’app?", "Il contenuto dei rapportini non viene inviato. L’app usa RevenueCat per gli acquisti, Sentry per gli errori tecnici e Firebase Analytics per statistiche d’uso limitate; puoi disattivare le statistiche da Impostazioni con l’interruttore «Statistiche di utilizzo»."),
+             ("Per chi è pensata?", "Elettricisti, idraulici, termoidraulici, muratori, serramentisti, manutentori, giardinieri, capicantiere e liberi professionisti che lavorano sul campo.")]),
     en=dict(
-      title="Work Orders: Field Reports — Job reports in PDF",
-      desc="Job reports in PDF for tradespeople and technicians: hours, materials, photos and the client’s on-screen signature. Works offline.",
+      title="Work Orders: Field Reports — Job sheets with signature",
+      desc="Job sheets and work orders in PDF for tradespeople and technicians: hours, materials, before/after photos and the client’s on-screen signature. Works offline.",
       og_t="Work Orders: Field Reports — Job reports with signature and photos", tw_t="Work Orders: Field Reports — Hours, photos and signatures in PDF",
       pill="FIELD REPORTS • WORKS WITHOUT A CONNECTION",
       h1a="The signed report,", h1b="before you leave the job site.",
       sub="Built for tradespeople, installers, maintenance technicians and builders: fill in the job on site, the client signs on the screen and you send the PDF through WhatsApp, email or other apps.",
-      note="Work Orders is a personal organisation tool: it does not issue legal certifications or replace official registers or documents.",
+      note="Work Orders is an organisation tool: it does not issue legal certifications or replace official registers or documents.",
       alt="Work Orders screenshot: hours worked, reports to sign and recent jobs",
       feat_t="The whole report, from your phone.",
       feats=[("Hours and labour", "Start and end times, breaks, travel hours and labour, with totals calculated for you."),
-             ("On-screen signature", "The client or site manager signs directly on your phone or tablet."),
+             ("Client’s on-screen signature", "The client or site manager signs directly on your phone or tablet."),
              ("Photos before, during and after", "Take and attach photos of the work: they end up in the PDF."),
              ("Materials and expenses", "Parts, materials, call-out fee and expenses with editable prices and VAT; one switch hides prices in the PDF."),
              ("PDF with your logo", "Company header, stamp, notes and terms; share it from the phone’s share menu."),
              ("Clients, sites and statistics", "Client list with history, signed reports, revenue per month and per client.")],
       plans_h="Discover Work Orders", plans_p="Fill in a first report and preview the PDF before you send it.",
       plans_more="Free to download. Pro features unlock with an in-app purchase: prices and contents are shown in the app before you buy.",
-      faqs=[("Do I need an internet connection?", "No: you can fill in, sign and generate the PDF in a basement or on sites with no signal. Reports, clients and photos stay on your device; backup to a file (Android) or iCloud (iOS) only happens if you choose it."),
-            ("Do I need an account?", "No login and no cloud management system."),
-            ("What data does the app collect?", "The content of your reports is not sent anywhere. The app uses RevenueCat for purchases, Sentry for technical errors and Firebase Analytics for limited usage statistics; you can turn statistics off in Settings with the “Usage statistics” switch."),
-            ("Who is it for?", "Electricians, plumbers, heating engineers, builders, joiners, maintenance technicians, gardeners, site managers and freelancers working in the field.")]),
+      faqs=[("Can I use it with several technicians in my company?", "Yes: each technician installs the app on their own phone and fills in their own job sheets, with the company logo on the PDF. Data stays on each person’s device: there is no shared archive and no sync between devices. For particular company needs, write to me."),
+             ("Do I need an internet connection?", "No: you can fill in, sign and generate the PDF in a basement or on sites with no signal. Reports, clients and photos stay on your device; backup to a file (Android) or iCloud (iOS) only happens if you choose it."),
+             ("Do I need an account?", "No login and no cloud management system."),
+             ("What data does the app collect?", "The content of your reports is not sent anywhere. The app uses RevenueCat for purchases, Sentry for technical errors and Firebase Analytics for limited usage statistics; you can turn statistics off in Settings with the “Usage statistics” switch."),
+             ("Who is it for?", "Electricians, plumbers, heating engineers, builders, joiners, maintenance technicians, gardeners, site managers and freelancers working in the field.")]),
     es=dict(
-      title="Partes de Trabajo — Partes de obra en PDF con firma",
-      desc="Partes de obra en PDF para profesionales y técnicos: horas, materiales, fotos y firma del cliente en pantalla. Funciona sin conexión.",
+      title="Partes de Trabajo — Órdenes de trabajo con firma",
+      desc="Partes de obra y órdenes de trabajo en PDF para profesionales y técnicos: horas, materiales, fotos antes/después y firma del cliente en pantalla. Sin conexión.",
       og_t="Partes de Trabajo: Informes — Partes de obra con firma y fotos", tw_t="Partes de Trabajo — Horas, fotos y firmas en PDF",
       pill="PARTES DE OBRA • FUNCIONA SIN CONEXIÓN",
       h1a="El parte firmado,", h1b="antes de irte de la obra.",
       sub="Pensada para profesionales, instaladores, técnicos de mantenimiento y constructores: rellenas el trabajo en la obra, el cliente firma en la pantalla y envías el PDF por WhatsApp, correo u otras apps.",
-      note="Partes de Trabajo es una herramienta de organización personal: no emite certificaciones legales ni sustituye registros o documentos oficiales.",
+      note="Partes de Trabajo es una herramienta de organización: no emite certificaciones legales ni sustituye registros o documentos oficiales.",
       alt="Captura de Partes de Trabajo: horas trabajadas, partes por firmar y trabajos recientes",
       feat_t="Todo el parte, desde el móvil.",
       feats=[("Horas y mano de obra", "Horas de inicio y fin, pausa, horas de viaje y mano de obra, con totales calculados automáticamente."),
-             ("Firma en pantalla", "El cliente o el jefe de obra firma directamente en tu móvil o tableta."),
+             ("Firma del cliente en pantalla", "El cliente o el jefe de obra firma directamente en tu móvil o tableta."),
              ("Fotos antes, durante y después", "Haces y adjuntas las fotos del trabajo: acaban en el PDF."),
              ("Materiales y gastos", "Repuestos, materiales, desplazamiento y gastos con precios e IVA editables; un interruptor oculta los precios en el PDF."),
              ("PDF con tu logo", "Cabecera de empresa, sello, notas y condiciones; lo compartes desde el menú del teléfono."),
              ("Clientes, obras y estadísticas", "Agenda de clientes con historial, partes firmados e ingresos por mes y por cliente.")],
       plans_h="Descubre Partes de Trabajo", plans_p="Rellena un primer parte y mira el PDF antes de enviarlo.",
       plans_more="Descarga gratuita. Las funciones Pro se desbloquean con una compra en la app: los precios y contenidos se indican en la app antes de comprar.",
-      faqs=[("¿Necesito conexión a internet?", "No: rellenas, firmas y generas el PDF también en un sótano o en obras sin cobertura. Partes, clientes y fotos se quedan en tu dispositivo; la copia de seguridad en archivo (Android) o iCloud (iOS) solo se hace si tú lo eliges."),
-            ("¿Tengo que crear una cuenta?", "No hay inicio de sesión ni sistema de gestión en la nube."),
-            ("¿Qué datos recoge la app?", "El contenido de tus partes no se envía. La app usa RevenueCat para las compras, Sentry para errores técnicos y Firebase Analytics para estadísticas de uso limitadas; puedes desactivarlas en Ajustes con el interruptor «Estadísticas de uso»."),
-            ("¿Para quién es?", "Electricistas, fontaneros, instaladores de calefacción, albañiles, carpinteros, técnicos de mantenimiento, jardineros, jefes de obra y autónomos que trabajan en campo.")]),
+      faqs=[("¿Puedo usarla con varios técnicos de mi empresa?", "Sí: cada técnico instala la app en su móvil y rellena sus propios partes, con el logo de la empresa en el PDF. Los datos se quedan en el dispositivo de cada uno: no hay archivo compartido ni sincronización entre dispositivos. Para necesidades particulares de empresa, escríbeme."),
+             ("¿Necesito conexión a internet?", "No: rellenas, firmas y generas el PDF también en un sótano o en obras sin cobertura. Partes, clientes y fotos se quedan en tu dispositivo; la copia de seguridad en archivo (Android) o iCloud (iOS) solo se hace si tú lo eliges."),
+             ("¿Tengo que crear una cuenta?", "No hay inicio de sesión ni sistema de gestión en la nube."),
+             ("¿Qué datos recoge la app?", "El contenido de tus partes no se envía. La app usa RevenueCat para las compras, Sentry para errores técnicos y Firebase Analytics para estadísticas de uso limitadas; puedes desactivarlas en Ajustes con el interruptor «Estadísticas de uso»."),
+             ("¿Para quién es?", "Electricistas, fontaneros, instaladores de calefacción, albañiles, carpinteros, técnicos de mantenimiento, jardineros, jefes de obra y autónomos que trabajan en campo.")]),
  ),
  "manutenzioni-facili": dict(
     name="Manutenzioni Facili", cls="manutenzioni", accent="#f59e0b", category="BusinessApplication",
@@ -126,11 +129,11 @@ APPS = {
     privacy="https://kharonte.dev/manutenzioni-facili/privacy.html",
     support="https://kharonte.dev/support.html",
     it=dict(
-      title="Manutenzioni Facili — Scadenzario impianti e WhatsApp",
-      desc="Scadenzario per termoidraulici e manutentori: revisioni di caldaie e impianti, promemoria WhatsApp ai clienti con un tocco, schede PDF.",
+      title="Manutenzioni Facili — Scadenzario caldaie e impianti",
+      desc="Scadenzario manutenzioni per termoidraulici: revisioni di caldaie e impianti, promemoria WhatsApp ai clienti e schede impianto in PDF. Anche offline.",
       og_t="Manutenzioni Facili — Scadenzario impianti e promemoria WhatsApp", tw_t="Manutenzioni Facili — Scadenze, WhatsApp e schede PDF",
       pill="SCADENZARIO IMPIANTI • FUNZIONA ANCHE SENZA RETE",
-      h1a="Non perdere più", h1b="una revisione degli impianti.",
+      h1a="Scadenzario manutenzioni:", h1b="non perdere più una revisione.",
       sub="L’agenda tascabile per termoidraulici, installatori, elettricisti e manutentori: tiene le scadenze degli impianti e ti fa richiamare i clienti con un messaggio WhatsApp già pronto.",
       note="Manutenzioni Facili è uno strumento organizzativo personale: non sostituisce libretti, registri o obblighi di legge.",
       alt="Schermata di Manutenzioni Facili: cruscotto con scadenze degli impianti",
@@ -144,15 +147,15 @@ APPS = {
       plans_h="Scopri Manutenzioni Facili", plans_p="Inserisci i primi impianti e guarda come si organizzano le scadenze.",
       plans_more="Scaricabile gratis, con i primi 3 impianti inclusi. Le funzioni Pro si sbloccano con un acquisto in-app: prezzi e contenuti sono indicati nell’app prima dell’acquisto.",
       faqs=[("Serve una connessione a internet?", "No: l’anagrafica clienti e gli impianti sono salvati sul dispositivo. La rete serve solo per verificare gli acquisti Pro e per la diagnostica tecnica."),
-            ("Devo creare un account?", "No, nessun login e nessun gestionale cloud obbligatorio."),
-            ("I messaggi WhatsApp costano qualcosa?", "No: l’app apre WhatsApp con il testo pronto e il messaggio parte dal tuo numero personale o aziendale, senza SMS né server a pagamento."),
-            ("Quali dati raccoglie l’app?", "Il contenuto di clienti e impianti non viene inviato. L’app usa RevenueCat per gli acquisti, Sentry per gli errori tecnici e Firebase Analytics per statistiche d’uso limitate, disattivabili dalle impostazioni.")]),
+             ("Devo creare un account?", "No, nessun login e nessun gestionale cloud obbligatorio."),
+             ("I messaggi WhatsApp costano qualcosa?", "No: l’app apre WhatsApp con il testo pronto e il messaggio parte dal tuo numero personale o aziendale, senza SMS né server a pagamento."),
+             ("Quali dati raccoglie l’app?", "Il contenuto di clienti e impianti non viene inviato. L’app usa RevenueCat per gli acquisti, Sentry per gli errori tecnici e Firebase Analytics per statistiche d’uso limitate, disattivabili dalle impostazioni.")]),
     en=dict(
       title="Maintenance: Equipments & Logs — Service reminders",
       desc="Service scheduler for heating engineers and installers: boiler and system inspections, one-tap WhatsApp reminders and PDF equipment sheets.",
       og_t="Maintenance: Equipments & Logs — Service reminders and WhatsApp", tw_t="Maintenance: Equipments & Logs — Reminders, WhatsApp and PDF sheets",
       pill="SERVICE SCHEDULER • WORKS WITHOUT A CONNECTION",
-      h1a="Never miss", h1b="an equipment service.",
+      h1a="Maintenance scheduler: never miss", h1b="an equipment service.",
       sub="The pocket diary for heating engineers, installers, electricians and maintenance technicians: it tracks equipment service dates and lets you call clients back with a ready-made WhatsApp message.",
       note="Maintenance is a personal organisation tool: it does not replace logbooks, registers or legal obligations.",
       alt="Maintenance screenshot: dashboard with upcoming equipment services",
@@ -166,15 +169,15 @@ APPS = {
       plans_h="Discover Maintenance", plans_p="Add your first equipment and see how service dates get organised.",
       plans_more="Free to download, with the first 3 pieces of equipment included. Pro features unlock with an in-app purchase: prices and contents are shown in the app before you buy.",
       faqs=[("Do I need an internet connection?", "No: client records and equipment are saved on the device. The network is only used to verify Pro purchases and for technical diagnostics."),
-            ("Do I need an account?", "No login and no mandatory cloud system."),
-            ("Do WhatsApp messages cost anything?", "No: the app opens WhatsApp with the text ready and the message goes from your personal or business number, with no SMS or paid servers."),
-            ("What data does the app collect?", "The content of clients and equipment is not sent anywhere. The app uses RevenueCat for purchases, Sentry for technical errors and Firebase Analytics for limited usage statistics, which you can turn off in settings.")]),
+             ("Do I need an account?", "No login and no mandatory cloud system."),
+             ("Do WhatsApp messages cost anything?", "No: the app opens WhatsApp with the text ready and the message goes from your personal or business number, with no SMS or paid servers."),
+             ("What data does the app collect?", "The content of clients and equipment is not sent anywhere. The app uses RevenueCat for purchases, Sentry for technical errors and Firebase Analytics for limited usage statistics, which you can turn off in settings.")]),
     es=dict(
       title="Mantenimiento: Revisiones — Avisos por WhatsApp",
       desc="Calendario de revisiones para instaladores y técnicos: calderas e instalaciones, avisos por WhatsApp con un toque y fichas PDF.",
       og_t="Mantenimiento: Revisiones App — Revisiones y avisos por WhatsApp", tw_t="Mantenimiento: Revisiones App — Avisos, WhatsApp y fichas PDF",
       pill="CALENDARIO DE REVISIONES • FUNCIONA SIN CONEXIÓN",
-      h1a="No vuelvas a perder", h1b="una revisión de tus instalaciones.",
+      h1a="Calendario de revisiones: no vuelvas a perder", h1b="una revisión de tus instalaciones.",
       sub="La agenda de bolsillo para fontaneros, instaladores, electricistas y técnicos de mantenimiento: guarda las fechas de revisión de las instalaciones y te deja avisar a los clientes con un mensaje de WhatsApp ya preparado.",
       note="Mantenimiento es una herramienta de organización personal: no sustituye libros de mantenimiento, registros ni obligaciones legales.",
       alt="Captura de Mantenimiento: panel con las próximas revisiones de instalaciones",
@@ -188,9 +191,9 @@ APPS = {
       plans_h="Descubre Mantenimiento", plans_p="Añade tus primeras instalaciones y mira cómo se organizan las revisiones.",
       plans_more="Descarga gratuita, con las primeras 3 instalaciones incluidas. Las funciones Pro se desbloquean con una compra en la app: los precios y contenidos se indican en la app antes de comprar.",
       faqs=[("¿Necesito conexión a internet?", "No: los clientes y las instalaciones se guardan en el dispositivo. La red solo se usa para verificar las compras Pro y para el diagnóstico técnico."),
-            ("¿Tengo que crear una cuenta?", "No hay inicio de sesión ni sistema en la nube obligatorio."),
-            ("¿Los mensajes de WhatsApp cuestan algo?", "No: la app abre WhatsApp con el texto listo y el mensaje sale desde tu número personal o de empresa, sin SMS ni servidores de pago."),
-            ("¿Qué datos recoge la app?", "El contenido de clientes e instalaciones no se envía. La app usa RevenueCat para las compras, Sentry para errores técnicos y Firebase Analytics para estadísticas de uso limitadas, que puedes desactivar en los ajustes.")]),
+             ("¿Tengo que crear una cuenta?", "No hay inicio de sesión ni sistema en la nube obligatorio."),
+             ("¿Los mensajes de WhatsApp cuestan algo?", "No: la app abre WhatsApp con el texto listo y el mensaje sale desde tu número personal o de empresa, sin SMS ni servidores de pago."),
+             ("¿Qué datos recoge la app?", "El contenido de clientes e instalaciones no se envía. La app usa RevenueCat para las compras, Sentry para errores técnicos y Firebase Analytics para estadísticas de uso limitadas, que puedes desactivar en los ajustes.")]),
  ),
  "giustafirma": dict(
     name="Giustafirma", cls="giustafirma", accent="#60a5fa", category="BusinessApplication",
@@ -437,6 +440,9 @@ def page(slug, lang):
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#06080e">
+  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="{up}screenshot-{lang}.webp">
   <link rel="stylesheet" href="{root}style.css?v=20260924e">
   <link rel="stylesheet" href="{root}products.css?v=20261212x">
   <link rel="stylesheet" href="{root}site.css?v=1">
@@ -471,7 +477,7 @@ def page(slug, lang):
   <header class="site-nav">
     <nav class="container nav-inner" aria-label="{u["nav"]}">
       <a class="brand-wrapper" href="./">
-        <img class="brand-logo-img" src="{up}icon.png" width="36" height="36" alt="">
+        <img class="brand-logo-img" src="/assets/app-icons/{slug.split("-")[0]}-128.webp" width="36" height="36" alt="">
         <span class="brand-name">{E(name)}</span>
       </a>
       <ul class="nav-links" id="primary-nav-links">
@@ -563,7 +569,7 @@ def page(slug, lang):
       <div class="footer-columns-grid">
         <div>
           <a class="brand-wrapper" href="./">
-            <img src="{up}icon.png" class="brand-logo-img" alt="" width="36" height="36">
+            <img src="/assets/app-icons/{slug.split("-")[0]}-128.webp" class="brand-logo-img" alt="" width="36" height="36">
             <span class="brand-name">{E(name)}</span>
           </a>
           <p class="footer-bio-p">{u["by"]}</p>

@@ -72,6 +72,13 @@ def nbsp_fr(s):
     return re.sub(r"(>)([^<>]*)(<)", fix, s)
 
 
+def studio_base(s):
+    """Da pagina Wynd a modello neutro: senza preload e logo di Wynd; nel footer il link a Wynd va alla sua scheda."""
+    s = re.sub(r'  <link rel="preload"[^>]*>\n', "", s)
+    s = s.replace("/assets/app-icons/wynd-128.webp", "/assets/studio-icon.png")
+    return s.replace('<li><a href="./">Wynd</a></li>', '<li><a href="../../wynd/en/">Wynd</a></li>')
+
+
 def preload(s, hero):
     if 'rel="preload"' in s: return s
     pre = '  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>\n  <link rel="preload" href="/assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>\n'
@@ -119,7 +126,8 @@ def home_page(lang):
     bf.UI["en"] = u
     base = D.T[("wynd", "fr" if lang != "de" else "de")]
     bf.APPS["wynd"] = dict(name="Wynd", cls="wynd", accent="#ff5a1f", category="BusinessApplication", ios=D.APPS["wynd"]["ios"], appid=D.APPS["wynd"]["appid"], play="none", privacy=D.APPS["wynd"]["privacy"], support=D.APPS["wynd"]["support"], en=base)
-    s = bf.page("wynd", "en")
+    s = studio_base(bf.page("wynd", "en"))
+    if lang in D.APPS["wynd"]["langs"]: s = s.replace('href="../../wynd/en/">Wynd<', f'href="../../wynd/{lang}/">Wynd<')
     s = s.replace('<html lang="en">', f'<html lang="{lang}">')
     s = s.replace('"../../', '"../')                       # dalla cartella /xx/ alla radice
     s = s.replace(f"{BASE}/wynd/en/", url(None, lang)).replace("../icon.png", "/assets/studio-icon.png")
@@ -138,7 +146,6 @@ def home_page(lang):
     items = {"@context": "https://schema.org", "@type": "ItemList", "name": h["sec_t"], "itemListElement": [{"@type": "ListItem", "position": i, "name": NAMES[x], "url": url(x, lang if (x in D.APPS and lang in D.APPS[x]["langs"]) else "en")} for i, x in enumerate(ALL_APPS, 1)]}
     s = s.replace("</head>", "".join('  <script type="application/ld+json">\n%s\n  </script>\n' % json.dumps(x, ensure_ascii=False, indent=2) for x in (ld, items)) + "</head>", 1)
     s = re.sub(r'(<div class="lang-switch"[^>]*>)(.*?)(</div>)', lambda m: m.group(1) + "\n" + "\n".join(f'          <a href="{"../" if l == "it" else "../" + l + "/"}" class="lang-link{" active" if l == lang else ""}"' + (' aria-current="page"' if l == lang else "") + f'>{l.upper()}</a>' for l in langs_for(None)) + "\n        " + m.group(3), s, flags=re.S)
-    s = s.replace('<a href="./">Wynd</a>', '<a href="../wynd/">Wynd</a>')  # nel footer della home, Wynd punta alla sua scheda
     s = re.sub(r'<li><a class="nav-item-link" href="#funzionalita">[^<]*</a></li>\s*<li><a class="nav-item-link" href="#faq">[^<]*</a></li>',
               f'<li><a class="nav-item-link" href="#apps">{E(h["sec_t"])}</a></li>\n        <li><a class="nav-item-link" href="#contact">{E(h["cta"])}</a></li>', s, count=1)
     s = s.replace('class="brand-name">Wynd</span>', 'class="brand-name">Kharonte <span>Studio</span></span>')

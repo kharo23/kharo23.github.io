@@ -13,6 +13,7 @@
 - `og-card.html` + `render-og.py` — immagini social `assets/og-card-{it,en,es}.jpg` (richiede server locale + Playwright).
 - `og-app.html` + `render-og-apps.py` — immagini social delle pagine app (`assets/og/*.jpg`) e relativi meta og/twitter.
 - `build-home.py` — genera le home EN/ES.
+- `build-all.sh` — rigenera tutto il sito nell'ordine giusto (va usato al posto dei singoli generatori).
 - Icone leggere della home: `assets/app-icons/*-128.webp` e `assets/studio-96.webp` (le icone originali pesano 70–120 KB).
 
 ## Provare in locale

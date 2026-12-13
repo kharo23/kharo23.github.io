@@ -16,7 +16,8 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 
 ## Prima di ogni pubblicazione
 1. **Home**: `index.html` (italiano) è la fonte. Dopo ogni modifica: `python3 tools/build-home.py` (rigenera `en/index.html` e `es/index.html`; si ferma se una frase italiana cambiata non ha traduzione). Non modificare a mano le home EN/ES.
-2. **Pagine Servizi e per mestiere**: contenuti in `tools/landing_data.py`, poi `python3 tools/build-landing.py`.
+2. **Pagine generate** (app, Servizi, per mestiere, guide): non modificarle a mano; cambiare i dati in `tools/` e lanciare `sh tools/build-all.sh`.
+   **Pagine Servizi e per mestiere**: contenuti in `tools/landing_data.py`, poi `python3 tools/build-landing.py`.
    **Guide e Scritti**: contenuti in `tools/guides_data.py`; per aggiornare l'elenco degli articoli Medium `python3 tools/fetch-medium.py`, poi `python3 tools/build-content.py`. Le guide hanno data visibile e `dateModified` (campo `UPDATED`): aggiornarla quando si rivede una guida. Mai affermazioni fiscali/legali/mediche nelle guide; importi di esempio dichiarati illustrativi.
 3. **Immagini social**, se cambiano titoli o screenshot: server locale + `python3 tools/render-og.py` (home) e `python3 tools/render-og-apps.py` (pagine app).
 4. **Nuove pagine**: aggiungerle a `sitemap.xml` (con hreflang it/en/es/x-default e `lastmod` aggiornato), a `llms.txt` / `llms-full.txt` e collegarle da almeno una pagina esistente. Ogni pagina indicizzabile deve avere: title ≤ 60 car., description ≤ 160, un solo H1, canonical, hreflang reciproci, Open Graph + Twitter `summary_large_image`, JSON-LD valido, `<main>` e skip-link.
@@ -46,7 +47,7 @@ Tutto il materiale è in `../marketing/` (fuori da questo repository): `README.m
 
 ## Lingue (it, en, es + fr, de, pt)
 - Lingue base: it/en/es su tutte le pagine. Lingue aggiuntive **fr, de, pt** solo dove l'app esiste davvero in quella lingua (Saltworth fr/de/pt, Padel fr/de, Wynd fr/de) più una home per lingua (`/fr/`, `/de/`, `/pt/`). Le altre app dalle home di queste lingue rimandano alla scheda inglese. Testi in `tools/intl_data.py`.
-- Ordine dei generatori dopo una modifica: `build-home.py` → `build-wynd.py` → `build-intl.py` → `build-intl-guides.py` → `add-lang-auto.py` → `add-analytics.py` (poi `update-lastmod.py`, sitemap, IndexNow).
+- **Rigenerare il sito**: `sh tools/build-all.sh` (poi `python3 tools/update-lastmod.py`, IndexNow). L'ordine è scritto lì e conta: `enhance-pages.py` va dopo `build-facili.py`, altrimenti le pagine app perdono demo, galleria, passi e privacy. Rieseguirlo senza modifiche ai dati non deve cambiare nulla: se `git diff` mostra testi che tornano indietro, qualcuno ha modificato l'HTML a mano e va riportato nei dati in `tools/` (mai il contrario). `build-shots.py`, `render-*.py` e `fetch-medium.py` restano a parte (dipendono da immagini o rete).
 - `lang-auto.js`: sceglie la lingua dal browser (non dall'IP: nessuna richiesta a terzi), una redirezione per sessione, solo se esiste la versione in quella lingua (link hreflang); il selettore manuale vince e viene ricordato (`localStorage kh-lang`); ignora i crawler; `?nolang` la disattiva. Non reintrodurre redirezioni lato server né geolocalizzazione tramite servizi esterni.
 - Prima di aggiungere una lingua a un'app verificare che l'app la supporti (file di localizzazione).
 

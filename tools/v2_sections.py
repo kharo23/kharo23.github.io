@@ -2,7 +2,7 @@
 """Genera le sezioni 'v2' (fatti, galleria, passi, per chi e', dati e privacy, correlate, CTA) di una pagina prodotto.
 Usato da build-facili.py (pagine generate) e da enhance-pages.py (pagine esistenti)."""
 import html, json, pathlib, re
-from apps_v2 import (ALT, DATA_POINT, FACTS, NAMES, OPT_OUT, RELATED, SERVICE_ROLE, SERVICES, STEPS, STORES, TAGLINE, UI2, WHO)
+from apps_v2 import (ALT, CHIP_LINKS, COMPANY, DATA_POINT, FACTS, NAMES, OPT_OUT, RELATED, SERVICE_ROLE, SERVICES, STEPS, STORES, TAGLINE, UI2, WHO)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 _aegis = (ROOT / "aegis" / "index.html").read_text()
@@ -129,7 +129,8 @@ def steps_who_privacy(slug, lang):
     def _chip(i, x):
         if slug == "preventivi-facili" and i in PREV_VERTICALS:
             return f'<li><a href="{_up}{PREV_VERTICALS[i]}/{prefix}">{E(x)}</a></li>'
-        return f"<li>{E(x)}</li>"
+        href = CHIP_LINKS.get((slug, lang), {}).get(x)
+        return f'<li><a href="{href}">{E(x)}</a></li>' if href else f"<li>{E(x)}</li>"
     chips = "".join(_chip(i, x) for i, x in enumerate(WHO[slug][lang]))
     who = f'''    <section class="container v2-who" id="per-chi">
       <span class="section-label">{u["who_l"]}</span>
@@ -149,7 +150,7 @@ def steps_who_privacy(slug, lang):
       </div>
     </section>
 '''
-    return wrap("steps", steps + who + priv)
+    return wrap("steps", steps + who + COMPANY.get(slug, {}).get(lang, "") + priv)
 
 
 def related_cta(slug, lang):
@@ -209,7 +210,7 @@ def related_cta(slug, lang):
 
 def strip(html_text):
     """Toglie i blocchi v2 gia' presenti (rigenerazione idempotente)."""
-    return MARK.sub("\n", html_text)
+    return re.sub(r"\n(?:[ \t]*\n){2,}", "\n\n", MARK.sub("\n", html_text))
 
 
 def balanced(s, start, tag="div"):

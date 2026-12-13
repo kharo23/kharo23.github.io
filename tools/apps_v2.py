@@ -71,6 +71,7 @@ ALT = {  # token del nome file -> (it, en, es)
     "stats": ("statistiche dei rapportini", "report statistics", "estadísticas de los partes"),
     "reports": ("report e andamento", "reports and trends", "informes y evolución"),
     "analisi": ("analisi dei guadagni", "profit analysis", "análisis de ganancias"),
+    "pdf_firma": ("il PDF con la firma del cliente", "the PDF with the client's signature", "el PDF con la firma del cliente"),
     "pdf": ("anteprima del PDF", "PDF preview", "vista previa del PDF"),
     "pdf_export": ("esportazione in PDF", "PDF export", "exportación a PDF"),
     "pdf_parcella": ("PDF della parcella", "fee statement PDF", "PDF de la minuta"),
@@ -178,7 +179,7 @@ WHO = {
     "preventivi-facili": W(("Idraulici e termoidraulici", "Elettricisti", "Muratori e imprese edili", "Serramentisti e falegnami", "Artigiani e piccole imprese", "Professionisti con partita IVA"),
                            ("Plumbers and heating engineers", "Electricians", "Builders and construction firms", "Joiners and carpenters", "Tradespeople and small businesses", "Self-employed professionals"),
                            ("Fontaneros e instaladores", "Electricistas", "Albañiles y constructoras", "Carpinteros", "Autónomos y pequeñas empresas", "Profesionales con IVA propio")),
-    "rapportini-facili": W(("Elettricisti e impiantisti", "Idraulici e installatori caldaie/clima", "Edilizia e ristrutturazioni", "Manutentori di ascensori e impianti", "Serramentisti, falegnami e fabbri", "Giardinieri e manutenzione del verde", "Capicantiere e liberi professionisti"),
+    "rapportini-facili": W(("Elettricisti e impiantisti", "Idraulici e installatori caldaie/clima", "Edilizia e ristrutturazioni", "Manutentori di ascensori e impianti", "Serramentisti, falegnami e fabbri", "Posatori e installatori", "Giardinieri e manutenzione del verde", "Capicantiere e liberi professionisti"),
                            ("Electricians and installers", "Plumbers and boiler/HVAC installers", "Builders and renovators", "Lift and plant maintenance technicians", "Joiners, carpenters and locksmiths", "Gardeners and grounds maintenance", "Site managers and freelancers"),
                            ("Electricistas e instaladores", "Fontaneros e instaladores de calderas/clima", "Construcción y reformas", "Técnicos de ascensores e instalaciones", "Carpinteros y cerrajeros", "Jardineros y mantenimiento de zonas verdes", "Jefes de obra y autónomos")),
     "manutenzioni-facili": W(("Termoidraulici", "Installatori di climatizzatori", "Elettricisti", "Manutentori di caldaie e pompe di calore", "Installatori di fotovoltaico e cancelli"),
@@ -220,7 +221,7 @@ OPT_OUT = {"preventivi-facili", "rapportini-facili", "manutenzioni-facili", "giu
 
 DATA_POINT = {  # dove stanno i dati (fatti verificati)
     "preventivi-facili": ("Preventivi, clienti e listini restano sul tuo telefono: nessun server li raccoglie.", "Quotes, clients and price lists stay on your phone: no server collects them.", "Presupuestos, clientes y tarifas se quedan en tu móvil: ningún servidor los recoge."),
-    "rapportini-facili": ("Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file o iCloud parte solo se lo scegli tu.", "Reports, clients and photos stay on your device; backup to a file or iCloud only happens if you choose it.", "Partes, clientes y fotos se quedan en tu dispositivo; la copia en archivo o iCloud solo se hace si tú lo eliges."),
+    "rapportini-facili": ("Rapportini, clienti e foto restano sul tuo dispositivo; il backup su file (Android) o su iCloud (iOS) parte solo se lo scegli tu.", "Reports, clients and photos stay on your device; backup to a file (Android) or iCloud (iOS) only happens if you choose it.", "Partes, clientes y fotos se quedan en tu dispositivo; la copia en archivo (Android) o iCloud (iOS) solo se hace si tú lo eliges."),
     "manutenzioni-facili": ("Clienti e impianti restano sul tuo dispositivo; la rete serve solo per verificare gli acquisti e per la diagnostica.", "Clients and equipment stay on your device; the network is only used to verify purchases and for diagnostics.", "Clientes e instalaciones se quedan en tu dispositivo; la red solo se usa para verificar compras y para diagnóstico."),
     "giustafirma": ("Dichiarazioni e dati dell’impresa restano sul tuo dispositivo.", "Declarations and company data stay on your device.", "Declaraciones y datos de la empresa se quedan en tu dispositivo."),
     "parcella-facile": ("I documenti restano in un file sul tuo computer: nessun account e nessun server.", "Documents stay in a file on your computer: no account and no server.", "Los documentos se quedan en un archivo en tu ordenador: sin cuenta y sin servidor."),
@@ -255,3 +256,46 @@ for _k, _v in PRICE_FACT.items():
     for _i, _l in enumerate(L3):
         if _v[_i] not in FACTS[_k][_l]:
             FACTS[_k][_l].append(_v[_i])
+
+# Sezione "Per aziende" (tra "per chi e'" e "dati e privacy"), per le app che la prevedono.
+COMPANY = {"rapportini-facili": {
+    "it": """    <section class="container" id="aziende">
+      <div class="product-plans v2-privacy">
+        <div>
+          <span class="section-label">PER AZIENDE E SQUADRE</span>
+          <h2>Per aziende e squadre di tecnici</h2>
+          <p>Hai più tecnici o posatori? Ognuno installa l’app dal proprio store e compila le proprie schede intervento e ordini di lavoro: il PDF esce con il logo dell’azienda e la firma del cliente, pronto da inviare dal cantiere.</p>
+          <a href="mailto:kharonte.appdev@gmail.com?subject=Rapportini%20Facili%20per%20la%20mia%20azienda" class="hub-link">Scrivimi per un’esigenza aziendale →</a>
+        </div>
+        <ul class="v2-checks"><li>Ogni tecnico usa la propria copia dell’app: i dati restano sul suo telefono. Non c’è un archivio condiviso né la sincronizzazione tra dispositivi.</li><li>Logo e dati dell’azienda si impostano sull’app di ciascun tecnico, così tutti i PDF hanno lo stesso aspetto.</li><li>Firma del cliente sullo schermo e PDF subito pronto, anche senza rete.</li></ul>
+      </div>
+    </section>
+""",
+    "en": """    <section class="container" id="aziende">
+      <div class="product-plans v2-privacy">
+        <div>
+          <span class="section-label">FOR COMPANIES AND TEAMS</span>
+          <h2>For companies and teams of technicians</h2>
+          <p>Several technicians or fitters? Each one installs the app from their own store and fills in their own job sheets and work orders: the PDF carries your company logo and the client’s signature, ready to send from the job site.</p>
+          <a href="mailto:kharonte.appdev@gmail.com?subject=Work%20Orders%20for%20my%20company" class="hub-link">Write to me about a company need →</a>
+        </div>
+        <ul class="v2-checks"><li>Each technician uses their own copy of the app: data stays on their phone. There is no shared archive and no sync between devices.</li><li>Company logo and details are set on each technician’s app, so every PDF looks the same.</li><li>Client signature on screen and a PDF ready at once, even without a connection.</li></ul>
+      </div>
+    </section>
+""",
+    "es": """    <section class="container" id="aziende">
+      <div class="product-plans v2-privacy">
+        <div>
+          <span class="section-label">PARA EMPRESAS Y EQUIPOS</span>
+          <h2>Para empresas y equipos de técnicos</h2>
+          <p>¿Varios técnicos o instaladores? Cada uno instala la app desde su tienda y rellena sus propios partes y órdenes de trabajo: el PDF lleva el logo de la empresa y la firma del cliente, listo para enviar desde la obra.</p>
+          <a href="mailto:kharonte.appdev@gmail.com?subject=Partes%20de%20Trabajo%20para%20mi%20empresa" class="hub-link">Escríbeme para una necesidad de empresa →</a>
+        </div>
+        <ul class="v2-checks"><li>Cada técnico usa su propia copia de la app: los datos se quedan en su móvil. No hay archivo compartido ni sincronización entre dispositivos.</li><li>El logo y los datos de la empresa se configuran en la app de cada técnico, para que todos los PDF tengan el mismo aspecto.</li><li>Firma del cliente en pantalla y PDF listo al instante, incluso sin conexión.</li></ul>
+      </div>
+    </section>
+""",
+}}
+
+# Chip "per chi e'" che portano a una pagina di mestiere: {(slug, lang): {testo: indirizzo}}
+CHIP_LINKS = {("rapportini-facili", "it"): {"Posatori e installatori": "/rapportini-facili/posatori/"}}

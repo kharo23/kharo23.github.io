@@ -36,7 +36,7 @@ def shell(lang, ld_blocks, title, desc, canon, urlf, ls):
     u = D.UI[lang]; bf.UI["en"] = u
     base = D.T[("wynd", "de" if lang == "de" else "fr")]
     bf.APPS["wynd"] = dict(name="Wynd", cls="wynd", accent="#ff5a1f", category="BusinessApplication", ios=D.APPS["wynd"]["ios"], appid=D.APPS["wynd"]["appid"], play="none", privacy=D.APPS["wynd"]["privacy"], support=D.APPS["wynd"]["support"], en=base)
-    s = bf.page("wynd", "en")
+    s = bi.studio_base(bf.page("wynd", "en"))
     s = s.replace('<html lang="en">', f'<html lang="{lang}">').replace('"../../', '"../../../')
     s = s.replace("../icon.png", "/assets/studio-icon.png")
     s = re.sub(r'(?:  <link rel="alternate" hreflang="[^"]*" href="[^"]*">\n)+', hreflang(urlf, ls), s, count=1)

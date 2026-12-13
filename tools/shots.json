@@ -107,7 +107,7 @@
    },
    {
     "file": "pdf-firma.webp",
-    "token": "pdf",
+    "token": "pdf_firma",
     "w": 560,
     "h": 1214
    },
@@ -145,7 +145,7 @@
    },
    {
     "file": "pdf-firma.webp",
-    "token": "pdf",
+    "token": "pdf_firma",
     "w": 560,
     "h": 1214
    },
@@ -183,7 +183,7 @@
    },
    {
     "file": "pdf-firma.webp",
-    "token": "pdf",
+    "token": "pdf_firma",
     "w": 560,
     "h": 1214
    },
